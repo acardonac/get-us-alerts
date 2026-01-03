@@ -57,6 +57,7 @@ export type RefreshRequest = z.infer<typeof refreshRequestSchema>;
 export const itemsQuerySchema = z.object({
   sourceId: z.string().optional(),
   q: z.string().optional(),
+  region: z.string().optional(),
 });
 
 export type ItemsQuery = z.infer<typeof itemsQuerySchema>;

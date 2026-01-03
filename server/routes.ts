@@ -6,6 +6,7 @@ import type { Source, SourceStatus, NormalizedItem, Cache, CachedSourceData } fr
 import { refreshRequestSchema, itemsQuerySchema } from "@shared/schema";
 import { loadCache, saveCache, getSourceCacheData, isDue } from "./cache";
 import { fetchSource, type FetchedItem } from "./fetchers";
+import { regions, getRegionById } from "@shared/regions";
 
 let sources: Source[] = [];
 let cache: Cache = {};
@@ -34,7 +35,7 @@ function getSourcesWithStatus(): SourceStatus[] {
   });
 }
 
-function getAllItems(sourceId?: string, query?: string): NormalizedItem[] {
+function getAllItems(sourceId?: string, query?: string, regionId?: string): NormalizedItem[] {
   let items: NormalizedItem[] = [];
   
   for (const source of sources) {
@@ -53,6 +54,16 @@ function getAllItems(sourceId?: string, query?: string): NormalizedItem[] {
         sourceTags: source.tags,
       };
       items.push(normalizedItem);
+    }
+  }
+  
+  if (regionId) {
+    const region = getRegionById(regionId);
+    if (region) {
+      items = items.filter((item) => {
+        const searchText = `${item.title} ${item.summary} ${item.tags.join(" ")}`.toLowerCase();
+        return region.filterTokens.some((token) => searchText.includes(token.toLowerCase()));
+      });
     }
   }
   
@@ -174,9 +185,9 @@ export async function registerRoutes(
   
   app.get("/api/items", (req, res) => {
     const parsed = itemsQuerySchema.safeParse(req.query);
-    const { sourceId, q } = parsed.success ? parsed.data : {};
+    const { sourceId, q, region } = parsed.success ? parsed.data : {};
     
-    const items = getAllItems(sourceId, q);
+    const items = getAllItems(sourceId, q, region);
     res.json(items);
   });
   
