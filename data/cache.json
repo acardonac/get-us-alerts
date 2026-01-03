@@ -1,31 +1,45 @@
 {
   "faa-tfr": {
-    "lastFetchedAt": "2026-01-03T23:30:29.633Z",
+    "lastFetchedAt": "2026-01-03T23:33:30.434Z",
     "ok": false,
     "error": "Unexpected token '<', \"<!doctype \"... is not valid JSON",
     "changeCount": 0,
     "items": []
   },
   "nws-alerts-pr": {
-    "lastFetchedAt": "2026-01-03T23:30:30.836Z",
+    "lastFetchedAt": "2026-01-03T23:33:30.577Z",
     "ok": true,
     "error": null,
     "changeCount": 0,
     "items": []
   },
   "nws-alerts-vi": {
-    "lastFetchedAt": "2026-01-03T23:30:31.372Z",
+    "lastFetchedAt": "2026-01-03T23:33:30.617Z",
     "ok": true,
     "error": null,
     "changeCount": 0,
     "items": []
   },
   "state-dept-travel": {
-    "lastFetchedAt": "2026-01-03T23:30:31.728Z",
+    "lastFetchedAt": "2026-01-03T23:33:31.019Z",
     "ok": true,
     "error": null,
-    "changeCount": 62,
+    "changeCount": 17,
     "items": [
+      {
+        "id": "e9c02cd8f07b180c",
+        "title": "Iceland - Level 1: Exercise Normal Precautions",
+        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/iceland-travel-advisory.html",
+        "publishedAt": "2030-02-13T00:00:00.000Z",
+        "summary": "Reissued after periodic review without changes. Exercise normal precautions in Iceland. Read the country information page for additional information on travel to Iceland. If you decide to travel to Iceland: Enroll in the Smart Traveler Enrollment Program (STEP) to receive Alerts and make it easier to locate you in an emergency. Follow the Department of State on Facebook and X/Twitter. Review the Country Security Report for Iceland. Visit the CDC page for the latest Travel Health Information r...",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "9670fa00cc14c4cc"
+      },
       {
         "id": "79ea6ae39a22408f",
         "title": "Russia - Level 4: Do Not Travel",
@@ -419,18 +433,18 @@
         "rawHash": "d18fde2d7c9a7660"
       },
       {
-        "id": "957c1136e1498296",
+        "id": "4dc84e94f7dace46",
         "title": "Croatia - Level 1: Exercise Normal Precautions",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/croatia-travel-advisory.html",
+        "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.hrv.html",
         "publishedAt": "2025-10-09T00:00:00.000Z",
-        "summary": "There were no changes to the advisory level. An area of increased risk was added. Advisory summary was updated. Advisory Summary Exercise normal precautions in Croatia. Some areas have increased risk. Read the entire Travel Advisory. Level 2: Exercise Increased Caution Karlovac and Lika-Senj counties Exercise increased caution in Karlovac and Lika-Senj counties due to landmines. According to the Croatian government, about 24.5 square kilometers in Croatia could have landmines. These areas are...",
+        "summary": "Exercise normal precaution in Croatia. Some areas have increased risk. Exercise normal precautions in Croatia. Some areas have increased risk.",
         "tags": [
           "travel",
           "warnings",
           "State Department",
           "USA"
         ],
-        "rawHash": "f1e6b213d7b0cb77"
+        "rawHash": "3612ef39861c148a"
       },
       {
         "id": "f8a01c287b5a1d87",
@@ -461,6 +475,20 @@
         "rawHash": "c0033f92b5f98527"
       },
       {
+        "id": "34eef1ee1247ae1b",
+        "title": "Equatorial Guinea - Level 2: Exercise Increased Caution",
+        "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.gnq.html",
+        "publishedAt": "2025-10-07T00:00:00.000Z",
+        "summary": "Exercise increased caution in Equatorial Guinea due to risk of crime, health, and arbitrary enforcement of laws. Crime Petty crime is common throughout the country. Local police may lack the resources to respond effectively to reports of crime, even serious crime. Health Medical services in Equatorial Guinea are limited. There are no adequate trauma or ambulance services. Even minor health issues may require medical evacuation at the traveler’s expense. Be sure to bring enough prescription me...",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "bb7d9a2fe59e74c2"
+      },
+      {
         "id": "aaf16644ff3af390",
         "title": "Maldives - Level 2: Exercise Increased Caution",
         "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/maldives-travel-advisory.html",
@@ -473,20 +501,6 @@
           "USA"
         ],
         "rawHash": "21660d3130f6f2f4"
-      },
-      {
-        "id": "0cc16832993ba996",
-        "title": "Equatorial Guinea - Level 2: Exercise Increased Caution",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/equatorial-guinea-travel-advisory.html",
-        "publishedAt": "2025-10-07T00:00:00.000Z",
-        "summary": "There was no change to the advisory level. The \"Other” risk indicator was added. Advisory summary was updated. Exercise Increased Caution in Equatorial Guinea due to risk of crime, health, and arbitrary enforcement of laws. Review our information on Travel to High-Risk Areas. Advisory summary: Crime Petty crime is common throughout the country. Local police may lack the resources to respond effectively to reports of crime, even serious crime. Health Medical services in Equatorial Guinea are l...",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "e1f683f8f24863a0"
       },
       {
         "id": "46dac79ef8b03e4b",
@@ -657,6 +671,20 @@
         "rawHash": "af43ef52c4469500"
       },
       {
+        "id": "f06997637af17b9e",
+        "title": "Egypt - Level 2: Exercise Increased Caution",
+        "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.egy.html",
+        "publishedAt": "2025-07-15T00:00:00.000Z",
+        "summary": "Exercise increased caution in Egypt due to terrorism, crime, and health. Some areas have increased risk. The U.S. Embassy has limited ability to help dual national U.S.-Egyptian citizens who are arrested or detained. Egyptian law considers dual citizens to be solely Egyptian citizens. Terrorism There is risk of terrorist violence, including terrorist attacks and other activity in Northern and Middle Sinai Peninsula. Visit the U.S. Department of State's country reports on terrorism to learn mo...",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "23f248f87e507516"
+      },
+      {
         "id": "ef093bfed7369cc4",
         "title": "Nigeria - Level 3: Reconsider Travel",
         "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/nigeria-travel-advisory.html",
@@ -669,20 +697,6 @@
           "USA"
         ],
         "rawHash": "6a2c4cf8c4256389"
-      },
-      {
-        "id": "75c5a77778d7a6fd",
-        "title": "Egypt - Level 2: Exercise Increased Caution",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/egypt-travel-advisory.html",
-        "publishedAt": "2025-07-15T00:00:00.000Z",
-        "summary": "Updated to reflect a change in Travel Advisory level. Exercise increased caution in Egypt due to terrorism, crime, and health. Some areas have increased risk. Read the entire Travel Advisory. Do not travel to: The Northern and Middle Sinai Peninsula due to terrorism. The Western Desert due to risk to safety and security unless traveling with a professionally licensed tour company. Egyptian border areas due to military zones. Country Summary: The U.S. Embassy has limited ability to help dual n...",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "2767e73e26d4c787"
       },
       {
         "id": "d3046a2d5141ad79",
@@ -769,18 +783,18 @@
         "rawHash": "64ff5b21aa4c0bde"
       },
       {
-        "id": "5886ccfea6b69410",
+        "id": "a45a978a5cd34c2b",
         "title": "Dominican Republic - Level 2: Exercise Increased Caution",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/dominican-republic-travel-advisory.html",
+        "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.dom.html",
         "publishedAt": "2025-06-12T00:00:00.000Z",
-        "summary": "Updated after periodic review with minor edits. Last updated June 18, 2024. Exercise increased caution in the Dominican Republic due to crime. Advisory Summary: Violent crime is a concern in the Dominican Republic despite more police presence in areas often visited by tourists. Do not display wealth and be wary of meeting individuals from online in secluded locations. If you decide to travel to the Dominican Republic, note that violent crime is a concern throughout the country affecting all r...",
+        "summary": "Exercise increased caution in Dominican Republic due to crime. Violent crime is a concern in the Dominican Republic despite more police presence in areas often visited by tourists. Do not display wealth and be wary of meeting individuals from online in secluded locations.",
         "tags": [
           "travel",
           "warnings",
           "State Department",
           "USA"
         ],
-        "rawHash": "24283da89917da56"
+        "rawHash": "55372d2c4a084f15"
       },
       {
         "id": "e1f8233ddeb4ad39",
@@ -1259,18 +1273,18 @@
         "rawHash": "1d7c6baaedcd3602"
       },
       {
-        "id": "41d8b92ded091a35",
+        "id": "ca958e10a234ad1b",
         "title": "Czechia - Level 1: Exercise Normal Precautions",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/czechia-travel-advisory.html",
+        "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.cze.html",
         "publishedAt": "2025-04-28T00:00:00.000Z",
-        "summary": "Reissued after periodic review with minor edits. Exercise normal precautions in the Czechia. Read the country information page for additional information on travel to the Czechia. If you decide to travel to the Czechia: Enroll in the Smart Traveler Enrollment Program (STEP) to receive Alerts and make it easier to locate you in an emergency. Review the Country Security Report for the Czechia. Prepare a contingency plan for emergency situations. Review the Traveler’s Checklist. Visit the CDC pa...",
+        "summary": "Exercise normal precaution in Czechia. Czechia is generally a safe destination for travelers.",
         "tags": [
           "travel",
           "warnings",
           "State Department",
           "USA"
         ],
-        "rawHash": "1c211015044149eb"
+        "rawHash": "5409bebcba64c505"
       },
       {
         "id": "c167e4350924713e",
@@ -1315,18 +1329,18 @@
         "rawHash": "6d4b34041b83b4a7"
       },
       {
-        "id": "5fc625f81820526c",
+        "id": "234f038d2b7dcbd9",
         "title": "Colombia - Level 3: Reconsider Travel",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/colombia-travel-advisory.html",
+        "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.col.html",
         "publishedAt": "2025-04-17T00:00:00.000Z",
-        "summary": "Updated information on civil unrest and kidnapping. Reconsider travel to Colombia due to crime, terrorism, civil unrest, and kidnapping. Some areas have an increased risk. Read the entire Travel Advisory. Do Not Travel to: Arauca, Cauca (excluding Popayán), and Norte de Santander departments due to crime and terrorism. The Colombia-Venezuela border region due to crime, kidnapping, conflict between armed groups, and the risk of detention. Country Summary: Violent crime, like murder, assault, a...",
+        "summary": "Reconsider travel to Colombia due to crime, terrorism, civil unrest, and kidnapping. Some areas have an increased risk. Read the entire Travel Advisory. Violent crime is common in many areas in Colombia. This includes murder, assault, and robbery. In some places, organized crime is rampant. This includes extortion, robbery, and kidnapping. There is risk of terrorist violence, including terrorist attacks and other activity, in Colombia. Visit the U.S. Department of State's country reports on t...",
         "tags": [
           "travel",
           "warnings",
           "State Department",
           "USA"
         ],
-        "rawHash": "6d6254a0f0868fa3"
+        "rawHash": "6966397db23e4d2e"
       },
       {
         "id": "9eebd4e70d84f738",
@@ -1875,6 +1889,20 @@
         "rawHash": "0d508c1546c55ab0"
       },
       {
+        "id": "33110a19fc2f8eaa",
+        "title": "Costa Rica - Level 2: Exercise Increased Caution",
+        "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.cri.html",
+        "publishedAt": "2024-12-10T00:00:00.000Z",
+        "summary": "Exercise increased caution in Costa Rica due to crime. Petty crime is common throughout Costa Rica. Violent crime also affects tourists. This includes armed robbery, homicide, and sexual assault.",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "3d9847f33b597087"
+      },
+      {
         "id": "309cfaa8bdadae70",
         "title": "Honduras - Level 3: Reconsider Travel",
         "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/honduras-travel-advisory.html",
@@ -1887,20 +1915,6 @@
           "USA"
         ],
         "rawHash": "daef72886b020e95"
-      },
-      {
-        "id": "8b2f33dc2f8b4ed8",
-        "title": "Costa Rica - Level 2: Exercise Increased Caution",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/costa-rica-travel-advisory.html",
-        "publishedAt": "2024-12-10T00:00:00.000Z",
-        "summary": "Exercise increased caution in Costa Rica due to crime. Country Summary: Petty crime is common throughout Costa Rica. Violent crime, including armed robbery, homicide, and sexual assault, also affects tourists. Read the country information page for additional information on travel to Costa Rica. If you decide to travel to Costa Rica: Be aware of your surroundings. Avoid walking alone on poorly lit beaches or streets. It is not recommended to resist robbery attempts. Do not display signs of wea...",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "57335c2983268ade"
       },
       {
         "id": "2571a25833d6ad96",
@@ -2449,20 +2463,6 @@
         "rawHash": "9daf76e226b80963"
       },
       {
-        "id": "e9c02cd8f07b180c",
-        "title": "Iceland - Level 1: Exercise Normal Precautions",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/iceland-travel-advisory.html",
-        "publishedAt": "2024-08-22T00:00:00.000Z",
-        "summary": "Reissued after periodic review without changes. Exercise normal precautions in Iceland. Read the country information page for additional information on travel to Iceland. If you decide to travel to Iceland: Enroll in the Smart Traveler Enrollment Program (STEP) to receive Alerts and make it easier to locate you in an emergency. Follow the Department of State on Facebook and X/Twitter. Review the Country Security Report for Iceland. Visit the CDC page for the latest Travel Health Information r...",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "6c63244da30766ab"
-      },
-      {
         "id": "ad4bd91f4a3a1e52",
         "title": "Barbados - Level 1: Exercise Normal Precautions",
         "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/barbados-travel-advisory.html",
@@ -2983,7 +2983,7 @@
     ]
   },
   "uk-fcdo-usa": {
-    "lastFetchedAt": "2026-01-03T23:30:31.924Z",
+    "lastFetchedAt": "2026-01-03T23:33:31.223Z",
     "ok": true,
     "error": null,
     "changeCount": 1,
@@ -2992,7 +2992,7 @@
         "id": "75e22ce1863546ec",
         "title": "UK FCDO - USA Travel Advice:   USA travel advice - GOV.UK\n",
         "link": "https://www.gov.uk/foreign-travel-advice/usa",
-        "publishedAt": "2026-01-03T23:30:31.924Z",
+        "publishedAt": "2026-01-03T23:33:31.223Z",
         "summary": "FCDO travel advice for USA. Includes safety and security, insurance, entry requirements and legal differences.",
         "tags": [
           "travel",
@@ -3001,12 +3001,12 @@
           "foreign advisory",
           "USA"
         ],
-        "rawHash": "ea04d77a490b5d91"
+        "rawHash": "f9ad3c2873cf78fc"
       }
     ]
   },
   "canada-pr": {
-    "lastFetchedAt": "2026-01-03T23:30:32.440Z",
+    "lastFetchedAt": "2026-01-03T23:33:31.729Z",
     "ok": true,
     "error": null,
     "changeCount": 0,
@@ -3015,7 +3015,7 @@
         "id": "c69aca117f376a77",
         "title": "Canada - Puerto Rico Travel Advice: Travel advice and advisories for Puerto Rico",
         "link": "https://travel.gc.ca/destinations/puerto-rico",
-        "publishedAt": "2026-01-03T23:30:32.440Z",
+        "publishedAt": "2026-01-03T23:33:31.729Z",
         "summary": "Travel Advice and Advisories from the Government of Canada for Puerto Rico",
         "tags": [
           "travel",
@@ -3028,11 +3028,27 @@
     ]
   },
   "nws-alerts-us": {
-    "lastFetchedAt": "2026-01-03T23:30:30.270Z",
+    "lastFetchedAt": "2026-01-03T23:33:30.544Z",
     "ok": true,
     "error": null,
-    "changeCount": 2,
+    "changeCount": 0,
     "items": [
+      {
+        "id": "230c907e43d65d4a",
+        "title": "Special Marine Warning issued January 3 at 5:30PM CST until January 3 at 6:30PM CST by NWS Tallahassee FL",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T17:30:00-06:00",
+        "summary": "SMWTAE The National Weather Service in Tallahassee has issued a * Special Marine Warning for... Coastal Waters from Mexico Beach to Apalachicola out 20 NM... Coastal waters from Okaloosa-Walton County Line to Mexico Beach out 20 NM... Waters from Mexico Beach to Apalachicola FL from 20 to 60 NM... Waters from Okaloosa-Walton County Line to Mexico Beach from 20 to 60 NM... * Until 630 PM CST. * At 530 PM CST, strong thunderstorms were located along a line extending from 6 nm east of Okaloosa D...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Special Marine Warning"
+        ],
+        "rawHash": "c1c14ff5d7c5ef70"
+      },
       {
         "id": "bd77d70e79feb042",
         "title": "Special Weather Statement issued January 3 at 3:23PM PST by NWS Hanford CA",
@@ -3258,22 +3274,6 @@
         "rawHash": "5198a4376473ecac"
       },
       {
-        "id": "eb5abd12e870ea75",
-        "title": "Winter Storm Watch issued January 3 at 1:28PM AKST until January 7 at 3:00AM AKST by NWS Juneau AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T13:28:00-09:00",
-        "summary": "...HEAVY SNOW RETURNS TO SOUTHEAST ALASKA ON MONDAY... ..A weather system arriving late Sunday night will sweep into southeast Alaska on Monday, bringing with it heavy snow across the region. An initial warmup moving up from the south through the afternoon and overnight hours on Monday will result in some locations changing over to a rain and snow mix along the Icy Strait Corridor from Elfin Cove to Gustavus and Juneau, as well as areas farther to the south. However, weakening winds combined ...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Winter Storm Watch"
-        ],
-        "rawHash": "ec687c3d5a6aa7a2"
-      },
-      {
         "id": "fb5063937855c5c9",
         "title": "Winter Storm Watch issued January 3 at 1:28PM AKST until January 7 at 3:00AM AKST by NWS Juneau AK",
         "link": "http://www.weather.gov",
@@ -3288,6 +3288,22 @@
           "Winter Storm Watch"
         ],
         "rawHash": "1e083324e09bfbe3"
+      },
+      {
+        "id": "76d82208f3bccb4e",
+        "title": "Winter Storm Watch issued January 3 at 1:28PM AKST until January 7 at 3:00AM AKST by NWS Juneau AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T13:28:00-09:00",
+        "summary": "...HEAVY SNOW RETURNS TO SOUTHEAST ALASKA ON MONDAY... ..A weather system arriving late Sunday night will sweep into southeast Alaska on Monday, bringing with it heavy snow across the region. An initial warmup moving up from the south through the afternoon and overnight hours on Monday will result in some locations changing over to a rain and snow mix along the Icy Strait Corridor from Elfin Cove to Gustavus and Juneau, as well as areas farther to the south. However, weakening winds combined ...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Winter Storm Watch"
+        ],
+        "rawHash": "bff88088d63aeff1"
       },
       {
         "id": "e307f3c2a58bb086",
@@ -3306,7 +3322,7 @@
         "rawHash": "4df5e7ddc14cf622"
       },
       {
-        "id": "76d82208f3bccb4e",
+        "id": "eb5abd12e870ea75",
         "title": "Winter Storm Watch issued January 3 at 1:28PM AKST until January 7 at 3:00AM AKST by NWS Juneau AK",
         "link": "http://www.weather.gov",
         "publishedAt": "2026-01-03T13:28:00-09:00",
@@ -3319,7 +3335,7 @@
           "national",
           "Winter Storm Watch"
         ],
-        "rawHash": "bff88088d63aeff1"
+        "rawHash": "ec687c3d5a6aa7a2"
       },
       {
         "id": "68c1b6e7fe9d2052",
@@ -3450,22 +3466,6 @@
         "rawHash": "22d3057e2a2d2db0"
       },
       {
-        "id": "b9a21e2d83c2e93d",
-        "title": "Winter Storm Watch issued January 3 at 12:36PM AKST until January 6 at 3:00AM AKST by NWS Fairbanks AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T12:36:00-09:00",
-        "summary": "* WHAT...Heavy snow possible. Total snow accumulations of 5 to 10 inches possible. Winds could gust as high as 35 mph. * WHERE...Lower Yukon and Innoko Valleys, North Slopes of the Western Alaska Range, and Upper Kuskokwim Valley. * WHEN...From Sunday evening through late Monday night. * IMPACTS...Travel could be very difficult. Areas of blowing snow could significantly reduce visibility.",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Winter Storm Watch"
-        ],
-        "rawHash": "c4fee236a139b675"
-      },
-      {
         "id": "2659ec9f1690ebad",
         "title": "Winter Storm Watch issued January 3 at 12:36PM AKST until January 6 at 3:00AM AKST by NWS Fairbanks AK",
         "link": "http://www.weather.gov",
@@ -3480,6 +3480,22 @@
           "Winter Storm Watch"
         ],
         "rawHash": "067406cdbc045ce4"
+      },
+      {
+        "id": "b9a21e2d83c2e93d",
+        "title": "Winter Storm Watch issued January 3 at 12:36PM AKST until January 6 at 3:00AM AKST by NWS Fairbanks AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T12:36:00-09:00",
+        "summary": "* WHAT...Heavy snow possible. Total snow accumulations of 5 to 10 inches possible. Winds could gust as high as 35 mph. * WHERE...Lower Yukon and Innoko Valleys, North Slopes of the Western Alaska Range, and Upper Kuskokwim Valley. * WHEN...From Sunday evening through late Monday night. * IMPACTS...Travel could be very difficult. Areas of blowing snow could significantly reduce visibility.",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Winter Storm Watch"
+        ],
+        "rawHash": "c4fee236a139b675"
       },
       {
         "id": "bed298189a15f3b3",
@@ -4666,11 +4682,11 @@
         "rawHash": "f08ed700ff0b60fb"
       },
       {
-        "id": "3db47f055e01ca54",
+        "id": "71b3e6cd54acb3fb",
         "title": "Storm Warning issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
         "link": "http://www.weather.gov",
         "publishedAt": "2026-01-03T03:56:00-09:00",
-        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...SE wind 15 kt becoming E 30 kt in the afternoon. Seas 13 ft. Rain. .TONIGHT...S wind 45 kt. Seas 18 ft building to 28 ft after midnight. Rain. .SUN...W wind 60 kt. Seas 40 ft. Rain shower...",
+        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...SE wind 20 kt. Seas 11 ft. Rain. .TONIGHT...S wind 35 kt increasing to 45 kt after midnight. Seas 15 ft building to 23 ft after midnight. Rain. .SUN...S wind 50 kt becoming SW 60 kt in th...",
         "tags": [
           "weather",
           "alerts",
@@ -4679,7 +4695,7 @@
           "national",
           "Storm Warning"
         ],
-        "rawHash": "d31287facb10471e"
+        "rawHash": "c73161638dc48755"
       },
       {
         "id": "4cdbf116ee155d73",
@@ -4698,20 +4714,20 @@
         "rawHash": "de025aee6551d280"
       },
       {
-        "id": "0beb80bb31eac98a",
-        "title": "Gale Warning issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
+        "id": "0ef9c01c78903827",
+        "title": "Storm Warning issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
         "link": "http://www.weather.gov",
         "publishedAt": "2026-01-03T03:56:00-09:00",
-        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...E wind 20 kt. Snow. .TONIGHT...E wind 20 kt. .SUN...E wind 25 kt increasing to 40 kt in the afternoon. Snow. .SUN NIGHT...E wind 30 kt. .MON...NW wind 35 kt. .TUE...NW wind 20 kt. .WED......",
+        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...Variable wind 10 kt becoming SE 20 kt in the afternoon. Seas 8 ft. Rain. .TONIGHT...SE wind 30 kt becoming S 40 kt after midnight. Seas 13 ft. Rain. .SUN...S wind 45 kt becoming SW 60 kt ...",
         "tags": [
           "weather",
           "alerts",
           "USA",
           "NWS",
           "national",
-          "Gale Warning"
+          "Storm Warning"
         ],
-        "rawHash": "7195008e53692cf7"
+        "rawHash": "2696493b8e0b5325"
       },
       {
         "id": "72f027d36fdf1781",
@@ -4730,22 +4746,6 @@
         "rawHash": "38353a57e66e265c"
       },
       {
-        "id": "12aa262b9cf3d9eb",
-        "title": "Storm Warning issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T03:56:00-09:00",
-        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...W wind 15 kt. Seas 8 ft. .TONIGHT...S wind 30 kt. Seas 7 ft building to 11 ft after midnight. Rain. .SUN...SW wind 35 kt increasing to 50 kt in the afternoon. Seas 15 ft building to 22 ft...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Storm Warning"
-        ],
-        "rawHash": "2508145113a2585e"
-      },
-      {
         "id": "7640a6d649dedeb5",
         "title": "Gale Warning issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
         "link": "http://www.weather.gov",
@@ -4760,6 +4760,22 @@
           "Gale Warning"
         ],
         "rawHash": "d3400bfeb030c3e9"
+      },
+      {
+        "id": "12aa262b9cf3d9eb",
+        "title": "Storm Warning issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T03:56:00-09:00",
+        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...W wind 15 kt. Seas 8 ft. .TONIGHT...S wind 30 kt. Seas 7 ft building to 11 ft after midnight. Rain. .SUN...SW wind 35 kt increasing to 50 kt in the afternoon. Seas 15 ft building to 22 ft...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Storm Warning"
+        ],
+        "rawHash": "2508145113a2585e"
       },
       {
         "id": "4342cc0a7b6ed38f",
@@ -4778,27 +4794,27 @@
         "rawHash": "a08a4a5d92abc576"
       },
       {
-        "id": "0ef9c01c78903827",
-        "title": "Storm Warning issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
+        "id": "0beb80bb31eac98a",
+        "title": "Gale Warning issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
         "link": "http://www.weather.gov",
         "publishedAt": "2026-01-03T03:56:00-09:00",
-        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...Variable wind 10 kt becoming SE 20 kt in the afternoon. Seas 8 ft. Rain. .TONIGHT...SE wind 30 kt becoming S 40 kt after midnight. Seas 13 ft. Rain. .SUN...S wind 45 kt becoming SW 60 kt ...",
+        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...E wind 20 kt. Snow. .TONIGHT...E wind 20 kt. .SUN...E wind 25 kt increasing to 40 kt in the afternoon. Snow. .SUN NIGHT...E wind 30 kt. .MON...NW wind 35 kt. .TUE...NW wind 20 kt. .WED......",
         "tags": [
           "weather",
           "alerts",
           "USA",
           "NWS",
           "national",
-          "Storm Warning"
+          "Gale Warning"
         ],
-        "rawHash": "2696493b8e0b5325"
+        "rawHash": "7195008e53692cf7"
       },
       {
-        "id": "71b3e6cd54acb3fb",
+        "id": "3db47f055e01ca54",
         "title": "Storm Warning issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
         "link": "http://www.weather.gov",
         "publishedAt": "2026-01-03T03:56:00-09:00",
-        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...SE wind 20 kt. Seas 11 ft. Rain. .TONIGHT...S wind 35 kt increasing to 45 kt after midnight. Seas 15 ft building to 23 ft after midnight. Rain. .SUN...S wind 50 kt becoming SW 60 kt in th...",
+        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...SE wind 15 kt becoming E 30 kt in the afternoon. Seas 13 ft. Rain. .TONIGHT...S wind 45 kt. Seas 18 ft building to 28 ft after midnight. Rain. .SUN...W wind 60 kt. Seas 40 ft. Rain shower...",
         "tags": [
           "weather",
           "alerts",
@@ -4807,7 +4823,7 @@
           "national",
           "Storm Warning"
         ],
-        "rawHash": "c73161638dc48755"
+        "rawHash": "d31287facb10471e"
       },
       {
         "id": "9cfe095c58247d47",
@@ -5818,22 +5834,6 @@
         "rawHash": "8b4bedabf7d08e0f"
       },
       {
-        "id": "d0004d541d8a6b0c",
-        "title": "Heavy Freezing Spray Warning issued January 2 at 3:49PM AKST until January 3 at 5:00PM AKST by NWS Fairbanks AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-02T15:49:00-09:00",
-        "summary": "Northwestern Alaska Coastal Waters out 100 NM Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height. .TONIGHT...E winds 30 kt. Seas 10 ft. Blowing snow. Heavy freezing spray. .SAT...E winds 30 kt. Seas 12 ft. Blowing snow. Heavy freezing spray. .SAT NIGHT...E winds 30 kt. Seas 12 ft. Blowing snow. Heavy freezing spray. .SUN...E winds 45 kt. Seas 17 ft. Blowing snow. Heavy fr...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Heavy Freezing Spray Warning"
-        ],
-        "rawHash": "1fb361829073f3e9"
-      },
-      {
         "id": "3c41cb736ab343b1",
         "title": "Brisk Wind Advisory issued January 2 at 3:49PM AKST until January 3 at 5:00PM AKST by NWS Fairbanks AK",
         "link": "http://www.weather.gov",
@@ -5848,6 +5848,22 @@
           "Brisk Wind Advisory"
         ],
         "rawHash": "ce2ac1e533d81a72"
+      },
+      {
+        "id": "d0004d541d8a6b0c",
+        "title": "Heavy Freezing Spray Warning issued January 2 at 3:49PM AKST until January 3 at 5:00PM AKST by NWS Fairbanks AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-02T15:49:00-09:00",
+        "summary": "Northwestern Alaska Coastal Waters out 100 NM Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height. .TONIGHT...E winds 30 kt. Seas 10 ft. Blowing snow. Heavy freezing spray. .SAT...E winds 30 kt. Seas 12 ft. Blowing snow. Heavy freezing spray. .SAT NIGHT...E winds 30 kt. Seas 12 ft. Blowing snow. Heavy freezing spray. .SUN...E winds 45 kt. Seas 17 ft. Blowing snow. Heavy fr...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Heavy Freezing Spray Warning"
+        ],
+        "rawHash": "1fb361829073f3e9"
       },
       {
         "id": "03f6740016d088f5",
@@ -5914,22 +5930,6 @@
         "rawHash": "9705f5406c5614f1"
       },
       {
-        "id": "063a2de200087263",
-        "title": "Storm Warning issued January 2 at 3:48PM AKST until January 4 at 5:00AM AKST by NWS Anchorage AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-02T15:48:00-09:00",
-        "summary": "Offshore Waters Forecast for the Bering Sea Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TONIGHT...SW wind 25 to 40 kt. Seas 11 to 19 ft. .SAT...SW wind 20 to 30 kt becoming S 10 to 25 kt in the afternoon. Seas 11 to 18 ft. .SAT NIGHT...E wind 35 to 50 kt. Seas 11 to 19 ft. Snow and rain. .SUN...E wind 35 to 50 kt. Seas 14 to 22 ft. .SUN NIGHT...NW wind 40 to 55 kt....",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Storm Warning"
-        ],
-        "rawHash": "e42904db6577fc41"
-      },
-      {
         "id": "db90201298b093e7",
         "title": "Gale Warning issued January 2 at 3:48PM AKST until January 4 at 5:00AM AKST by NWS Anchorage AK",
         "link": "http://www.weather.gov",
@@ -5944,6 +5944,22 @@
           "Gale Warning"
         ],
         "rawHash": "d4080851ad7254ac"
+      },
+      {
+        "id": "063a2de200087263",
+        "title": "Storm Warning issued January 2 at 3:48PM AKST until January 4 at 5:00AM AKST by NWS Anchorage AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-02T15:48:00-09:00",
+        "summary": "Offshore Waters Forecast for the Bering Sea Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TONIGHT...SW wind 25 to 40 kt. Seas 11 to 19 ft. .SAT...SW wind 20 to 30 kt becoming S 10 to 25 kt in the afternoon. Seas 11 to 18 ft. .SAT NIGHT...E wind 35 to 50 kt. Seas 11 to 19 ft. Snow and rain. .SUN...E wind 35 to 50 kt. Seas 14 to 22 ft. .SUN NIGHT...NW wind 40 to 55 kt....",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Storm Warning"
+        ],
+        "rawHash": "e42904db6577fc41"
       },
       {
         "id": "b38fa498060a6404",
@@ -6170,22 +6186,6 @@
         "rawHash": "f51e62d172cd8998"
       },
       {
-        "id": "9f2b1298183ca2e7",
-        "title": "Gale Warning issued January 2 at 2:19PM AKST until January 3 at 5:00PM AKST by NWS Juneau AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-02T14:19:00-09:00",
-        "summary": "Southeast Alaska Inside Waters from Dixon Entrance to Skagway Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one-third of the combined windwave and swell height. .TONIGHT...N wind 40 kt. Seas 10 ft. Light freezing spray. .SAT...N wind 35 kt. Gusts to 50 kt. Seas 12 ft. Freezing spray. .SAT NIGHT...N wind 30 kt. Gusts to 45 kt. Seas 12 ft. Freezing spray. .SUN...N gale to 35 kt. Seas 12 ft. Freezing spray. .SUN NIGHT...N ...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Gale Warning"
-        ],
-        "rawHash": "88e9898e5d0ab0a9"
-      },
-      {
         "id": "c4d256c353bf09c0",
         "title": "Heavy Freezing Spray Warning issued January 2 at 2:19PM AKST until January 3 at 5:00PM AKST by NWS Juneau AK",
         "link": "http://www.weather.gov",
@@ -6200,6 +6200,22 @@
           "Heavy Freezing Spray Warning"
         ],
         "rawHash": "c7efc582a09da02f"
+      },
+      {
+        "id": "9f2b1298183ca2e7",
+        "title": "Gale Warning issued January 2 at 2:19PM AKST until January 3 at 5:00PM AKST by NWS Juneau AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-02T14:19:00-09:00",
+        "summary": "Southeast Alaska Inside Waters from Dixon Entrance to Skagway Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one-third of the combined windwave and swell height. .TONIGHT...N wind 40 kt. Seas 10 ft. Light freezing spray. .SAT...N wind 35 kt. Gusts to 50 kt. Seas 12 ft. Freezing spray. .SAT NIGHT...N wind 30 kt. Gusts to 45 kt. Seas 12 ft. Freezing spray. .SUN...N gale to 35 kt. Seas 12 ft. Freezing spray. .SUN NIGHT...N ...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Gale Warning"
+        ],
+        "rawHash": "88e9898e5d0ab0a9"
       },
       {
         "id": "5c0cc63ba75f659b",
@@ -6458,11 +6474,11 @@
         "rawHash": "7fced08787a8ecf9"
       },
       {
-        "id": "d68f62fbb8e8cedc",
+        "id": "c36c5ea8a11df1a8",
         "title": "Small Craft Advisory issued January 2 at 4:49AM AKST until January 3 at 5:00PM AKST by NWS Anchorage AK",
         "link": "http://www.weather.gov",
         "publishedAt": "2026-01-02T04:49:00-09:00",
-        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...SW wind 25 kt becoming S 15 kt in the afternoon. Seas 13 ft. .TONIGHT...SE wind 15 kt. Seas 10 ft. .SAT...SW wind 25 kt. Seas 8 ft. .SAT NIGHT...SE wind 30 kt. Seas 9 ft. .SUN...S wind 45...",
+        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...E wind 25 kt. Seas in ice free waters 4 ft. Freezing spray. .TONIGHT...NE wind 20 kt. Seas in ice free waters 6 ft. Freezing spray. .SAT...E wind 25 kt. Seas in ice free waters 6 ft. Free...",
         "tags": [
           "weather",
           "alerts",
@@ -6471,7 +6487,7 @@
           "national",
           "Small Craft Advisory"
         ],
-        "rawHash": "617b874cf6ed40b8"
+        "rawHash": "7e2d228f3f3aa443"
       },
       {
         "id": "dea89d748b6f443a",
@@ -6506,22 +6522,6 @@
         "rawHash": "d5bc939f297f6626"
       },
       {
-        "id": "156ced1b701ca0a9",
-        "title": "Gale Warning issued January 2 at 4:49AM AKST until January 3 at 5:00PM AKST by NWS Anchorage AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-02T04:49:00-09:00",
-        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...S wind 30 kt. Seas 9 ft. .TONIGHT...SW wind 30 kt. Seas 12 ft. .SAT...SW wind 20 kt becoming SE 35 kt in the afternoon. Seas 12 ft. Rain. .SAT NIGHT...SE wind 45 kt. Seas 19 ft. .SUN...SW...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Gale Warning"
-        ],
-        "rawHash": "b58828122d3cf3a1"
-      },
-      {
         "id": "501e3d6e8f4bc552",
         "title": "Small Craft Advisory issued January 2 at 4:49AM AKST until January 3 at 5:00PM AKST by NWS Anchorage AK",
         "link": "http://www.weather.gov",
@@ -6536,6 +6536,22 @@
           "Small Craft Advisory"
         ],
         "rawHash": "f9d6fc63592ab928"
+      },
+      {
+        "id": "156ced1b701ca0a9",
+        "title": "Gale Warning issued January 2 at 4:49AM AKST until January 3 at 5:00PM AKST by NWS Anchorage AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-02T04:49:00-09:00",
+        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...S wind 30 kt. Seas 9 ft. .TONIGHT...SW wind 30 kt. Seas 12 ft. .SAT...SW wind 20 kt becoming SE 35 kt in the afternoon. Seas 12 ft. Rain. .SAT NIGHT...SE wind 45 kt. Seas 19 ft. .SUN...SW...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Gale Warning"
+        ],
+        "rawHash": "b58828122d3cf3a1"
       },
       {
         "id": "ffe9ee02f807e46e",
@@ -6618,11 +6634,11 @@
         "rawHash": "4fa11dd35e193f45"
       },
       {
-        "id": "c36c5ea8a11df1a8",
+        "id": "d68f62fbb8e8cedc",
         "title": "Small Craft Advisory issued January 2 at 4:49AM AKST until January 3 at 5:00PM AKST by NWS Anchorage AK",
         "link": "http://www.weather.gov",
         "publishedAt": "2026-01-02T04:49:00-09:00",
-        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...E wind 25 kt. Seas in ice free waters 4 ft. Freezing spray. .TONIGHT...NE wind 20 kt. Seas in ice free waters 6 ft. Freezing spray. .SAT...E wind 25 kt. Seas in ice free waters 6 ft. Free...",
+        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...SW wind 25 kt becoming S 15 kt in the afternoon. Seas 13 ft. .TONIGHT...SE wind 15 kt. Seas 10 ft. .SAT...SW wind 25 kt. Seas 8 ft. .SAT NIGHT...SE wind 30 kt. Seas 9 ft. .SUN...S wind 45...",
         "tags": [
           "weather",
           "alerts",
@@ -6631,7 +6647,7 @@
           "national",
           "Small Craft Advisory"
         ],
-        "rawHash": "7e2d228f3f3aa443"
+        "rawHash": "617b874cf6ed40b8"
       },
       {
         "id": "3f60a331e0976854",
@@ -6668,7 +6684,7 @@
     ]
   },
   "canada-usa": {
-    "lastFetchedAt": "2026-01-03T23:30:32.286Z",
+    "lastFetchedAt": "2026-01-03T23:33:31.562Z",
     "ok": true,
     "error": null,
     "changeCount": 0,
@@ -6677,7 +6693,7 @@
         "id": "e1ef21b111fbb961",
         "title": "Canada - USA Travel Advice: Travel advice and advisories for United States (USA)",
         "link": "https://travel.gc.ca/destinations/united-states",
-        "publishedAt": "2026-01-03T23:30:32.286Z",
+        "publishedAt": "2026-01-03T23:33:31.561Z",
         "summary": "Travel Advice and Advisories from the Government of Canada for United States (USA)",
         "tags": [
           "travel",

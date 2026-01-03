@@ -46,10 +46,11 @@ const alertCategories = [
   {
     id: "airspace",
     title: "Airspace Restrictions",
-    description: "FAA Temporary Flight Restrictions (TFRs) affecting Puerto Rico and USVI airspace",
+    description: "FAA Temporary Flight Restrictions (TFRs) affecting US airspace",
     icon: GiAirplaneDeparture,
     color: "text-blue-600 dark:text-blue-400",
     bgColor: "bg-blue-500/10",
+    filterQuery: "TFR",
   },
   {
     id: "weather",
@@ -58,6 +59,7 @@ const alertCategories = [
     icon: WiHurricane,
     color: "text-amber-600 dark:text-amber-400",
     bgColor: "bg-amber-500/10",
+    filterQuery: "weather",
   },
   {
     id: "travel",
@@ -66,14 +68,16 @@ const alertCategories = [
     icon: MdTravelExplore,
     color: "text-green-600 dark:text-green-400",
     bgColor: "bg-green-500/10",
+    filterQuery: "State Department",
   },
   {
     id: "foreign",
     title: "Foreign Advisories",
-    description: "International government advisories about travel to Puerto Rico and the US",
+    description: "International government advisories about travel to the US",
     icon: FaGlobeAmericas,
     color: "text-purple-600 dark:text-purple-400",
     bgColor: "bg-purple-500/10",
+    filterQuery: "foreign advisory",
   },
   {
     id: "regional",
@@ -82,6 +86,7 @@ const alertCategories = [
     icon: GiIsland,
     color: "text-teal-600 dark:text-teal-400",
     bgColor: "bg-teal-500/10",
+    filterQuery: "Puerto Rico",
   },
   {
     id: "warnings",
@@ -90,6 +95,7 @@ const alertCategories = [
     icon: MdOutlineWarningAmber,
     color: "text-red-600 dark:text-red-400",
     bgColor: "bg-red-500/10",
+    filterQuery: "warning",
   },
 ];
 
@@ -132,14 +138,22 @@ function HeroSection() {
 }
 
 function AlertCategoryCard({ 
-  category 
+  category,
+  onClick,
+  isActive,
 }: { 
-  category: typeof alertCategories[0] 
+  category: typeof alertCategories[0];
+  onClick: () => void;
+  isActive: boolean;
 }) {
   const Icon = category.icon;
   
   return (
-    <Card className="h-full hover-elevate" data-testid={`card-category-${category.id}`}>
+    <Card 
+      className={`h-full cursor-pointer transition-all hover-elevate ${isActive ? "ring-2 ring-primary" : ""}`}
+      onClick={onClick}
+      data-testid={`card-category-${category.id}`}
+    >
       <CardContent className="p-6">
         <div className="flex flex-col gap-4">
           <div className={`w-12 h-12 rounded-md ${category.bgColor} flex items-center justify-center`}>
@@ -151,25 +165,41 @@ function AlertCategoryCard({
               {category.description}
             </p>
           </div>
+          {isActive && (
+            <Badge variant="secondary" className="w-fit text-xs">
+              Active Filter
+            </Badge>
+          )}
         </div>
       </CardContent>
     </Card>
   );
 }
 
-function AlertCategoriesSection() {
+function AlertCategoriesSection({
+  onCategoryClick,
+  activeFilter,
+}: {
+  onCategoryClick: (filterQuery: string) => void;
+  activeFilter: string;
+}) {
   return (
     <section className="py-12 bg-muted/30">
       <div className="max-w-7xl mx-auto px-4 lg:px-8">
         <div className="text-center mb-8">
           <h2 className="text-2xl font-semibold mb-2">Types of Alerts We Monitor</h2>
           <p className="text-muted-foreground">
-            Comprehensive coverage of safety and security indicators from trusted official sources
+            Click a category to filter alerts. Comprehensive coverage from trusted official sources.
           </p>
         </div>
         <div className="grid gap-4 md:gap-6 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
           {alertCategories.map((category) => (
-            <AlertCategoryCard key={category.id} category={category} />
+            <AlertCategoryCard 
+              key={category.id} 
+              category={category}
+              onClick={() => onCategoryClick(category.filterQuery)}
+              isActive={activeFilter === category.filterQuery}
+            />
           ))}
         </div>
       </div>
@@ -478,6 +508,18 @@ export default function Dashboard() {
     }
   };
 
+  const handleCategoryClick = (filterQuery: string) => {
+    if (appliedFilters.q === filterQuery) {
+      setSearchQuery("");
+      setAppliedFilters({ sourceId: "all", q: "" });
+    } else {
+      setSearchQuery(filterQuery);
+      setSelectedSource("all");
+      setAppliedFilters({ sourceId: "all", q: filterQuery });
+    }
+    document.getElementById("sources-section")?.scrollIntoView({ behavior: "smooth" });
+  };
+
   const lastRefreshed = sourcesQuery.data?.reduce((latest, source) => {
     if (!source.lastFetchedAt) return latest;
     const date = new Date(source.lastFetchedAt);
@@ -525,7 +567,10 @@ export default function Dashboard() {
       </header>
 
       <HeroSection />
-      <AlertCategoriesSection />
+      <AlertCategoriesSection 
+        onCategoryClick={handleCategoryClick}
+        activeFilter={appliedFilters.q}
+      />
 
       <main className="max-w-7xl mx-auto px-4 lg:px-8 py-8 space-y-8" id="sources-section">
         <section className="space-y-4">
