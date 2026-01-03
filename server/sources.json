@@ -1,0 +1,50 @@
+[
+  {
+    "id": "faa-tfr",
+    "label": "FAA TFR (Temporary Flight Restrictions)",
+    "type": "json",
+    "url": "https://tfr.faa.gov/tfr3/export/json",
+    "pollMinutes": 15,
+    "tags": ["airspace", "TFR", "aviation", "FAA"]
+  },
+  {
+    "id": "nws-alerts-pr",
+    "label": "NWS Alerts - Puerto Rico",
+    "type": "json",
+    "url": "https://api.weather.gov/alerts/active?area=PR",
+    "pollMinutes": 5,
+    "tags": ["weather", "alerts", "Puerto Rico", "NWS"]
+  },
+  {
+    "id": "nws-alerts-vi",
+    "label": "NWS Alerts - Virgin Islands",
+    "type": "json",
+    "url": "https://api.weather.gov/alerts/active?area=VI",
+    "pollMinutes": 5,
+    "tags": ["weather", "alerts", "USVI", "Virgin Islands", "NWS"]
+  },
+  {
+    "id": "state-dept-travel",
+    "label": "US State Dept Travel Alerts",
+    "type": "rss",
+    "url": "https://travel.state.gov/_res/rss/TAsTWs.xml",
+    "pollMinutes": 30,
+    "tags": ["travel", "warnings", "State Department", "USA"]
+  },
+  {
+    "id": "uk-fcdo-usa",
+    "label": "UK FCDO - USA Travel Advice",
+    "type": "html-watch",
+    "url": "https://www.gov.uk/foreign-travel-advice/usa",
+    "pollMinutes": 60,
+    "tags": ["travel", "UK", "FCDO", "foreign advisory"]
+  },
+  {
+    "id": "canada-pr",
+    "label": "Canada - Puerto Rico Travel Advice",
+    "type": "html-watch",
+    "url": "https://travel.gc.ca/destinations/puerto-rico",
+    "pollMinutes": 60,
+    "tags": ["travel", "Canada", "Puerto Rico", "foreign advisory"]
+  }
+]

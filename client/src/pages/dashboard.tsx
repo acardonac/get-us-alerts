@@ -1,0 +1,542 @@
+import { useState } from "react";
+import { useQuery, useMutation } from "@tanstack/react-query";
+import { queryClient, apiRequest } from "@/lib/queryClient";
+import type { SourceStatus, NormalizedItem } from "@shared/schema";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { Badge } from "@/components/ui/badge";
+import { Input } from "@/components/ui/input";
+import {
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from "@/components/ui/select";
+import { Skeleton } from "@/components/ui/skeleton";
+import {
+  RefreshCw,
+  CheckCircle,
+  AlertTriangle,
+  Clock,
+  ExternalLink,
+  Search,
+  Filter,
+  Shield,
+  Radio,
+} from "lucide-react";
+import { formatDistanceToNow, format } from "date-fns";
+
+function SourceCard({
+  source,
+  onRefresh,
+  isRefreshing,
+}: {
+  source: SourceStatus;
+  onRefresh: (sourceId: string) => void;
+  isRefreshing: boolean;
+}) {
+  const typeColors: Record<string, string> = {
+    json: "bg-blue-500/10 text-blue-700 dark:text-blue-400",
+    rss: "bg-orange-500/10 text-orange-700 dark:text-orange-400",
+    "html-watch": "bg-purple-500/10 text-purple-700 dark:text-purple-400",
+  };
+
+  const formatTime = (dateStr: string | null) => {
+    if (!dateStr) return "Never";
+    try {
+      return formatDistanceToNow(new Date(dateStr), { addSuffix: true });
+    } catch {
+      return "Unknown";
+    }
+  };
+
+  const truncateUrl = (url: string, maxLen = 40) => {
+    if (url.length <= maxLen) return url;
+    return url.substring(0, maxLen) + "...";
+  };
+
+  return (
+    <Card className="h-full flex flex-col" data-testid={`card-source-${source.id}`}>
+      <CardHeader className="pb-3">
+        <div className="flex items-start justify-between gap-2 flex-wrap">
+          <CardTitle className="text-base font-medium leading-tight">
+            {source.label}
+          </CardTitle>
+          <Badge
+            variant="secondary"
+            className={`text-xs font-medium shrink-0 ${typeColors[source.type] || ""}`}
+          >
+            {source.type}
+          </Badge>
+        </div>
+      </CardHeader>
+      <CardContent className="flex-1 flex flex-col gap-4">
+        <div className="space-y-2 flex-1">
+          <a
+            href={source.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-xs font-mono text-muted-foreground hover:text-foreground transition-colors flex items-center gap-1 group"
+            title={source.url}
+            data-testid={`link-source-url-${source.id}`}
+          >
+            <span className="truncate">{truncateUrl(source.url)}</span>
+            <ExternalLink className="w-3 h-3 opacity-0 group-hover:opacity-100 transition-opacity shrink-0" />
+          </a>
+          <div className="flex items-center gap-1.5 text-xs text-muted-foreground">
+            <Clock className="w-3.5 h-3.5" />
+            <span>Last fetched: {formatTime(source.lastFetchedAt)}</span>
+          </div>
+        </div>
+
+        <div className="flex items-center justify-between gap-2 pt-2 border-t flex-wrap">
+          <div className="flex items-center gap-2 flex-wrap">
+            {source.ok ? (
+              <Badge
+                variant="secondary"
+                className="bg-green-500/10 text-green-700 dark:text-green-400 text-xs"
+                data-testid={`badge-status-ok-${source.id}`}
+              >
+                <CheckCircle className="w-3 h-3 mr-1" />
+                OK
+              </Badge>
+            ) : (
+              <Badge
+                variant="secondary"
+                className="bg-red-500/10 text-red-700 dark:text-red-400 text-xs"
+                data-testid={`badge-status-error-${source.id}`}
+                title={source.error || "Error"}
+              >
+                <AlertTriangle className="w-3 h-3 mr-1" />
+                Error
+              </Badge>
+            )}
+            {source.changeCount > 0 && (
+              <Badge
+                variant="secondary"
+                className="bg-amber-500/10 text-amber-700 dark:text-amber-400 text-xs"
+                data-testid={`badge-changes-${source.id}`}
+              >
+                {source.changeCount} change{source.changeCount !== 1 ? "s" : ""}
+              </Badge>
+            )}
+          </div>
+          <Button
+            size="sm"
+            variant="outline"
+            onClick={() => onRefresh(source.id)}
+            disabled={isRefreshing}
+            data-testid={`button-refresh-${source.id}`}
+          >
+            <RefreshCw className={`w-3.5 h-3.5 mr-1.5 ${isRefreshing ? "animate-spin" : ""}`} />
+            Refresh
+          </Button>
+        </div>
+      </CardContent>
+    </Card>
+  );
+}
+
+function ItemCard({ item }: { item: NormalizedItem }) {
+  const formatDate = (dateStr: string | null) => {
+    if (!dateStr) return null;
+    try {
+      const date = new Date(dateStr);
+      return format(date, "MMM d, yyyy 'at' h:mm a");
+    } catch {
+      return null;
+    }
+  };
+
+  const escapeHtml = (str: string) => {
+    const div = document.createElement("div");
+    div.textContent = str;
+    return div.innerHTML;
+  };
+
+  return (
+    <Card className="hover-elevate" data-testid={`card-item-${item.id}`}>
+      <CardContent className="p-4">
+        <div className="space-y-3">
+          <div className="flex items-start justify-between gap-2 flex-wrap">
+            {item.link ? (
+              <a
+                href={item.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-base font-medium hover:text-primary transition-colors flex items-center gap-1.5 group"
+                data-testid={`link-item-${item.id}`}
+              >
+                <span dangerouslySetInnerHTML={{ __html: escapeHtml(item.title) }} />
+                <ExternalLink className="w-4 h-4 opacity-0 group-hover:opacity-100 transition-opacity shrink-0" />
+              </a>
+            ) : (
+              <h3 className="text-base font-medium" dangerouslySetInnerHTML={{ __html: escapeHtml(item.title) }} />
+            )}
+          </div>
+
+          <div className="flex items-center gap-3 text-xs text-muted-foreground flex-wrap">
+            <span className="font-medium">{item.sourceLabel}</span>
+            {formatDate(item.publishedAt) && (
+              <>
+                <span className="text-border">|</span>
+                <span>{formatDate(item.publishedAt)}</span>
+              </>
+            )}
+          </div>
+
+          {item.summary && (
+            <p
+              className="text-sm text-muted-foreground leading-relaxed line-clamp-3"
+              dangerouslySetInnerHTML={{ __html: escapeHtml(item.summary) }}
+            />
+          )}
+
+          {item.tags.length > 0 && (
+            <div className="flex items-center gap-1.5 flex-wrap">
+              {item.tags.slice(0, 5).map((tag, idx) => (
+                <Badge
+                  key={idx}
+                  variant="secondary"
+                  className="text-xs bg-muted/50"
+                >
+                  {tag}
+                </Badge>
+              ))}
+              {item.tags.length > 5 && (
+                <span className="text-xs text-muted-foreground">
+                  +{item.tags.length - 5} more
+                </span>
+              )}
+            </div>
+          )}
+        </div>
+      </CardContent>
+    </Card>
+  );
+}
+
+function SourceCardSkeleton() {
+  return (
+    <Card className="h-full">
+      <CardHeader className="pb-3">
+        <div className="flex items-start justify-between gap-2">
+          <Skeleton className="h-5 w-48" />
+          <Skeleton className="h-5 w-16" />
+        </div>
+      </CardHeader>
+      <CardContent className="space-y-4">
+        <div className="space-y-2">
+          <Skeleton className="h-4 w-full" />
+          <Skeleton className="h-4 w-32" />
+        </div>
+        <div className="flex items-center justify-between pt-2 border-t">
+          <div className="flex gap-2">
+            <Skeleton className="h-6 w-14" />
+          </div>
+          <Skeleton className="h-8 w-20" />
+        </div>
+      </CardContent>
+    </Card>
+  );
+}
+
+function ItemCardSkeleton() {
+  return (
+    <Card>
+      <CardContent className="p-4 space-y-3">
+        <Skeleton className="h-5 w-3/4" />
+        <div className="flex gap-3">
+          <Skeleton className="h-4 w-24" />
+          <Skeleton className="h-4 w-32" />
+        </div>
+        <Skeleton className="h-16 w-full" />
+        <div className="flex gap-1.5">
+          <Skeleton className="h-5 w-16" />
+          <Skeleton className="h-5 w-20" />
+          <Skeleton className="h-5 w-14" />
+        </div>
+      </CardContent>
+    </Card>
+  );
+}
+
+export default function Dashboard() {
+  const [selectedSource, setSelectedSource] = useState<string>("all");
+  const [searchQuery, setSearchQuery] = useState<string>("");
+  const [appliedFilters, setAppliedFilters] = useState<{
+    sourceId: string;
+    q: string;
+  }>({ sourceId: "all", q: "" });
+
+  const sourcesQuery = useQuery<SourceStatus[]>({
+    queryKey: ["/api/sources"],
+    refetchInterval: 30000,
+  });
+
+  const itemsQuery = useQuery<NormalizedItem[]>({
+    queryKey: [
+      "/api/items",
+      appliedFilters.sourceId,
+      appliedFilters.q,
+    ],
+    queryFn: async () => {
+      const params = new URLSearchParams();
+      if (appliedFilters.sourceId && appliedFilters.sourceId !== "all") {
+        params.set("sourceId", appliedFilters.sourceId);
+      }
+      if (appliedFilters.q) {
+        params.set("q", appliedFilters.q);
+      }
+      const url = `/api/items${params.toString() ? `?${params.toString()}` : ""}`;
+      const res = await fetch(url);
+      if (!res.ok) throw new Error("Failed to fetch items");
+      return res.json();
+    },
+    refetchInterval: 30000,
+  });
+
+  const refreshMutation = useMutation({
+    mutationFn: async (params: { sourceId?: string; force?: boolean }) => {
+      return apiRequest("POST", "/api/refresh", params);
+    },
+    onSuccess: () => {
+      queryClient.invalidateQueries({ queryKey: ["/api/sources"] });
+      queryClient.invalidateQueries({ queryKey: ["/api/items"] });
+    },
+  });
+
+  const handleRefreshAll = () => {
+    refreshMutation.mutate({ force: true });
+  };
+
+  const handleRefreshSource = (sourceId: string) => {
+    refreshMutation.mutate({ sourceId, force: true });
+  };
+
+  const handleApplyFilters = () => {
+    setAppliedFilters({
+      sourceId: selectedSource,
+      q: searchQuery,
+    });
+  };
+
+  const handleKeyDown = (e: React.KeyboardEvent) => {
+    if (e.key === "Enter") {
+      handleApplyFilters();
+    }
+  };
+
+  const lastRefreshed = sourcesQuery.data?.reduce((latest, source) => {
+    if (!source.lastFetchedAt) return latest;
+    const date = new Date(source.lastFetchedAt);
+    return date > latest ? date : latest;
+  }, new Date(0));
+
+  return (
+    <div className="min-h-screen bg-background">
+      <header className="sticky top-0 z-50 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60 border-b">
+        <div className="max-w-7xl mx-auto px-4 lg:px-8 py-4">
+          <div className="flex items-center justify-between gap-4 flex-wrap">
+            <div className="flex items-center gap-3">
+              <div className="p-2 bg-primary/10 rounded-md">
+                <Shield className="w-6 h-6 text-primary" />
+              </div>
+              <div>
+                <h1 className="text-xl font-semibold tracking-tight" data-testid="text-dashboard-title">
+                  Puerto Rico Risk Signals
+                </h1>
+                <p className="text-xs text-muted-foreground">
+                  Monitoring public safety indicators
+                </p>
+              </div>
+            </div>
+            <div className="flex items-center gap-3 flex-wrap">
+              {lastRefreshed && lastRefreshed.getTime() > 0 && (
+                <span className="text-xs text-muted-foreground" data-testid="text-last-refreshed">
+                  Last refreshed:{" "}
+                  {formatDistanceToNow(lastRefreshed, { addSuffix: true })}
+                </span>
+              )}
+              <Button
+                onClick={handleRefreshAll}
+                disabled={refreshMutation.isPending}
+                data-testid="button-refresh-all"
+              >
+                <RefreshCw
+                  className={`w-4 h-4 mr-2 ${refreshMutation.isPending ? "animate-spin" : ""}`}
+                />
+                Refresh All (Force)
+              </Button>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main className="max-w-7xl mx-auto px-4 lg:px-8 py-6 space-y-8">
+        <section className="space-y-4">
+          <div className="flex items-center gap-2">
+            <Radio className="w-5 h-5 text-muted-foreground" />
+            <h2 className="text-lg font-medium">Sources</h2>
+          </div>
+          <div className="grid gap-4 md:gap-6 grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
+            {sourcesQuery.isLoading ? (
+              <>
+                <SourceCardSkeleton />
+                <SourceCardSkeleton />
+                <SourceCardSkeleton />
+                <SourceCardSkeleton />
+                <SourceCardSkeleton />
+                <SourceCardSkeleton />
+              </>
+            ) : sourcesQuery.data?.length ? (
+              sourcesQuery.data.map((source) => (
+                <SourceCard
+                  key={source.id}
+                  source={source}
+                  onRefresh={handleRefreshSource}
+                  isRefreshing={refreshMutation.isPending}
+                />
+              ))
+            ) : (
+              <div className="col-span-full text-center py-8 text-muted-foreground">
+                No sources configured
+              </div>
+            )}
+          </div>
+        </section>
+
+        <section className="space-y-4">
+          <div className="flex items-center gap-2">
+            <Filter className="w-5 h-5 text-muted-foreground" />
+            <h2 className="text-lg font-medium">Filters</h2>
+          </div>
+          <Card>
+            <CardContent className="p-4">
+              <div className="flex flex-col sm:flex-row gap-4">
+                <div className="flex-1">
+                  <Select
+                    value={selectedSource}
+                    onValueChange={setSelectedSource}
+                  >
+                    <SelectTrigger data-testid="select-source-filter">
+                      <SelectValue placeholder="All Sources" />
+                    </SelectTrigger>
+                    <SelectContent>
+                      <SelectItem value="all">All Sources</SelectItem>
+                      {sourcesQuery.data?.map((source) => (
+                        <SelectItem key={source.id} value={source.id}>
+                          {source.label}
+                        </SelectItem>
+                      ))}
+                    </SelectContent>
+                  </Select>
+                </div>
+                <div className="flex-1 relative">
+                  <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground pointer-events-none" />
+                  <Input
+                    type="search"
+                    placeholder="Search by keyword (e.g., airspace, TFR, weather)"
+                    value={searchQuery}
+                    onChange={(e) => setSearchQuery(e.target.value)}
+                    onKeyDown={handleKeyDown}
+                    className="pl-9"
+                    data-testid="input-search"
+                  />
+                </div>
+                <Button
+                  variant="secondary"
+                  onClick={handleApplyFilters}
+                  data-testid="button-apply-filters"
+                >
+                  Apply
+                </Button>
+              </div>
+              {(appliedFilters.sourceId !== "all" || appliedFilters.q) && (
+                <div className="flex items-center gap-2 mt-4 flex-wrap">
+                  <span className="text-xs text-muted-foreground">Active filters:</span>
+                  {appliedFilters.sourceId !== "all" && (
+                    <Badge
+                      variant="secondary"
+                      className="text-xs cursor-pointer"
+                      onClick={() => {
+                        setSelectedSource("all");
+                        setAppliedFilters((prev) => ({ ...prev, sourceId: "all" }));
+                      }}
+                      data-testid="chip-filter-source"
+                    >
+                      Source: {sourcesQuery.data?.find((s) => s.id === appliedFilters.sourceId)?.label || appliedFilters.sourceId}
+                      <span className="ml-1">&times;</span>
+                    </Badge>
+                  )}
+                  {appliedFilters.q && (
+                    <Badge
+                      variant="secondary"
+                      className="text-xs cursor-pointer"
+                      onClick={() => {
+                        setSearchQuery("");
+                        setAppliedFilters((prev) => ({ ...prev, q: "" }));
+                      }}
+                      data-testid="chip-filter-search"
+                    >
+                      Search: "{appliedFilters.q}"
+                      <span className="ml-1">&times;</span>
+                    </Badge>
+                  )}
+                </div>
+              )}
+            </CardContent>
+          </Card>
+        </section>
+
+        <section className="space-y-4">
+          <div className="flex items-center justify-between gap-2 flex-wrap">
+            <h2 className="text-lg font-medium">Items Feed</h2>
+            {itemsQuery.data && (
+              <span className="text-sm text-muted-foreground" data-testid="text-items-count">
+                {itemsQuery.data.length} item{itemsQuery.data.length !== 1 ? "s" : ""}
+              </span>
+            )}
+          </div>
+          <div className="max-w-4xl space-y-4">
+            {itemsQuery.isLoading ? (
+              <>
+                <ItemCardSkeleton />
+                <ItemCardSkeleton />
+                <ItemCardSkeleton />
+              </>
+            ) : itemsQuery.data?.length ? (
+              itemsQuery.data.map((item) => (
+                <ItemCard key={item.id} item={item} />
+              ))
+            ) : (
+              <Card>
+                <CardContent className="py-12 text-center">
+                  <div className="text-muted-foreground space-y-2">
+                    <Search className="w-10 h-10 mx-auto opacity-50" />
+                    <p className="text-sm">No items found</p>
+                    <p className="text-xs">
+                      {appliedFilters.q || appliedFilters.sourceId !== "all"
+                        ? "Try adjusting your filters"
+                        : "Items will appear after sources are fetched"}
+                    </p>
+                  </div>
+                </CardContent>
+              </Card>
+            )}
+          </div>
+        </section>
+      </main>
+
+      <footer className="border-t mt-12">
+        <div className="max-w-7xl mx-auto px-4 lg:px-8 py-6">
+          <p className="text-xs text-muted-foreground text-center">
+            Puerto Rico Risk Signals Dashboard - View-only monitoring of public safety indicators.
+            Data sourced from FAA, NWS, State Department, and international advisories.
+          </p>
+        </div>
+      </footer>
+    </div>
+  );
+}
