@@ -43,7 +43,6 @@ function MapFilterComponent({
   onRegionClick,
   onClearRegion,
 }: MapFilterProps) {
-  const [hoveredState, setHoveredState] = useState<string | null>(null);
   const [zoom, setZoom] = useState(1);
   const [center, setCenter] = useState<[number, number]>([-96, 38]);
 
@@ -54,7 +53,6 @@ function MapFilterComponent({
   const getStateStyle = (geoId: string) => {
     const abbr = stateIdToAbbr[geoId];
     const isSelected = selectedRegion === abbr;
-    const isHovered = hoveredState === abbr;
 
     return {
       default: {
@@ -179,8 +177,6 @@ function MapFilterComponent({
                                 <Geography
                                   geography={geo}
                                   style={getStateStyle(geoId)}
-                                  onMouseEnter={() => setHoveredState(abbr)}
-                                  onMouseLeave={() => setHoveredState(null)}
                                   onClick={() => onRegionClick(abbr)}
                                   data-testid={`map-state-${abbr}`}
                                 />

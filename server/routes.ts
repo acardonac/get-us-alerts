@@ -6,7 +6,7 @@ import type { Source, SourceStatus, NormalizedItem, Cache, CachedSourceData } fr
 import { refreshRequestSchema, itemsQuerySchema } from "@shared/schema";
 import { loadCache, saveCache, getSourceCacheData, isDue } from "./cache";
 import { fetchSource, type FetchedItem } from "./fetchers";
-import { regions, getRegionById } from "@shared/regions";
+import { getRegionById } from "@shared/regions";
 
 let sources: Source[] = [];
 let cache: Cache = {};
