@@ -24,8 +24,158 @@ import {
   Filter,
   Shield,
   Radio,
+  ArrowDown,
 } from "lucide-react";
 import { formatDistanceToNow, format } from "date-fns";
+import { 
+  GiAirplaneDeparture, 
+  GiIsland 
+} from "react-icons/gi";
+import { 
+  MdTravelExplore, 
+  MdOutlineWarningAmber 
+} from "react-icons/md";
+import { 
+  FaGlobeAmericas 
+} from "react-icons/fa";
+import { 
+  WiHurricane 
+} from "react-icons/wi";
+
+const alertCategories = [
+  {
+    id: "airspace",
+    title: "Airspace Restrictions",
+    description: "FAA Temporary Flight Restrictions (TFRs) affecting Puerto Rico and USVI airspace",
+    icon: GiAirplaneDeparture,
+    color: "text-blue-600 dark:text-blue-400",
+    bgColor: "bg-blue-500/10",
+  },
+  {
+    id: "weather",
+    title: "Weather Alerts",
+    description: "National Weather Service alerts for hurricanes, storms, and severe weather conditions",
+    icon: WiHurricane,
+    color: "text-amber-600 dark:text-amber-400",
+    bgColor: "bg-amber-500/10",
+  },
+  {
+    id: "travel",
+    title: "US Travel Advisories",
+    description: "State Department travel warnings and safety alerts for international destinations",
+    icon: MdTravelExplore,
+    color: "text-green-600 dark:text-green-400",
+    bgColor: "bg-green-500/10",
+  },
+  {
+    id: "foreign",
+    title: "Foreign Advisories",
+    description: "International government advisories about travel to Puerto Rico and the US",
+    icon: FaGlobeAmericas,
+    color: "text-purple-600 dark:text-purple-400",
+    bgColor: "bg-purple-500/10",
+  },
+  {
+    id: "regional",
+    title: "Regional Alerts",
+    description: "Specific alerts for Puerto Rico, USVI, and Caribbean territories",
+    icon: GiIsland,
+    color: "text-teal-600 dark:text-teal-400",
+    bgColor: "bg-teal-500/10",
+  },
+  {
+    id: "warnings",
+    title: "Safety Warnings",
+    description: "Critical public safety warnings requiring immediate attention",
+    icon: MdOutlineWarningAmber,
+    color: "text-red-600 dark:text-red-400",
+    bgColor: "bg-red-500/10",
+  },
+];
+
+function HeroSection() {
+  const scrollToSources = () => {
+    document.getElementById("sources-section")?.scrollIntoView({ behavior: "smooth" });
+  };
+
+  return (
+    <section className="relative overflow-hidden bg-gradient-to-br from-primary/5 via-background to-accent/10 border-b">
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-primary/10 via-transparent to-transparent" />
+      <div className="max-w-7xl mx-auto px-4 lg:px-8 py-16 lg:py-24 relative">
+        <div className="max-w-3xl">
+          <div className="flex items-center gap-2 mb-4">
+            <div className="p-2 bg-primary/10 rounded-md">
+              <Shield className="w-6 h-6 text-primary" />
+            </div>
+            <Badge variant="secondary" className="text-xs">Real-time Monitoring</Badge>
+          </div>
+          <h1 className="text-3xl lg:text-4xl font-bold tracking-tight mb-4" data-testid="text-hero-title">
+            Puerto Rico Risk Signals Dashboard
+          </h1>
+          <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
+            Stay informed with real-time monitoring of public safety indicators for Puerto Rico and the US Virgin Islands. 
+            Track airspace restrictions, weather alerts, travel advisories, and international safety notices from official government sources.
+          </p>
+          <div className="flex flex-wrap gap-4 items-center">
+            <Button onClick={scrollToSources} data-testid="button-hero-explore">
+              Explore Sources
+              <ArrowDown className="w-4 h-4 ml-2" />
+            </Button>
+            <p className="text-sm text-muted-foreground">
+              Aggregating data from 6 official sources
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function AlertCategoryCard({ 
+  category 
+}: { 
+  category: typeof alertCategories[0] 
+}) {
+  const Icon = category.icon;
+  
+  return (
+    <Card className="h-full hover-elevate" data-testid={`card-category-${category.id}`}>
+      <CardContent className="p-6">
+        <div className="flex flex-col gap-4">
+          <div className={`w-12 h-12 rounded-md ${category.bgColor} flex items-center justify-center`}>
+            <Icon className={`w-6 h-6 ${category.color}`} />
+          </div>
+          <div>
+            <h3 className="font-medium mb-1">{category.title}</h3>
+            <p className="text-sm text-muted-foreground leading-relaxed">
+              {category.description}
+            </p>
+          </div>
+        </div>
+      </CardContent>
+    </Card>
+  );
+}
+
+function AlertCategoriesSection() {
+  return (
+    <section className="py-12 bg-muted/30">
+      <div className="max-w-7xl mx-auto px-4 lg:px-8">
+        <div className="text-center mb-8">
+          <h2 className="text-2xl font-semibold mb-2">Types of Alerts We Monitor</h2>
+          <p className="text-muted-foreground">
+            Comprehensive coverage of safety and security indicators from trusted official sources
+          </p>
+        </div>
+        <div className="grid gap-4 md:gap-6 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
+          {alertCategories.map((category) => (
+            <AlertCategoryCard key={category.id} category={category} />
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
 
 function SourceCard({
   source,
@@ -374,11 +524,14 @@ export default function Dashboard() {
         </div>
       </header>
 
-      <main className="max-w-7xl mx-auto px-4 lg:px-8 py-6 space-y-8">
+      <HeroSection />
+      <AlertCategoriesSection />
+
+      <main className="max-w-7xl mx-auto px-4 lg:px-8 py-8 space-y-8" id="sources-section">
         <section className="space-y-4">
           <div className="flex items-center gap-2">
             <Radio className="w-5 h-5 text-muted-foreground" />
-            <h2 className="text-lg font-medium">Sources</h2>
+            <h2 className="text-lg font-medium">Data Sources</h2>
           </div>
           <div className="grid gap-4 md:gap-6 grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
             {sourcesQuery.isLoading ? (
