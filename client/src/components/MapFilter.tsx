@@ -1,0 +1,224 @@
+import { useState, memo } from "react";
+import {
+  ComposableMap,
+  Geographies,
+  Geography,
+  ZoomableGroup,
+} from "react-simple-maps";
+import { regions, type Region } from "@shared/regions";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Badge } from "@/components/ui/badge";
+import { Button } from "@/components/ui/button";
+import { MapPin, X, ZoomIn, ZoomOut } from "lucide-react";
+import {
+  Tooltip,
+  TooltipContent,
+  TooltipTrigger,
+} from "@/components/ui/tooltip";
+
+const USA_TOPO_JSON = "https://cdn.jsdelivr.net/npm/us-atlas@3/states-10m.json";
+
+const stateIdToAbbr: Record<string, string> = {
+  "01": "AL", "02": "AK", "04": "AZ", "05": "AR", "06": "CA",
+  "08": "CO", "09": "CT", "10": "DE", "11": "DC", "12": "FL",
+  "13": "GA", "15": "HI", "16": "ID", "17": "IL", "18": "IN",
+  "19": "IA", "20": "KS", "21": "KY", "22": "LA", "23": "ME",
+  "24": "MD", "25": "MA", "26": "MI", "27": "MN", "28": "MS",
+  "29": "MO", "30": "MT", "31": "NE", "32": "NV", "33": "NH",
+  "34": "NJ", "35": "NM", "36": "NY", "37": "NC", "38": "ND",
+  "39": "OH", "40": "OK", "41": "OR", "42": "PA", "44": "RI",
+  "45": "SC", "46": "SD", "47": "TN", "48": "TX", "49": "UT",
+  "50": "VT", "51": "VA", "53": "WA", "54": "WV", "55": "WI",
+  "56": "WY", "72": "PR", "78": "VI",
+};
+
+interface MapFilterProps {
+  selectedRegion: string | null;
+  onRegionClick: (regionId: string) => void;
+  onClearRegion: () => void;
+}
+
+function MapFilterComponent({
+  selectedRegion,
+  onRegionClick,
+  onClearRegion,
+}: MapFilterProps) {
+  const [hoveredState, setHoveredState] = useState<string | null>(null);
+  const [zoom, setZoom] = useState(1);
+  const [center, setCenter] = useState<[number, number]>([-96, 38]);
+
+  const selectedRegionData = selectedRegion
+    ? regions.find((r) => r.id === selectedRegion)
+    : null;
+
+  const getStateStyle = (geoId: string) => {
+    const abbr = stateIdToAbbr[geoId];
+    const isSelected = selectedRegion === abbr;
+    const isHovered = hoveredState === abbr;
+
+    return {
+      default: {
+        fill: isSelected
+          ? "hsl(var(--primary))"
+          : "hsl(var(--muted))",
+        stroke: "hsl(var(--border))",
+        strokeWidth: 0.5,
+        outline: "none",
+        transition: "fill 0.2s ease",
+      },
+      hover: {
+        fill: isSelected
+          ? "hsl(var(--primary))"
+          : "hsl(var(--accent))",
+        stroke: "hsl(var(--border))",
+        strokeWidth: 0.75,
+        outline: "none",
+        cursor: "pointer",
+      },
+      pressed: {
+        fill: "hsl(var(--primary))",
+        stroke: "hsl(var(--border))",
+        strokeWidth: 1,
+        outline: "none",
+      },
+    };
+  };
+
+  const handleZoomIn = () => {
+    setZoom((prev) => Math.min(prev * 1.5, 8));
+  };
+
+  const handleZoomOut = () => {
+    setZoom((prev) => Math.max(prev / 1.5, 1));
+  };
+
+  const territories: Region[] = regions.filter((r) => r.type === "territory");
+
+  return (
+    <section className="py-8 bg-muted/20">
+      <div className="max-w-7xl mx-auto px-4 lg:px-8">
+        <Card>
+          <CardHeader className="pb-4">
+            <div className="flex items-center justify-between gap-4 flex-wrap">
+              <div className="flex items-center gap-2">
+                <MapPin className="w-5 h-5 text-muted-foreground" />
+                <CardTitle className="text-lg">Filter by Location</CardTitle>
+              </div>
+              {selectedRegionData && (
+                <div className="flex items-center gap-2 flex-wrap">
+                  <Badge variant="default" className="text-sm">
+                    {selectedRegionData.name}
+                  </Badge>
+                  <Button
+                    size="sm"
+                    variant="ghost"
+                    onClick={onClearRegion}
+                    data-testid="button-clear-region"
+                  >
+                    <X className="w-4 h-4 mr-1" />
+                    Clear
+                  </Button>
+                </div>
+              )}
+            </div>
+            <p className="text-sm text-muted-foreground">
+              Click a state or territory to filter alerts by location
+            </p>
+          </CardHeader>
+          <CardContent className="p-4 pt-0">
+            <div className="relative">
+              <div className="absolute top-2 right-2 z-10 flex flex-col gap-1">
+                <Button
+                  size="icon"
+                  variant="outline"
+                  onClick={handleZoomIn}
+                  data-testid="button-zoom-in"
+                >
+                  <ZoomIn className="w-4 h-4" />
+                </Button>
+                <Button
+                  size="icon"
+                  variant="outline"
+                  onClick={handleZoomOut}
+                  data-testid="button-zoom-out"
+                >
+                  <ZoomOut className="w-4 h-4" />
+                </Button>
+              </div>
+              <div
+                className="w-full aspect-[2/1] rounded-md overflow-hidden bg-background border"
+                data-testid="map-container"
+              >
+                <ComposableMap
+                  projection="geoAlbersUsa"
+                  projectionConfig={{
+                    scale: 1000,
+                  }}
+                  style={{ width: "100%", height: "100%" }}
+                >
+                  <ZoomableGroup
+                    zoom={zoom}
+                    center={center}
+                    onMoveEnd={(position) => {
+                      setCenter(position.coordinates as [number, number]);
+                      setZoom(position.zoom);
+                    }}
+                  >
+                    <Geographies geography={USA_TOPO_JSON}>
+                      {({ geographies }) =>
+                        geographies.map((geo) => {
+                          const geoId = geo.id as string;
+                          const abbr = stateIdToAbbr[geoId];
+                          const region = regions.find((r) => r.id === abbr);
+
+                          if (!region) return null;
+
+                          return (
+                            <Tooltip key={geo.rsmKey}>
+                              <TooltipTrigger asChild>
+                                <Geography
+                                  geography={geo}
+                                  style={getStateStyle(geoId)}
+                                  onMouseEnter={() => setHoveredState(abbr)}
+                                  onMouseLeave={() => setHoveredState(null)}
+                                  onClick={() => onRegionClick(abbr)}
+                                  data-testid={`map-state-${abbr}`}
+                                />
+                              </TooltipTrigger>
+                              <TooltipContent>
+                                <p>{region.name}</p>
+                              </TooltipContent>
+                            </Tooltip>
+                          );
+                        })
+                      }
+                    </Geographies>
+                  </ZoomableGroup>
+                </ComposableMap>
+              </div>
+            </div>
+
+            <div className="mt-4">
+              <p className="text-sm font-medium mb-2">Territories</p>
+              <div className="flex gap-2 flex-wrap">
+                {territories.map((territory) => (
+                  <Button
+                    key={territory.id}
+                    variant={selectedRegion === territory.id ? "default" : "outline"}
+                    size="sm"
+                    onClick={() => onRegionClick(territory.id)}
+                    data-testid={`button-territory-${territory.id}`}
+                  >
+                    {territory.name}
+                  </Button>
+                ))}
+              </div>
+            </div>
+          </CardContent>
+        </Card>
+      </div>
+    </section>
+  );
+}
+
+export const MapFilter = memo(MapFilterComponent);

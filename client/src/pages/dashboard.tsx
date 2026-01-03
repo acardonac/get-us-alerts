@@ -27,6 +27,7 @@ import {
   ArrowDown,
 } from "lucide-react";
 import { formatDistanceToNow, format } from "date-fns";
+import { MapFilter } from "@/components/MapFilter";
 import { 
   GiAirplaneDeparture, 
   GiIsland 
@@ -445,10 +446,12 @@ function ItemCardSkeleton() {
 export default function Dashboard() {
   const [selectedSource, setSelectedSource] = useState<string>("all");
   const [searchQuery, setSearchQuery] = useState<string>("");
+  const [selectedRegion, setSelectedRegion] = useState<string | null>(null);
   const [appliedFilters, setAppliedFilters] = useState<{
     sourceId: string;
     q: string;
-  }>({ sourceId: "all", q: "" });
+    region: string | null;
+  }>({ sourceId: "all", q: "", region: null });
 
   const sourcesQuery = useQuery<SourceStatus[]>({
     queryKey: ["/api/sources"],
@@ -460,6 +463,7 @@ export default function Dashboard() {
       "/api/items",
       appliedFilters.sourceId,
       appliedFilters.q,
+      appliedFilters.region,
     ],
     queryFn: async () => {
       const params = new URLSearchParams();
@@ -468,6 +472,9 @@ export default function Dashboard() {
       }
       if (appliedFilters.q) {
         params.set("q", appliedFilters.q);
+      }
+      if (appliedFilters.region) {
+        params.set("region", appliedFilters.region);
       }
       const url = `/api/items${params.toString() ? `?${params.toString()}` : ""}`;
       const res = await fetch(url);
@@ -499,6 +506,7 @@ export default function Dashboard() {
     setAppliedFilters({
       sourceId: selectedSource,
       q: searchQuery,
+      region: selectedRegion,
     });
   };
 
@@ -511,13 +519,31 @@ export default function Dashboard() {
   const handleCategoryClick = (filterQuery: string) => {
     if (appliedFilters.q === filterQuery) {
       setSearchQuery("");
-      setAppliedFilters({ sourceId: "all", q: "" });
+      setSelectedRegion(null);
+      setAppliedFilters({ sourceId: "all", q: "", region: null });
     } else {
       setSearchQuery(filterQuery);
       setSelectedSource("all");
-      setAppliedFilters({ sourceId: "all", q: filterQuery });
+      setSelectedRegion(null);
+      setAppliedFilters({ sourceId: "all", q: filterQuery, region: null });
     }
     document.getElementById("sources-section")?.scrollIntoView({ behavior: "smooth" });
+  };
+
+  const handleRegionClick = (regionId: string) => {
+    if (selectedRegion === regionId) {
+      setSelectedRegion(null);
+      setAppliedFilters((prev) => ({ ...prev, region: null }));
+    } else {
+      setSelectedRegion(regionId);
+      setAppliedFilters((prev) => ({ ...prev, region: regionId }));
+    }
+    document.getElementById("sources-section")?.scrollIntoView({ behavior: "smooth" });
+  };
+
+  const handleClearRegion = () => {
+    setSelectedRegion(null);
+    setAppliedFilters((prev) => ({ ...prev, region: null }));
   };
 
   const lastRefreshed = sourcesQuery.data?.reduce((latest, source) => {
@@ -570,6 +596,12 @@ export default function Dashboard() {
       <AlertCategoriesSection 
         onCategoryClick={handleCategoryClick}
         activeFilter={appliedFilters.q}
+      />
+
+      <MapFilter
+        selectedRegion={selectedRegion}
+        onRegionClick={handleRegionClick}
+        onClearRegion={handleClearRegion}
       />
 
       <main className="max-w-7xl mx-auto px-4 lg:px-8 py-8 space-y-8" id="sources-section">
