@@ -1,0 +1,190 @@
+Prompt: Build a Replit-ready Puerto Rico Risk Signals Dashboard (Express + One-Page UI)
+
+Create a complete, runnable Node.js project for Replit that implements a view-only web dashboard to monitor “high-signal” public safety / security indicators relevant to Puerto Rico (and optionally USVI). The app must be single-page UI + Express backend. It must not send notifications (view-only).
+
+Goals
+
+Provide a calm, low-noise dashboard that displays updates from a small set of official sources.
+
+Avoid CORS issues by fetching sources server-side.
+
+Show “what changed” since the previous fetch using hashes/diff counters.
+
+Enable filtering/searching so users can quickly find relevant items (e.g., “airspace”, “TFR”, “readiness”, “continuity”, “Puerto Rico”, etc.).
+
+Core signals and sources
+
+The dashboard monitors these categories:
+
+FAA airspace restrictions (TFRs)
+
+Real-time alerts affecting Puerto Rico/USVI (prefer NWS alerts API)
+
+Official U.S. warnings/statements (State Dept travel alerts/warnings RSS)
+
+Foreign government advisories about the USA / Puerto Rico (UK FCDO + Canada travel pages as HTML-watch)
+
+Use a config file (e.g., sources.json) listing sources with:
+
+id, label, type (json | rss | html-watch), url, pollMinutes, tags[].
+
+Required default sources (pre-populate in sources.json)
+
+FAA TFR JSON: https://tfr.faa.gov/tfr3/export/json
+
+NWS alerts PR: https://api.weather.gov/alerts/active?area=PR
+
+NWS alerts VI: https://api.weather.gov/alerts/active?area=VI
+
+State Dept travel alerts/warnings RSS: https://travel.state.gov/_res/rss/TAsTWs.xml
+
+UK FCDO travel advice USA page: https://www.gov.uk/foreign-travel-advice/usa (HTML-watch)
+
+Canada travel advice Puerto Rico page: https://travel.gc.ca/destinations/puerto-rico (HTML-watch)
+
+Backend requirements (Express)
+
+Serve static files from /public and provide JSON APIs.
+
+Must support:
+
+GET /api/sources → returns sources enriched with cached status:
+
+lastFetchedAt, ok, error, changeCount
+
+POST /api/refresh → refreshes either:
+
+all due sources (respect pollMinutes), or
+
+one source by sourceId,
+
+accept { force: true } to refresh regardless of poll schedule
+
+GET /api/items?sourceId=&q= → returns normalized items filtered by source and/or search query
+
+Must store results in a local cache file, e.g. data/cache.json (auto-create if missing).
+
+Must include a periodic refresh loop (e.g., every 60 seconds) that refreshes only sources that are due.
+
+Must be resilient:
+
+If a source fails, store ok=false + error string and continue with others.
+
+Use timeouts; don’t hang.
+
+Parsing rules by type
+
+rss: use rss-parser, normalize feed items.
+
+json: fetch and map into a common “normalized item” schema. Special handling:
+
+If JSON has features (NWS alerts), map feature properties (headline, event, sent/effective, description, web/uri).
+
+Otherwise, attempt common arrays (data, items, results) and fallback to a single summary item.
+
+html-watch: fetch HTML, normalize whitespace, hash the content (SHA-256), and represent it as a single normalized “page item.” Track changes by comparing the hash to previous.
+
+Normalized item schema
+
+All feed entries should be normalized to:
+
+id (stable hash key)
+
+sourceId
+
+title
+
+link
+
+publishedAt (best-effort)
+
+summary (truncate to ~240–500 chars)
+
+tags[]
+
+rawHash (hash used for change detection)
+Also include source metadata fields in /api/items output:
+
+sourceLabel, sourceLastFetchedAt, sourceOk, sourceError, sourceTags
+
+Change detection
+
+Compare current items to previous cached items for the same source:
+
+Count changed items when:
+
+new item ID appears
+
+existing item ID has different rawHash
+
+old item IDs disappear (optional but okay)
+
+Store changeCount per source in cache.
+
+Frontend requirements (One-page UI)
+
+One public/index.html with embedded JS/CSS (no build step).
+
+Display:
+
+Title + brief explanation
+
+“Refresh all (force)” button
+
+Source list cards showing:
+
+label, type, URL (clickable)
+
+last fetch time
+
+OK/Error badge
+
+changeCount badge
+
+per-source Refresh button
+
+Filters:
+
+dropdown to select a source or view all
+
+search input for keyword filtering
+
+Apply button
+
+Items feed:
+
+cards showing title (link), date, source label, summary, tags/pills
+
+Must sanitize output to avoid XSS (escape HTML).
+
+Replit readiness
+
+Provide complete file structure:
+
+package.json, server.js, sources.json, public/index.html, data/ directory.
+
+Must run with npm start and work in Replit without extra steps.
+
+Non-goals (explicit)
+
+No authentication
+
+No notifications (email/SMS/push)
+
+No user accounts
+
+No scraping behind logins
+
+No politically targeted messaging, no persuasion features
+
+Avoid storing sensitive personal data
+
+Optional nice-to-haves (only if easy)
+
+Tag chips for quick filter
+
+A small “Last refreshed” timestamp at top
+
+Basic rate limiting or caching to avoid hammering sources
+
+Deliver the full code for all files exactly as needed.
