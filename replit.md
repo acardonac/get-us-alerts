@@ -1,7 +1,7 @@
-# Puerto Rico Risk Signals Dashboard
+# U.S. Risk Signals Dashboard
 
 ## Overview
-A view-only monitoring dashboard that displays "high-signal" public safety and security indicators relevant to Puerto Rico and USVI. The app fetches data from multiple official sources server-side (avoiding CORS issues) and presents them in a unified, searchable interface.
+A view-only monitoring dashboard that displays "high-signal" public safety and security indicators for the United States, Puerto Rico, and USVI. The app fetches data from multiple official sources server-side (avoiding CORS issues) and presents them in a unified, searchable interface.
 
 ## Architecture
 - **Frontend**: React with TanStack Query, Shadcn UI components, Tailwind CSS
@@ -12,10 +12,12 @@ A view-only monitoring dashboard that displays "high-signal" public safety and s
 | Source | Type | Poll Interval |
 |--------|------|---------------|
 | FAA TFR (Temporary Flight Restrictions) | JSON | 15 min |
+| NWS Alerts - United States (All) | JSON | 5 min |
 | NWS Alerts - Puerto Rico | JSON | 5 min |
 | NWS Alerts - Virgin Islands | JSON | 5 min |
 | US State Dept Travel Alerts | RSS | 30 min |
 | UK FCDO - USA Travel Advice | HTML-watch | 60 min |
+| Canada - USA Travel Advice | HTML-watch | 60 min |
 | Canada - Puerto Rico Travel Advice | HTML-watch | 60 min |
 
 ## API Endpoints
@@ -30,6 +32,8 @@ A view-only monitoring dashboard that displays "high-signal" public safety and s
 - Active filter chips for easy filter management
 - Periodic auto-refresh (60 seconds for due sources)
 - Skeleton loading states
+- Hero section explaining the dashboard purpose
+- Alert category cards with React Icons
 
 ## Project Structure
 ```
@@ -56,3 +60,4 @@ npm run dev
 ## Known Behaviors
 - FAA TFR endpoint sometimes returns HTML instead of JSON, which will show as an error
 - HTML-watch sources track page changes via content hashing
+- NWS national alerts can have a large number of items during severe weather

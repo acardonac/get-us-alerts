@@ -5,7 +5,15 @@
     "type": "json",
     "url": "https://tfr.faa.gov/tfr3/export/json",
     "pollMinutes": 15,
-    "tags": ["airspace", "TFR", "aviation", "FAA"]
+    "tags": ["airspace", "TFR", "aviation", "FAA", "USA"]
+  },
+  {
+    "id": "nws-alerts-us",
+    "label": "NWS Alerts - United States (All)",
+    "type": "json",
+    "url": "https://api.weather.gov/alerts/active?status=actual&message_type=alert",
+    "pollMinutes": 5,
+    "tags": ["weather", "alerts", "USA", "NWS", "national"]
   },
   {
     "id": "nws-alerts-pr",
@@ -37,7 +45,15 @@
     "type": "html-watch",
     "url": "https://www.gov.uk/foreign-travel-advice/usa",
     "pollMinutes": 60,
-    "tags": ["travel", "UK", "FCDO", "foreign advisory"]
+    "tags": ["travel", "UK", "FCDO", "foreign advisory", "USA"]
+  },
+  {
+    "id": "canada-usa",
+    "label": "Canada - USA Travel Advice",
+    "type": "html-watch",
+    "url": "https://travel.gc.ca/destinations/united-states",
+    "pollMinutes": 60,
+    "tags": ["travel", "Canada", "USA", "foreign advisory"]
   },
   {
     "id": "canada-pr",

@@ -110,10 +110,10 @@ function HeroSection() {
             <Badge variant="secondary" className="text-xs">Real-time Monitoring</Badge>
           </div>
           <h1 className="text-3xl lg:text-4xl font-bold tracking-tight mb-4" data-testid="text-hero-title">
-            Puerto Rico Risk Signals Dashboard
+            U.S. Risk Signals Dashboard
           </h1>
           <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
-            Stay informed with real-time monitoring of public safety indicators for Puerto Rico and the US Virgin Islands. 
+            Stay informed with real-time monitoring of public safety indicators across the United States, Puerto Rico, and the US Virgin Islands. 
             Track airspace restrictions, weather alerts, travel advisories, and international safety notices from official government sources.
           </p>
           <div className="flex flex-wrap gap-4 items-center">
@@ -122,7 +122,7 @@ function HeroSection() {
               <ArrowDown className="w-4 h-4 ml-2" />
             </Button>
             <p className="text-sm text-muted-foreground">
-              Aggregating data from 6 official sources
+              Aggregating data from 8 official sources
             </p>
           </div>
         </div>
@@ -495,7 +495,7 @@ export default function Dashboard() {
               </div>
               <div>
                 <h1 className="text-xl font-semibold tracking-tight" data-testid="text-dashboard-title">
-                  Puerto Rico Risk Signals
+                  U.S. Risk Signals
                 </h1>
                 <p className="text-xs text-muted-foreground">
                   Monitoring public safety indicators
@@ -685,7 +685,7 @@ export default function Dashboard() {
       <footer className="border-t mt-12">
         <div className="max-w-7xl mx-auto px-4 lg:px-8 py-6">
           <p className="text-xs text-muted-foreground text-center">
-            Puerto Rico Risk Signals Dashboard - View-only monitoring of public safety indicators.
+            U.S. Risk Signals Dashboard - View-only monitoring of public safety indicators.
             Data sourced from FAA, NWS, State Department, and international advisories.
           </p>
         </div>
