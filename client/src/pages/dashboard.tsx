@@ -26,7 +26,15 @@ import {
   Shield,
   Radio,
   ArrowDown,
+  Menu,
 } from "lucide-react";
+import {
+  Sheet,
+  SheetContent,
+  SheetHeader,
+  SheetTitle,
+  SheetTrigger,
+} from "@/components/ui/sheet";
 import { formatDistanceToNow, format } from "date-fns";
 import { MapFilter } from "@/components/MapFilter";
 import { regions } from "@shared/regions";
@@ -709,6 +717,42 @@ export default function Dashboard() {
         <div className="max-w-7xl mx-auto px-4 lg:px-8 py-4">
           <div className="flex items-center justify-between gap-4 flex-wrap">
             <div className="flex items-center gap-3">
+              <Sheet>
+                <SheetTrigger asChild>
+                  <Button variant="ghost" size="icon" data-testid="button-nav-menu">
+                    <Menu className="w-5 h-5" />
+                  </Button>
+                </SheetTrigger>
+                <SheetContent side="left" className="w-[280px]">
+                  <SheetHeader>
+                    <SheetTitle className="flex items-center gap-2">
+                      <Shield className="w-5 h-5 text-primary" />
+                      Get US Alerts
+                    </SheetTitle>
+                  </SheetHeader>
+                  <nav className="mt-6 flex flex-col gap-2">
+                    <Link href="/" className="flex items-center gap-2 px-3 py-2 text-sm rounded-md hover-elevate" data-testid="nav-link-home">
+                      Home
+                    </Link>
+                    <Link href="/about" className="flex items-center gap-2 px-3 py-2 text-sm rounded-md hover-elevate" data-testid="nav-link-about">
+                      About
+                    </Link>
+                    <Link href="/faqs" className="flex items-center gap-2 px-3 py-2 text-sm rounded-md hover-elevate" data-testid="nav-link-faqs">
+                      FAQs
+                    </Link>
+                    <div className="border-t my-2" />
+                    <Link href="/terms" className="flex items-center gap-2 px-3 py-2 text-sm text-muted-foreground rounded-md hover-elevate" data-testid="nav-link-terms">
+                      Terms of Use
+                    </Link>
+                    <Link href="/privacy" className="flex items-center gap-2 px-3 py-2 text-sm text-muted-foreground rounded-md hover-elevate" data-testid="nav-link-privacy">
+                      Privacy Policy
+                    </Link>
+                    <Link href="/disclaimer" className="flex items-center gap-2 px-3 py-2 text-sm text-muted-foreground rounded-md hover-elevate" data-testid="nav-link-disclaimer">
+                      Disclaimer
+                    </Link>
+                  </nav>
+                </SheetContent>
+              </Sheet>
               <div className="p-2 bg-primary/10 rounded-md">
                 <Shield className="w-6 h-6 text-primary" />
               </div>
