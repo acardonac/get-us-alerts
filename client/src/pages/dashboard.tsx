@@ -28,7 +28,17 @@ import {
   ArrowDown,
   Menu,
   ClipboardList,
+  Share2,
+  Copy,
+  Check,
 } from "lucide-react";
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu";
+import { SiX, SiFacebook, SiLinkedin } from "react-icons/si";
 import {
   Sheet,
   SheetContent,
@@ -357,6 +367,8 @@ function SourceCard({
 }
 
 function ItemCard({ item }: { item: NormalizedItem }) {
+  const [copied, setCopied] = useState(false);
+  
   const formatDate = (dateStr: string | null) => {
     if (!dateStr) return null;
     try {
@@ -373,25 +385,82 @@ function ItemCard({ item }: { item: NormalizedItem }) {
     return div.innerHTML;
   };
 
+  const shareUrl = item.link || window.location.href;
+  const shareText = `${item.title} - via Get US Alerts`;
+
+  const handleShare = (platform: string) => {
+    const encodedUrl = encodeURIComponent(shareUrl);
+    const encodedText = encodeURIComponent(shareText);
+    
+    let url = "";
+    switch (platform) {
+      case "twitter":
+        url = `https://twitter.com/intent/tweet?text=${encodedText}&url=${encodedUrl}`;
+        break;
+      case "facebook":
+        url = `https://www.facebook.com/sharer/sharer.php?u=${encodedUrl}`;
+        break;
+      case "linkedin":
+        url = `https://www.linkedin.com/sharing/share-offsite/?url=${encodedUrl}`;
+        break;
+      case "copy":
+        navigator.clipboard.writeText(shareUrl);
+        setCopied(true);
+        setTimeout(() => setCopied(false), 2000);
+        return;
+    }
+    
+    if (url) {
+      window.open(url, "_blank", "noopener,noreferrer,width=600,height=400");
+    }
+  };
+
   return (
     <Card className="hover-elevate" data-testid={`card-item-${item.id}`}>
       <CardContent className="p-4">
         <div className="space-y-3">
           <div className="flex items-start justify-between gap-2 flex-wrap">
-            {item.link ? (
-              <a
-                href={item.link}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-base font-medium hover:text-primary transition-colors flex items-center gap-1.5 group"
-                data-testid={`link-item-${item.id}`}
-              >
-                <span dangerouslySetInnerHTML={{ __html: escapeHtml(item.title) }} />
-                <ExternalLink className="w-4 h-4 opacity-0 group-hover:opacity-100 transition-opacity shrink-0" />
-              </a>
-            ) : (
-              <h3 className="text-base font-medium" dangerouslySetInnerHTML={{ __html: escapeHtml(item.title) }} />
-            )}
+            <div className="flex-1 min-w-0">
+              {item.link ? (
+                <a
+                  href={item.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-base font-medium hover:text-primary transition-colors flex items-center gap-1.5 group"
+                  data-testid={`link-item-${item.id}`}
+                >
+                  <span dangerouslySetInnerHTML={{ __html: escapeHtml(item.title) }} />
+                  <ExternalLink className="w-4 h-4 opacity-0 group-hover:opacity-100 transition-opacity shrink-0" />
+                </a>
+              ) : (
+                <h3 className="text-base font-medium" dangerouslySetInnerHTML={{ __html: escapeHtml(item.title) }} />
+              )}
+            </div>
+            <DropdownMenu>
+              <DropdownMenuTrigger asChild>
+                <Button variant="ghost" size="icon" className="shrink-0" data-testid={`button-share-${item.id}`}>
+                  <Share2 className="w-4 h-4" />
+                </Button>
+              </DropdownMenuTrigger>
+              <DropdownMenuContent align="end">
+                <DropdownMenuItem onClick={() => handleShare("twitter")} data-testid="share-twitter">
+                  <SiX className="w-4 h-4 mr-2" />
+                  Share on X
+                </DropdownMenuItem>
+                <DropdownMenuItem onClick={() => handleShare("facebook")} data-testid="share-facebook">
+                  <SiFacebook className="w-4 h-4 mr-2" />
+                  Share on Facebook
+                </DropdownMenuItem>
+                <DropdownMenuItem onClick={() => handleShare("linkedin")} data-testid="share-linkedin">
+                  <SiLinkedin className="w-4 h-4 mr-2" />
+                  Share on LinkedIn
+                </DropdownMenuItem>
+                <DropdownMenuItem onClick={() => handleShare("copy")} data-testid="share-copy">
+                  {copied ? <Check className="w-4 h-4 mr-2" /> : <Copy className="w-4 h-4 mr-2" />}
+                  {copied ? "Copied!" : "Copy Link"}
+                </DropdownMenuItem>
+              </DropdownMenuContent>
+            </DropdownMenu>
           </div>
 
           <div className="flex items-center gap-3 text-xs text-muted-foreground flex-wrap">
