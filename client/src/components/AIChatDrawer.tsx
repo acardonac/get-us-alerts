@@ -32,7 +32,6 @@ interface AIChatDrawerProps {
 
 const SUGGESTED_PROMPTS = [
   "What is a TFR?",
-  "What does this alert mean?",
   "How do I get SMS alerts?",
   "What are weather watches vs warnings?",
   "Where can I find preparedness resources?",
