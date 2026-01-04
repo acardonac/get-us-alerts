@@ -65,7 +65,7 @@ export default function SMSAlerts() {
                 <img 
                   src={logoImage} 
                   alt="Get US Alerts" 
-                  className="h-8 w-auto" 
+                  className="h-20 w-auto" 
                 />
               </Link>
             </div>
