@@ -65,6 +65,7 @@ A real-time public safety monitoring dashboard for the United States, Puerto Ric
 - Display limit controls (5, 10, 20, 50, show all)
 - Active filter chips with removal
 - "Show More" pagination
+- "Remember my filters" option to save preferences across sessions
 
 ### Alert Cards
 - Title with external link to source
@@ -87,6 +88,8 @@ A real-time public safety monitoring dashboard for the United States, Puerto Ric
 - Puerto Rico and Virgin Islands territory buttons
 - Alert count badges per region
 - Category color legend
+- Quick share: screenshot map with copy to clipboard, download, or native share
+- Click-to-scroll: clicking a region scrolls to the filtered alerts
 
 ### Pages
 - Home/Dashboard

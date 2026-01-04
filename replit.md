@@ -34,6 +34,10 @@ A view-only monitoring dashboard that displays "high-signal" public safety and s
 - Skeleton loading states
 - Hero section explaining the dashboard purpose
 - Alert category cards with React Icons
+- "Remember my filters" option to persist filter preferences in localStorage
+- Map quick share: screenshot and share via clipboard, download, or native share
+- AI-powered alert explanations with "Ask AI" button on each alert card
+- Interactive map with click-to-scroll to filtered alerts
 
 ## Project Structure
 ```
