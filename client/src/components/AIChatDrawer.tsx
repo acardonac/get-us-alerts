@@ -112,7 +112,7 @@ export function AIChatDrawer({ filters }: AIChatDrawerProps) {
   return (
     <>
       <Button
-        className="fixed bottom-6 right-6 z-50 shadow-lg"
+        className="fixed bottom-6 right-6 z-[100] shadow-lg"
         size="lg"
         onClick={openChat}
         data-testid="button-open-chat"
