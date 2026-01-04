@@ -5,6 +5,7 @@ import {
   Geography,
   ZoomableGroup,
 } from "react-simple-maps";
+import { geoCentroid, geoAlbersUsa } from "d3-geo";
 import { regions, type Region } from "@shared/regions";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -59,18 +60,32 @@ const territoryMarkers = [
   { id: "MP", name: "Northern Mariana Islands", coordinates: [145.7, 15.2] as [number, number] },
 ];
 
+
 interface MapFilterProps {
   selectedRegion: string | null;
   onRegionClick: (regionId: string) => void;
   onClearRegion: () => void;
   alertCounts?: Record<string, number>;
+  alertCategoriesByRegion?: Record<string, Record<string, number>>;
+  categoryColors?: Record<string, string>;
 }
+
+const categoryLabels: Record<string, string> = {
+  airspace: "Airspace",
+  weather: "Weather",
+  travel: "Travel",
+  foreign: "Foreign",
+  regional: "Regional",
+  warnings: "Warnings",
+};
 
 function MapFilterComponent({
   selectedRegion,
   onRegionClick,
   onClearRegion,
   alertCounts = {},
+  alertCategoriesByRegion = {},
+  categoryColors = {},
 }: MapFilterProps) {
   const [zoom, setZoom] = useState(1);
   const [center, setCenter] = useState<[number, number]>([-96, 38]);
@@ -82,12 +97,10 @@ function MapFilterComponent({
   const getStateStyle = (geoId: string) => {
     const abbr = stateIdToAbbr[geoId];
     const isSelected = selectedRegion === abbr;
-    const hasAlerts = (alertCounts[abbr] || 0) > 0;
     const hoverColor = getHoverColor(abbr);
     
     const getFillColor = () => {
       if (isSelected) return "hsl(var(--primary))";
-      if (hasAlerts) return "hsl(35, 80%, 60%)";
       return "hsl(var(--muted))";
     };
 
@@ -115,6 +128,12 @@ function MapFilterComponent({
         outline: "none",
       },
     };
+  };
+
+  const getAllCategoryIds = (abbr: string): string[] => {
+    const categories = alertCategoriesByRegion[abbr];
+    if (!categories) return [];
+    return Object.keys(categories);
   };
 
   const handleZoomIn = () => {
@@ -198,33 +217,106 @@ function MapFilterComponent({
                     }}
                   >
                     <Geographies geography={USA_TOPO_JSON}>
-                      {({ geographies }) => (
-                        <>
-                          {geographies.map((geo) => {
-                            const geoId = geo.id as string;
-                            const abbr = stateIdToAbbr[geoId];
-                            const region = regions.find((r) => r.id === abbr);
+                      {({ geographies, projection }) => {
+                        const proj = projection || geoAlbersUsa().scale(1000).translate([400, 250]);
+                        
+                        return (
+                          <>
+                            {geographies.map((geo) => {
+                              const geoId = geo.id as string;
+                              const abbr = stateIdToAbbr[geoId];
+                              const region = regions.find((r) => r.id === abbr);
 
-                            if (!region) return null;
+                              if (!region) return null;
 
-                            return (
-                              <Tooltip key={geo.rsmKey}>
-                                <TooltipTrigger asChild>
-                                  <Geography
-                                    geography={geo}
-                                    style={getStateStyle(geoId)}
-                                    onClick={() => onRegionClick(abbr)}
-                                    data-testid={`map-state-${abbr}`}
-                                  />
-                                </TooltipTrigger>
-                                <TooltipContent>
-                                  <p>{region.name}{alertCounts[abbr] ? ` (${alertCounts[abbr]} alerts)` : ""}</p>
-                                </TooltipContent>
-                              </Tooltip>
-                            );
-                          })}
-                        </>
-                      )}
+                              const stateCategories = getAllCategoryIds(abbr);
+                              
+                              return (
+                                <Tooltip key={geo.rsmKey}>
+                                  <TooltipTrigger asChild>
+                                    <Geography
+                                      geography={geo}
+                                      style={getStateStyle(geoId)}
+                                      onClick={() => onRegionClick(abbr)}
+                                      data-testid={`map-state-${abbr}`}
+                                    />
+                                  </TooltipTrigger>
+                                  <TooltipContent>
+                                    <div className="space-y-1">
+                                      <p className="font-medium">{region.name}</p>
+                                      {stateCategories && stateCategories.length > 0 ? (
+                                        <div className="flex flex-wrap gap-1">
+                                          {stateCategories.map((catId) => (
+                                            <span
+                                              key={catId}
+                                              className="inline-flex items-center gap-1 text-xs"
+                                            >
+                                              <span
+                                                className="w-2 h-2 rounded-full"
+                                                style={{ backgroundColor: categoryColors[catId] || "#888" }}
+                                              />
+                                              {categoryLabels[catId] || catId}
+                                            </span>
+                                          ))}
+                                        </div>
+                                      ) : (
+                                        <p className="text-xs text-muted-foreground">No alerts</p>
+                                      )}
+                                    </div>
+                                  </TooltipContent>
+                                </Tooltip>
+                              );
+                            })}
+                            
+                            {geographies.map((geo) => {
+                              const geoId = geo.id as string;
+                              const abbr = stateIdToAbbr[geoId];
+                              const categories = getAllCategoryIds(abbr);
+                              
+                              if (!categories || categories.length === 0) return null;
+                              
+                              const centroid = geoCentroid(geo);
+                              const projected = proj(centroid);
+                              
+                              if (!projected) return null;
+                              
+                              const [cx, cy] = projected;
+                              const indicatorRadius = 4;
+                              const spacing = 10;
+                              const limitedCategories = categories.slice(0, 3);
+                              const startX = cx - ((limitedCategories.length - 1) * spacing) / 2;
+                              
+                              return (
+                                <g key={`indicators-${abbr}`} style={{ pointerEvents: "none" }}>
+                                  {limitedCategories.map((catId, idx) => (
+                                    <circle
+                                      key={catId}
+                                      cx={startX + idx * spacing}
+                                      cy={cy}
+                                      r={indicatorRadius}
+                                      fill={categoryColors[catId] || "#888"}
+                                      stroke="white"
+                                      strokeWidth={1}
+                                      data-testid={`indicator-${abbr}-${catId}`}
+                                    />
+                                  ))}
+                                  {categories.length > 3 && (
+                                    <text
+                                      x={startX + 3 * spacing}
+                                      y={cy + 3}
+                                      fontSize={8}
+                                      fill="hsl(var(--foreground))"
+                                      style={{ pointerEvents: "none" }}
+                                    >
+                                      +{categories.length - 3}
+                                    </text>
+                                  )}
+                                </g>
+                              );
+                            })}
+                          </>
+                        );
+                      }}
                     </Geographies>
                   </ZoomableGroup>
                 </ComposableMap>
@@ -266,6 +358,23 @@ function MapFilterComponent({
                                   stroke="hsl(var(--foreground) / 0.3)"
                                   strokeWidth="1"
                                 />
+                                {(() => {
+                                  const terrCategories = getAllCategoryIds(territory.id);
+                                  if (!terrCategories || terrCategories.length === 0) return null;
+                                  const limited = terrCategories.slice(0, 3);
+                                  const startX = 16 - ((limited.length - 1) * 6) / 2;
+                                  return limited.map((catId, idx) => (
+                                    <circle
+                                      key={catId}
+                                      cx={startX + idx * 6}
+                                      cy={12}
+                                      r={3}
+                                      fill={categoryColors[catId] || "#888"}
+                                      stroke="white"
+                                      strokeWidth={0.5}
+                                    />
+                                  ));
+                                })()}
                               </svg>
                               {alertCounts[territory.id] > 0 && (
                                 <span 
@@ -287,11 +396,54 @@ function MapFilterComponent({
                           </button>
                         </TooltipTrigger>
                         <TooltipContent>
-                          <p>{territory.name}{alertCounts[territory.id] ? ` (${alertCounts[territory.id]} alerts)` : ""}</p>
+                          <div className="space-y-1">
+                            <p className="font-medium">{territory.name}</p>
+                            {(() => {
+                              const terrCategories = getAllCategoryIds(territory.id);
+                              return terrCategories && terrCategories.length > 0 ? (
+                                <div className="flex flex-wrap gap-1">
+                                  {terrCategories.map((catId) => (
+                                    <span
+                                      key={catId}
+                                      className="inline-flex items-center gap-1 text-xs"
+                                    >
+                                      <span
+                                        className="w-2 h-2 rounded-full"
+                                        style={{ backgroundColor: categoryColors[catId] || "#888" }}
+                                      />
+                                      {categoryLabels[catId] || catId}
+                                    </span>
+                                  ))}
+                                </div>
+                              ) : (
+                                <p className="text-xs text-muted-foreground">No alerts</p>
+                              );
+                            })()}
+                          </div>
                         </TooltipContent>
                       </Tooltip>
                     );
                   })}
+                </div>
+              </div>
+            </div>
+
+            <div className="mt-4 flex flex-wrap items-start gap-6">
+              <div>
+                <p className="text-sm font-medium mb-2">Alert Categories</p>
+                <div className="flex flex-wrap gap-3">
+                  {Object.entries(categoryLabels).map(([id, label]) => (
+                    <span
+                      key={id}
+                      className="inline-flex items-center gap-1.5 text-xs text-muted-foreground"
+                    >
+                      <span
+                        className="w-3 h-3 rounded-full"
+                        style={{ backgroundColor: categoryColors[id] || "#888" }}
+                      />
+                      {label}
+                    </span>
+                  ))}
                 </div>
               </div>
             </div>

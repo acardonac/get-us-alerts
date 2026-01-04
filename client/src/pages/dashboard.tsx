@@ -495,6 +495,15 @@ export default function Dashboard() {
     refetchInterval: 60000,
   });
 
+  const categoryColors: Record<string, string> = {
+    airspace: "#3b82f6",
+    weather: "#f59e0b", 
+    travel: "#22c55e",
+    foreign: "#a855f7",
+    regional: "#14b8a6",
+    warnings: "#ef4444",
+  };
+
   const alertCounts = allItemsQuery.data
     ? regions.reduce((acc, region) => {
         const count = allItemsQuery.data!.filter((item) => {
@@ -506,6 +515,31 @@ export default function Dashboard() {
         }
         return acc;
       }, {} as Record<string, number>)
+    : {};
+
+  const alertCategoriesByRegion = allItemsQuery.data
+    ? regions.reduce((acc, region) => {
+        const regionItems = allItemsQuery.data!.filter((item) => {
+          const searchText = `${item.title} ${item.summary || ""} ${(item.tags || []).join(" ")}`.toLowerCase();
+          return region.filterTokens.some((token) => searchText.includes(token.toLowerCase()));
+        });
+        
+        if (regionItems.length > 0) {
+          const categoryCounts: Record<string, number> = {};
+          regionItems.forEach((item) => {
+            const searchText = `${item.title} ${item.summary || ""} ${(item.tags || []).join(" ")}`.toLowerCase();
+            alertCategories.forEach((cat) => {
+              if (searchText.includes(cat.filterQuery.toLowerCase())) {
+                categoryCounts[cat.id] = (categoryCounts[cat.id] || 0) + 1;
+              }
+            });
+          });
+          if (Object.keys(categoryCounts).length > 0) {
+            acc[region.id] = categoryCounts;
+          }
+        }
+        return acc;
+      }, {} as Record<string, Record<string, number>>)
     : {};
 
   const refreshMutation = useMutation({
@@ -627,6 +661,8 @@ export default function Dashboard() {
         onRegionClick={handleRegionClick}
         onClearRegion={handleClearRegion}
         alertCounts={alertCounts}
+        alertCategoriesByRegion={alertCategoriesByRegion}
+        categoryColors={categoryColors}
       />
 
       <main className="max-w-7xl mx-auto px-4 lg:px-8 py-8 space-y-8" id="sources-section">
