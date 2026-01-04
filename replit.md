@@ -1,4 +1,4 @@
-# U.S. Risk Signals Dashboard
+# Get US Alerts
 
 ## Overview
 A view-only monitoring dashboard that displays "high-signal" public safety and security indicators for the United States, Puerto Rico, and USVI. The app fetches data from multiple official sources server-side (avoiding CORS issues) and presents them in a unified, searchable interface.
