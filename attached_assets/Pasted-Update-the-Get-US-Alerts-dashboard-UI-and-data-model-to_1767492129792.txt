@@ -1,0 +1,39 @@
+Update the Get US Alerts dashboard UI and data model to replace the single “Safety Warnings” category with three distinct categories:
+
+Public Safety Alerts
+
+Definition: general public safety alerts and emergency notifications that are not primarily weather or travel related
+
+Examples: civil emergencies, public safety messages, emergency notifications, shelter-in-place notices (if present in data)
+
+Critical Warnings
+
+Definition: urgent alerts that require immediate attention, when the originating source indicates urgency (e.g., “Warning”, “Immediate”, “Imminent”)
+
+Examples: “Imminent threat”, “Immediate action”, “Evacuation order” (if present)
+
+Infrastructure & Service Disruptions
+
+Definition: disruptions affecting safety or continuity such as major power outages, transportation shutdowns, airport closures, water/boil advisories, large-scale service impacts (if present)
+
+Requirements:
+
+Update the “Types of Alerts We Monitor” section so it shows these three categories as separate cards (with icons consistent with current style).
+
+Update any dropdown filters / tag legend / map legend so these categories appear as separate selectable types.
+
+Keep existing category mapping working: if incoming normalized items currently map to “Safety Warnings,” re-map them into one of the three categories using keyword rules:
+
+If text contains keywords like evacuate, imminent, immediate, warning, shelter-in-place, map to Critical Warnings
+
+If text contains keywords like outage, power, water, boil, airport closed, shutdown, service disruption, map to Infrastructure & Service Disruptions
+
+Otherwise map to Public Safety Alerts
+
+Ensure the category counts on the US map markers and the “Other Territories” chips still work.
+
+Update any category labels in the UI so the site remains calm and non-alarmist; no sensational language.
+
+Add short descriptive helper text under each category card (1 sentence) aligned with the site’s tone.
+
+Deliver the updated code changes across the relevant files, keeping styling consistent and minimizing changes outside what’s necessary.

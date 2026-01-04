@@ -76,7 +76,9 @@ const categoryLabels: Record<string, string> = {
   travel: "Travel",
   foreign: "Foreign",
   regional: "Regional",
-  warnings: "Warnings",
+  "public-safety": "Public Safety",
+  critical: "Critical",
+  infrastructure: "Infrastructure",
 };
 
 function MapFilterComponent({

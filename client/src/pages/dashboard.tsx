@@ -35,7 +35,9 @@ import {
 } from "react-icons/gi";
 import { 
   MdTravelExplore, 
-  MdOutlineWarningAmber 
+  MdOutlineWarningAmber,
+  MdOutlineNotificationsActive,
+  MdOutlineConstruction
 } from "react-icons/md";
 import { 
   FaGlobeAmericas 
@@ -91,13 +93,31 @@ const alertCategories = [
     filterQuery: "Puerto Rico",
   },
   {
-    id: "warnings",
-    title: "Safety Warnings",
-    description: "Critical public safety warnings requiring immediate attention",
+    id: "public-safety",
+    title: "Public Safety Alerts",
+    description: "General public safety alerts and emergency notifications not primarily weather or travel related",
+    icon: MdOutlineNotificationsActive,
+    color: "text-rose-600 dark:text-rose-400",
+    bgColor: "bg-rose-500/10",
+    filterQuery: "public safety",
+  },
+  {
+    id: "critical",
+    title: "Critical Warnings",
+    description: "Urgent alerts requiring immediate attention when sources indicate high urgency",
     icon: MdOutlineWarningAmber,
     color: "text-red-600 dark:text-red-400",
     bgColor: "bg-red-500/10",
     filterQuery: "warning",
+  },
+  {
+    id: "infrastructure",
+    title: "Infrastructure Disruptions",
+    description: "Disruptions affecting services such as power outages, transportation shutdowns, or water advisories",
+    icon: MdOutlineConstruction,
+    color: "text-orange-600 dark:text-orange-400",
+    bgColor: "bg-orange-500/10",
+    filterQuery: "outage",
   },
 ];
 
@@ -508,7 +528,46 @@ export default function Dashboard() {
     travel: "#22c55e",
     foreign: "#a855f7",
     regional: "#14b8a6",
-    warnings: "#ef4444",
+    "public-safety": "#e11d48",
+    critical: "#ef4444",
+    infrastructure: "#ea580c",
+  };
+
+  const getCategoryForItem = (searchText: string): string | null => {
+    const text = searchText.toLowerCase();
+    
+    if (text.includes("tfr") || text.includes("flight restriction") || text.includes("notam")) {
+      return "airspace";
+    }
+    if (text.includes("weather") || text.includes("storm") || text.includes("hurricane") || 
+        text.includes("tornado") || text.includes("flood") || text.includes("blizzard") ||
+        text.includes("heat") || text.includes("freeze") || text.includes("wind")) {
+      return "weather";
+    }
+    if (text.includes("state department") || text.includes("travel advisory")) {
+      return "travel";
+    }
+    if (text.includes("fcdo") || text.includes("foreign") || text.includes("canada") && text.includes("advice")) {
+      return "foreign";
+    }
+    if (text.includes("puerto rico") || text.includes("virgin islands") || text.includes("usvi")) {
+      return "regional";
+    }
+    if (text.includes("evacuate") || text.includes("imminent") || text.includes("immediate") || 
+        text.includes("shelter-in-place") || text.includes("shelter in place") || 
+        text.includes("evacuation") || text.includes("take cover")) {
+      return "critical";
+    }
+    if (text.includes("outage") || text.includes("power") || text.includes("water") || 
+        text.includes("boil") || text.includes("airport closed") || text.includes("shutdown") || 
+        text.includes("service disruption") || text.includes("closure")) {
+      return "infrastructure";
+    }
+    if (text.includes("emergency") || text.includes("alert") || text.includes("notification") ||
+        text.includes("civil") || text.includes("public safety")) {
+      return "public-safety";
+    }
+    return null;
   };
 
   const alertCounts = allItemsQuery.data
@@ -534,12 +593,11 @@ export default function Dashboard() {
         if (regionItems.length > 0) {
           const categoryCounts: Record<string, number> = {};
           regionItems.forEach((item) => {
-            const searchText = `${item.title} ${item.summary || ""} ${(item.tags || []).join(" ")}`.toLowerCase();
-            alertCategories.forEach((cat) => {
-              if (searchText.includes(cat.filterQuery.toLowerCase())) {
-                categoryCounts[cat.id] = (categoryCounts[cat.id] || 0) + 1;
-              }
-            });
+            const searchText = `${item.title} ${item.summary || ""} ${(item.tags || []).join(" ")}`;
+            const category = getCategoryForItem(searchText);
+            if (category) {
+              categoryCounts[category] = (categoryCounts[category] || 0) + 1;
+            }
           });
           if (Object.keys(categoryCounts).length > 0) {
             acc[region.id] = categoryCounts;
