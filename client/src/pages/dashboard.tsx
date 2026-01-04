@@ -1225,7 +1225,7 @@ export default function Dashboard() {
                         onClick={() => setDisplayLimit((prev) => Math.min(prev + 5, filteredItems.length))}
                         data-testid="button-show-more"
                       >
-                        Show more ({Math.min(5, filteredItems.length - displayLimit)} more)
+                        Show more
                       </Button>
                     </div>
                   )}
