@@ -156,14 +156,15 @@ function HeroSection() {
           <p className="text-lg text-white/80 mb-6 leading-relaxed">
             Get reliable public safety alerts and practical preparedness tips for your area. See real-time updates from trusted official sources, all in one place.
           </p>
-          <div className="flex flex-wrap gap-4 items-center">
-            <Button onClick={scrollToSources} data-testid="button-hero-explore">
-              Explore Sources
-              <ArrowDown className="w-4 h-4 ml-2" />
+          <div className="flex flex-wrap gap-3 items-center">
+            <Button onClick={scrollToSources} data-testid="button-hero-regional">
+              <Radio className="w-4 h-4 mr-2" />
+              View Regional Alerts
             </Button>
-            <p className="text-sm text-white/70">
-              Aggregating data from 8 official sources
-            </p>
+            <Button variant="outline" className="bg-white/10 border-white/30 text-white" data-testid="button-hero-preparedness">
+              <Filter className="w-4 h-4 mr-2" />
+              Preparedness Tools
+            </Button>
           </div>
         </div>
       </div>
