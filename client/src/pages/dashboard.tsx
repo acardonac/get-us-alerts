@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useMemo } from "react";
 import { Link } from "wouter";
 import { useQuery, useMutation } from "@tanstack/react-query";
 import { queryClient, apiRequest } from "@/lib/queryClient";
@@ -558,24 +558,64 @@ function ItemCardSkeleton() {
 }
 
 const DISPLAY_LIMITS = [5, 10, 20, 50, 0] as const;
+const DATE_RANGES = [
+  { value: "all", label: "All time" },
+  { value: "24h", label: "Last 24 hours" },
+  { value: "7d", label: "Last 7 days" },
+  { value: "30d", label: "Last 30 days" },
+  { value: "90d", label: "Last 90 days" },
+] as const;
 
 export default function Dashboard() {
   const [selectedSource, setSelectedSource] = useState<string>("all");
   const [searchQuery, setSearchQuery] = useState<string>("");
   const [selectedRegion, setSelectedRegion] = useState<string | null>(null);
   const [selectedCategory, setSelectedCategory] = useState<string>("all");
+  const [selectedDateRange, setSelectedDateRange] = useState<string>("all");
   const [displayLimit, setDisplayLimit] = useState<number>(5);
   const [appliedFilters, setAppliedFilters] = useState<{
     sourceId: string;
     q: string;
     region: string | null;
     category: string;
-  }>({ sourceId: "all", q: "", region: null, category: "all" });
+    dateRange: string;
+  }>({ sourceId: "all", q: "", region: null, category: "all", dateRange: "all" });
 
   const hasActiveFilters = appliedFilters.sourceId !== "all" || 
     appliedFilters.q !== "" || 
     appliedFilters.region !== null || 
-    appliedFilters.category !== "all";
+    appliedFilters.category !== "all" ||
+    appliedFilters.dateRange !== "all";
+
+  const filterByDate = (items: NormalizedItem[]): NormalizedItem[] => {
+    if (appliedFilters.dateRange === "all") return items;
+    
+    const now = new Date();
+    let cutoffDate: Date;
+    
+    switch (appliedFilters.dateRange) {
+      case "24h":
+        cutoffDate = new Date(now.getTime() - 24 * 60 * 60 * 1000);
+        break;
+      case "7d":
+        cutoffDate = new Date(now.getTime() - 7 * 24 * 60 * 60 * 1000);
+        break;
+      case "30d":
+        cutoffDate = new Date(now.getTime() - 30 * 24 * 60 * 60 * 1000);
+        break;
+      case "90d":
+        cutoffDate = new Date(now.getTime() - 90 * 24 * 60 * 60 * 1000);
+        break;
+      default:
+        return items;
+    }
+    
+    return items.filter((item) => {
+      if (!item.publishedAt) return true;
+      const itemDate = new Date(item.publishedAt);
+      return itemDate >= cutoffDate;
+    });
+  };
 
   const sourcesQuery = useQuery<SourceStatus[]>({
     queryKey: ["/api/sources"],
@@ -617,6 +657,10 @@ export default function Dashboard() {
     },
     refetchInterval: 60000,
   });
+
+  const filteredItems = useMemo(() => {
+    return filterByDate(itemsQuery.data || []);
+  }, [itemsQuery.data, appliedFilters.dateRange]);
 
   const categoryColors: Record<string, string> = {
     airspace: "#3b82f6",
@@ -727,6 +771,7 @@ export default function Dashboard() {
       q: searchQuery,
       region: selectedRegion,
       category: selectedCategory,
+      dateRange: selectedDateRange,
     });
   };
 
@@ -741,13 +786,13 @@ export default function Dashboard() {
       setSearchQuery("");
       setSelectedRegion(null);
       setSelectedCategory("all");
-      setAppliedFilters({ sourceId: "all", q: "", region: null, category: "all" });
+      setAppliedFilters({ sourceId: "all", q: "", region: null, category: "all", dateRange: appliedFilters.dateRange });
     } else {
       setSearchQuery(filterQuery);
       setSelectedSource("all");
       setSelectedRegion(null);
       setSelectedCategory(categoryId);
-      setAppliedFilters({ sourceId: "all", q: filterQuery, region: null, category: categoryId });
+      setAppliedFilters({ sourceId: "all", q: filterQuery, region: null, category: categoryId, dateRange: appliedFilters.dateRange });
     }
     document.getElementById("sources-section")?.scrollIntoView({ behavior: "smooth" });
   };
@@ -773,7 +818,8 @@ export default function Dashboard() {
     setSelectedSource("all");
     setSelectedRegion(null);
     setSelectedCategory("all");
-    setAppliedFilters({ sourceId: "all", q: "", region: null, category: "all" });
+    setSelectedDateRange("all");
+    setAppliedFilters({ sourceId: "all", q: "", region: null, category: "all", dateRange: "all" });
   };
 
   const applyQuickFilter = (filters: { category?: string; q?: string; region?: string }) => {
@@ -782,6 +828,7 @@ export default function Dashboard() {
       q: filters.q || "",
       region: filters.region || null,
       category: filters.category || "all",
+      dateRange: selectedDateRange,
     };
     setSearchQuery(filters.q || "");
     setSelectedSource("all");
@@ -936,7 +983,7 @@ export default function Dashboard() {
           </div>
           <Card>
             <CardContent className="p-4">
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
                 <div>
                   <label className="text-xs text-muted-foreground mb-1.5 block">Alert Type</label>
                   <Select
@@ -1003,6 +1050,24 @@ export default function Dashboard() {
                       {sourcesQuery.data?.map((source) => (
                         <SelectItem key={source.id} value={source.id}>
                           {source.label}
+                        </SelectItem>
+                      ))}
+                    </SelectContent>
+                  </Select>
+                </div>
+                <div>
+                  <label className="text-xs text-muted-foreground mb-1.5 block">Date Range</label>
+                  <Select
+                    value={selectedDateRange}
+                    onValueChange={setSelectedDateRange}
+                  >
+                    <SelectTrigger data-testid="select-date-filter">
+                      <SelectValue placeholder="All time" />
+                    </SelectTrigger>
+                    <SelectContent>
+                      {DATE_RANGES.map((range) => (
+                        <SelectItem key={range.value} value={range.value}>
+                          {range.label}
                         </SelectItem>
                       ))}
                     </SelectContent>
@@ -1119,9 +1184,9 @@ export default function Dashboard() {
             <div className="flex items-center justify-between gap-2 flex-wrap">
               <h2 className="text-lg font-medium">Items Feed</h2>
               <div className="flex items-center gap-3 flex-wrap">
-                {itemsQuery.data && itemsQuery.data.length > 0 && (
+                {filteredItems.length > 0 && (
                   <span className="text-sm text-muted-foreground" data-testid="text-items-count">
-                    Showing {displayLimit === 0 ? itemsQuery.data.length : Math.min(displayLimit, itemsQuery.data.length)} of {itemsQuery.data.length}
+                    Showing {displayLimit === 0 ? filteredItems.length : Math.min(displayLimit, filteredItems.length)} of {filteredItems.length}
                   </span>
                 )}
                 <Select
@@ -1148,19 +1213,19 @@ export default function Dashboard() {
                   <ItemCardSkeleton />
                   <ItemCardSkeleton />
                 </>
-              ) : itemsQuery.data?.length ? (
+              ) : filteredItems.length ? (
                 <>
-                  {(displayLimit === 0 ? itemsQuery.data : itemsQuery.data.slice(0, displayLimit)).map((item) => (
+                  {(displayLimit === 0 ? filteredItems : filteredItems.slice(0, displayLimit)).map((item) => (
                     <ItemCard key={item.id} item={item} />
                   ))}
-                  {displayLimit > 0 && itemsQuery.data.length > displayLimit && (
+                  {displayLimit > 0 && filteredItems.length > displayLimit && (
                     <div className="flex justify-center pt-2">
                       <Button
                         variant="outline"
                         onClick={() => setDisplayLimit(0)}
                         data-testid="button-show-all"
                       >
-                        Show all {itemsQuery.data.length} items
+                        Show all {filteredItems.length} items
                       </Button>
                     </div>
                   )}
