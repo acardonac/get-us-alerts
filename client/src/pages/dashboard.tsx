@@ -162,10 +162,12 @@ function HeroSection() {
               <Radio className="w-4 h-4 mr-2" />
               View Regional Alerts
             </Button>
-            <Button variant="outline" className="bg-white/10 border-white/30 text-white" data-testid="button-hero-preparedness">
-              <ClipboardList className="w-4 h-4 mr-2" />
-              Preparedness Tools
-            </Button>
+            <Link href="/preparedness-tools">
+              <Button variant="outline" className="bg-white/10 border-white/30 text-white" data-testid="button-hero-preparedness">
+                <ClipboardList className="w-4 h-4 mr-2" />
+                Preparedness Tools
+              </Button>
+            </Link>
           </div>
         </div>
       </div>
@@ -740,6 +742,9 @@ export default function Dashboard() {
                   <nav className="mt-6 flex flex-col gap-2">
                     <Link href="/" className="flex items-center gap-2 px-3 py-2 text-sm rounded-md hover-elevate" data-testid="nav-link-home">
                       Home
+                    </Link>
+                    <Link href="/preparedness-tools" className="flex items-center gap-2 px-3 py-2 text-sm rounded-md hover-elevate" data-testid="nav-link-preparedness">
+                      Preparedness Tools
                     </Link>
                     <Link href="/about" className="flex items-center gap-2 px-3 py-2 text-sm rounded-md hover-elevate" data-testid="nav-link-about">
                       About

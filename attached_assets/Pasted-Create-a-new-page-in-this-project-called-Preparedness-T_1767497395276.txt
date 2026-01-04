@@ -1,0 +1,107 @@
+Create a new page in this project called Preparedness Tools that matches the existing Get US Alerts design system (same fonts, spacing, card styles, buttons, light icons, calm tone).
+
+Routing / navigation
+
+Add a top-level nav link labeled Preparedness Tools that routes to /preparedness-tools.
+
+The page should be responsive (desktop + mobile) and use the same container widths as the homepage sections.
+
+Page content
+The page must clearly state this site is informational and links to official government sources. Use a calm, non-alarmist tone.
+
+Include these sections, each with a short intro paragraph and a grid/list of link cards (title, 1–2 sentence description, “Open official checklist” button). Use external links that open in a new tab:
+
+Extreme Weather Preparedness
+
+Hurricanes
+
+Wildfires
+
+Floods
+
+Severe weather safety
+Use official resources from Ready.gov and NOAA/NWS.
+
+Air Travel & Aviation Preparedness
+
+Temporary Flight Restrictions (TFRs) info
+
+Airport screening / travel checklist
+Use FAA and TSA official resources.
+
+Foreign & International Travel Preparedness
+
+U.S. State Department travel advisories
+
+Traveler checklist
+
+STEP enrollment
+
+Infrastructure & Service Disruptions
+
+Power outages
+
+Drinking water advisories (CDC)
+
+Transportation disruptions
+Use Ready.gov and CDC official resources.
+
+General Preparedness Planning
+
+Make a plan
+
+Build a kit
+
+General preparedness guidance
+Use Ready.gov/FEMA official pages.
+
+Required links (use these exact URLs)
+
+Ready.gov main: https://www.ready.gov/
+
+Ready.gov hurricanes: https://www.ready.gov/hurricanes
+
+Ready.gov wildfires: https://www.ready.gov/wildfires
+
+Ready.gov floods: https://www.ready.gov/floods
+
+Ready.gov power outages: https://www.ready.gov/power-outages
+
+Ready.gov make a plan: https://www.ready.gov/plan
+
+Ready.gov build a kit: https://www.ready.gov/kit
+
+NWS safety: https://www.weather.gov/safety
+
+FAA TFR site: https://tfr.faa.gov/
+
+FAA travelers: https://www.faa.gov/travelers
+
+TSA travel tips: https://www.tsa.gov/travel/travel-tips
+
+State Dept travel: https://travel.state.gov/
+
+State Dept traveler checklist: https://travel.state.gov/content/travel/en/international-travel/before-you-go/travelers-checklist.html
+
+STEP: https://step.state.gov/
+
+CDC drinking water advisories: https://www.cdc.gov/healthywater/emergency/drinking/index.html
+
+Disclaimers
+Add an “Important Notes” callout near the bottom:
+
+Get US Alerts is not an official government website and does not issue emergency instructions.
+
+Always follow local, state, and federal authority guidance in emergencies.
+
+Engineering requirements
+
+Use the existing layout components/styles where possible.
+
+No backend changes required.
+
+Add basic SEO metadata (page title “Preparedness Tools | Get US Alerts”).
+
+Ensure external links include target="_blank" and rel="noreferrer" (or noopener noreferrer).
+
+Deliver the code changes needed across files (routing + nav + new page component).

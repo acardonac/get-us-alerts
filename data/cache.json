@@ -1,30 +1,30 @@
 {
   "faa-tfr": {
-    "lastFetchedAt": "2026-01-04T03:07:21.955Z",
+    "lastFetchedAt": "2026-01-04T03:31:15.763Z",
     "ok": false,
     "error": "Unexpected token '<', \"<!doctype \"... is not valid JSON",
     "changeCount": 0,
     "items": []
   },
   "nws-alerts-pr": {
-    "lastFetchedAt": "2026-01-04T03:07:23.078Z",
+    "lastFetchedAt": "2026-01-04T03:31:16.753Z",
     "ok": true,
     "error": null,
     "changeCount": 0,
     "items": []
   },
   "nws-alerts-vi": {
-    "lastFetchedAt": "2026-01-04T03:07:23.530Z",
+    "lastFetchedAt": "2026-01-04T03:31:17.152Z",
     "ok": true,
     "error": null,
     "changeCount": 0,
     "items": []
   },
   "state-dept-travel": {
-    "lastFetchedAt": "2026-01-04T03:07:23.943Z",
+    "lastFetchedAt": "2026-01-04T03:31:17.541Z",
     "ok": true,
     "error": null,
-    "changeCount": 66,
+    "changeCount": 14,
     "items": [
       {
         "id": "79ea6ae39a22408f",
@@ -405,18 +405,32 @@
         "rawHash": "c41ee45ea9c25c4f"
       },
       {
-        "id": "957c1136e1498296",
-        "title": "Croatia - Level 1: Exercise Normal Precautions",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/croatia-travel-advisory.html",
+        "id": "7e6ff9a8d70e9b09",
+        "title": "Bulgaria - Level 1: Exercise Normal Precautions",
+        "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bgr.html",
         "publishedAt": "2025-10-09T00:00:00.000Z",
-        "summary": "There were no changes to the advisory level. An area of increased risk was added. Advisory summary was updated. Advisory Summary Exercise normal precautions in Croatia. Some areas have increased risk. Read the entire Travel Advisory. Level 2: Exercise Increased Caution Karlovac and Lika-Senj counties Exercise increased caution in Karlovac and Lika-Senj counties due to landmines. According to the Croatian government, about 24.5 square kilometers in Croatia could have landmines. These areas are...",
+        "summary": "Exercise normal precaution in Bulgaria Bulgaria is generally a safe destination for travelers.",
         "tags": [
           "travel",
           "warnings",
           "State Department",
           "USA"
         ],
-        "rawHash": "f1e6b213d7b0cb77"
+        "rawHash": "d18fde2d7c9a7660"
+      },
+      {
+        "id": "4dc84e94f7dace46",
+        "title": "Croatia - Level 1: Exercise Normal Precautions",
+        "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.hrv.html",
+        "publishedAt": "2025-10-09T00:00:00.000Z",
+        "summary": "Exercise normal precaution in Croatia. Some areas have increased risk. Exercise normal precautions in Croatia. Some areas have increased risk.",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "3612ef39861c148a"
       },
       {
         "id": "f8a01c287b5a1d87",
@@ -431,20 +445,6 @@
           "USA"
         ],
         "rawHash": "623dea161c1eb6ff"
-      },
-      {
-        "id": "e066b21893196009",
-        "title": "Bulgaria - Level 1: Exercise Normal Precautions",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/bulgaria-travel-advisory.html",
-        "publishedAt": "2025-10-09T00:00:00.000Z",
-        "summary": "There were no changes to the advisory level or risk indicators. Advisory summary was updated. Advisory Sumary If you decide to travel to Bulgaria: Enroll in the Smart Traveler Enrollment Program (STEP) to get important updates and alerts from the U.S. embassy or consulate. Enrolling helps the U.S. embassy or consulate contact you or your emergency contact in an emergency. Review the Country Security Report for Bulgaria. Whether you’re a first time or frequent traveler, use the International T...",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "5e3050d3a07f480d"
       },
       {
         "id": "0a77bd5aeadf4569",
@@ -769,32 +769,32 @@
         "rawHash": "64ff5b21aa4c0bde"
       },
       {
-        "id": "5886ccfea6b69410",
+        "id": "a45a978a5cd34c2b",
         "title": "Dominican Republic - Level 2: Exercise Increased Caution",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/dominican-republic-travel-advisory.html",
+        "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.dom.html",
         "publishedAt": "2025-06-12T00:00:00.000Z",
-        "summary": "Updated after periodic review with minor edits. Last updated June 18, 2024. Exercise increased caution in the Dominican Republic due to crime. Advisory Summary: Violent crime is a concern in the Dominican Republic despite more police presence in areas often visited by tourists. Do not display wealth and be wary of meeting individuals from online in secluded locations. If you decide to travel to the Dominican Republic, note that violent crime is a concern throughout the country affecting all r...",
+        "summary": "Exercise increased caution in Dominican Republic due to crime. Violent crime is a concern in the Dominican Republic despite more police presence in areas often visited by tourists. Do not display wealth and be wary of meeting individuals from online in secluded locations.",
         "tags": [
           "travel",
           "warnings",
           "State Department",
           "USA"
         ],
-        "rawHash": "24283da89917da56"
+        "rawHash": "55372d2c4a084f15"
       },
       {
-        "id": "78a2669a577d0dfd",
+        "id": "e1f8233ddeb4ad39",
         "title": "Canada - Level 1: Exercise Normal Precautions",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/canada-travel-advisory.html",
+        "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.can.html",
         "publishedAt": "2025-06-11T00:00:00.000Z",
-        "summary": "Reissued after periodic review with minor edits. Exercise normal precautions in Canada. Advisory summary: Canada is generally a safe destination for travelers. Read the country information page for additional information on travel to Canada. U.S. citizens should always exercise caution when traveling abroad. Use these general tips to stay safe: Enroll in the Smart Traveler Enrollment Program (STEP) to receive messages and Alerts from the U.S. Embassy and make it easier to locate you in an eme...",
+        "summary": "Exercise normal precaution in Canada. Canada is generally a safe destination for travelers.",
         "tags": [
           "travel",
           "warnings",
           "State Department",
           "USA"
         ],
-        "rawHash": "692667683f7fac84"
+        "rawHash": "4b4381e04c49cf13"
       },
       {
         "id": "79af58a32ad15832",
@@ -1259,18 +1259,18 @@
         "rawHash": "1d7c6baaedcd3602"
       },
       {
-        "id": "41d8b92ded091a35",
+        "id": "ca958e10a234ad1b",
         "title": "Czechia - Level 1: Exercise Normal Precautions",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/czechia-travel-advisory.html",
+        "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.cze.html",
         "publishedAt": "2025-04-28T00:00:00.000Z",
-        "summary": "Reissued after periodic review with minor edits. Exercise normal precautions in the Czechia. Read the country information page for additional information on travel to the Czechia. If you decide to travel to the Czechia: Enroll in the Smart Traveler Enrollment Program (STEP) to receive Alerts and make it easier to locate you in an emergency. Review the Country Security Report for the Czechia. Prepare a contingency plan for emergency situations. Review the Traveler’s Checklist. Visit the CDC pa...",
+        "summary": "Exercise normal precaution in Czechia. Czechia is generally a safe destination for travelers.",
         "tags": [
           "travel",
           "warnings",
           "State Department",
           "USA"
         ],
-        "rawHash": "1c211015044149eb"
+        "rawHash": "5409bebcba64c505"
       },
       {
         "id": "c167e4350924713e",
@@ -1315,18 +1315,18 @@
         "rawHash": "6d4b34041b83b4a7"
       },
       {
-        "id": "5fc625f81820526c",
+        "id": "234f038d2b7dcbd9",
         "title": "Colombia - Level 3: Reconsider Travel",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/colombia-travel-advisory.html",
+        "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.col.html",
         "publishedAt": "2025-04-17T00:00:00.000Z",
-        "summary": "Updated information on civil unrest and kidnapping. Reconsider travel to Colombia due to crime, terrorism, civil unrest, and kidnapping. Some areas have an increased risk. Read the entire Travel Advisory. Do Not Travel to: Arauca, Cauca (excluding Popayán), and Norte de Santander departments due to crime and terrorism. The Colombia-Venezuela border region due to crime, kidnapping, conflict between armed groups, and the risk of detention. Country Summary: Violent crime, like murder, assault, a...",
+        "summary": "Reconsider travel to Colombia due to crime, terrorism, civil unrest, and kidnapping. Some areas have an increased risk. Read the entire Travel Advisory. Violent crime is common in many areas in Colombia. This includes murder, assault, and robbery. In some places, organized crime is rampant. This includes extortion, robbery, and kidnapping. There is risk of terrorist violence, including terrorist attacks and other activity, in Colombia. Visit the U.S. Department of State's country reports on t...",
         "tags": [
           "travel",
           "warnings",
           "State Department",
           "USA"
         ],
-        "rawHash": "6d6254a0f0868fa3"
+        "rawHash": "6966397db23e4d2e"
       },
       {
         "id": "9eebd4e70d84f738",
@@ -1875,6 +1875,20 @@
         "rawHash": "0d508c1546c55ab0"
       },
       {
+        "id": "33110a19fc2f8eaa",
+        "title": "Costa Rica - Level 2: Exercise Increased Caution",
+        "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.cri.html",
+        "publishedAt": "2024-12-10T00:00:00.000Z",
+        "summary": "Exercise increased caution in Costa Rica due to crime. Petty crime is common throughout Costa Rica. Violent crime also affects tourists. This includes armed robbery, homicide, and sexual assault.",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "3d9847f33b597087"
+      },
+      {
         "id": "309cfaa8bdadae70",
         "title": "Honduras - Level 3: Reconsider Travel",
         "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/honduras-travel-advisory.html",
@@ -1887,20 +1901,6 @@
           "USA"
         ],
         "rawHash": "daef72886b020e95"
-      },
-      {
-        "id": "8b2f33dc2f8b4ed8",
-        "title": "Costa Rica - Level 2: Exercise Increased Caution",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/costa-rica-travel-advisory.html",
-        "publishedAt": "2024-12-10T00:00:00.000Z",
-        "summary": "Exercise increased caution in Costa Rica due to crime. Country Summary: Petty crime is common throughout Costa Rica. Violent crime, including armed robbery, homicide, and sexual assault, also affects tourists. Read the country information page for additional information on travel to Costa Rica. If you decide to travel to Costa Rica: Be aware of your surroundings. Avoid walking alone on poorly lit beaches or streets. It is not recommended to resist robbery attempts. Do not display signs of wea...",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "57335c2983268ade"
       },
       {
         "id": "2571a25833d6ad96",
@@ -2983,7 +2983,7 @@
     ]
   },
   "uk-fcdo-usa": {
-    "lastFetchedAt": "2026-01-04T03:07:24.231Z",
+    "lastFetchedAt": "2026-01-04T03:31:17.738Z",
     "ok": true,
     "error": null,
     "changeCount": 1,
@@ -2992,7 +2992,7 @@
         "id": "75e22ce1863546ec",
         "title": "UK FCDO - USA Travel Advice:   USA travel advice - GOV.UK\n",
         "link": "https://www.gov.uk/foreign-travel-advice/usa",
-        "publishedAt": "2026-01-04T03:07:24.231Z",
+        "publishedAt": "2026-01-04T03:31:17.738Z",
         "summary": "FCDO travel advice for USA. Includes safety and security, insurance, entry requirements and legal differences.",
         "tags": [
           "travel",
@@ -3001,12 +3001,12 @@
           "foreign advisory",
           "USA"
         ],
-        "rawHash": "410d04786dbf11b8"
+        "rawHash": "4520c7985a6a7912"
       }
     ]
   },
   "canada-pr": {
-    "lastFetchedAt": "2026-01-04T03:07:24.729Z",
+    "lastFetchedAt": "2026-01-04T03:31:18.366Z",
     "ok": true,
     "error": null,
     "changeCount": 0,
@@ -3015,7 +3015,7 @@
         "id": "c69aca117f376a77",
         "title": "Canada - Puerto Rico Travel Advice: Travel advice and advisories for Puerto Rico",
         "link": "https://travel.gc.ca/destinations/puerto-rico",
-        "publishedAt": "2026-01-04T03:07:24.729Z",
+        "publishedAt": "2026-01-04T03:31:18.366Z",
         "summary": "Travel Advice and Advisories from the Government of Canada for Puerto Rico",
         "tags": [
           "travel",
@@ -3028,11 +3028,75 @@
     ]
   },
   "nws-alerts-us": {
-    "lastFetchedAt": "2026-01-04T03:07:22.574Z",
+    "lastFetchedAt": "2026-01-04T03:31:16.302Z",
     "ok": true,
     "error": null,
-    "changeCount": 1,
+    "changeCount": 0,
     "items": [
+      {
+        "id": "f1cc60cea74389a6",
+        "title": "Special Marine Warning issued January 3 at 10:28PM EST until January 4 at 12:30AM EST by NWS Tallahassee FL",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T22:28:00-05:00",
+        "summary": "SMWTAE The National Weather Service in Tallahassee has issued a * Special Marine Warning for... Waters from Mexico Beach to Apalachicola FL from 20 to 60 NM... Waters from Okaloosa-Walton County Line to Mexico Beach from 20 to 60 NM... Waters from Suwannee River to Apalachicola FL from 20 to 60 NM... * Until 1230 AM EST/1130 PM CST/. * At 1028 PM EST/928 PM CST/, a severe thunderstorm capable of producing waterspouts was located 15 nm west of Empire Mica Wreck, moving southeast at 25 knots. H...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Special Marine Warning"
+        ],
+        "rawHash": "252a34f8780872e1"
+      },
+      {
+        "id": "60c946c4e9db5955",
+        "title": "Special Weather Statement issued January 3 at 9:20PM CST by NWS Hastings NE",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T21:20:00-06:00",
+        "summary": "An area of fog is slowly expanding southeastward into parts of Nance, Merrick, Howard, Greeley, and Valley Counties. Visibility as low as 1/4 mile is possible in this area, although this is expected to push back northward later tonight as southerly winds increase. Please use caution if you encounter dense fog while driving. Slow down, turn on your headlights, and leave plenty of distance in front of you.",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Special Weather Statement"
+        ],
+        "rawHash": "0d351b6068535237"
+      },
+      {
+        "id": "af300addd56c6397",
+        "title": "Special Weather Statement issued January 3 at 9:19PM CST by NWS Omaha/Valley NE",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T21:19:00-06:00",
+        "summary": "WHAT...Patchy fog with visibility of a mile or less. WHERE...Along and west of a line from near Neligh to Norfolk to Columbus. WHEN...Until 12 am Sunday. IMPACTS...Low visibility could make driving conditions hazardous. PREPAREDNESS AND PRECAUTIONARY ACTIONS... If driving, slow down, use your headlights, and leave plenty of distance ahead of you.",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Special Weather Statement"
+        ],
+        "rawHash": "a747e51715a21f3f"
+      },
+      {
+        "id": "e821a6bb29ca9e1f",
+        "title": "Special Weather Statement issued January 3 at 9:18PM CST by NWS North Platte NE",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T21:18:00-06:00",
+        "summary": "Patchy to areas of dense fog is expected this evening across portions of north central Nebraska this evening and into the early Sunday morning hours. Visbility restrictions down to a half mile is expected at times especially in low-lying areas. Those traveling tonight should allow for extra time and be prepared for rapidly changing conditions.",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Special Weather Statement"
+        ],
+        "rawHash": "9f429ba42ae4eebf"
+      },
       {
         "id": "42f2521be2a44dab",
         "title": "Dense Fog Advisory issued January 3 at 8:00PM MST until January 4 at 9:00AM MST by NWS Billings MT",
@@ -3064,22 +3128,6 @@
           "Flood Advisory"
         ],
         "rawHash": "9c801b7787fcfa19"
-      },
-      {
-        "id": "29e52cc3c3312777",
-        "title": "Special Weather Statement issued January 3 at 7:47PM MST by NWS Boise ID",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T19:47:00-07:00",
-        "summary": "At 746 PM MST, Doppler radar was tracking a cluster of strong thunderstorms along a line extending from near Sweet to near Boise. Movement was northeast at 30 mph. HAZARD...Wind gusts up to 50 mph and pea size hail. SOURCE...Radar indicated. IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects. Areas of blowing dust reducing visibility. Minor damage to outdoor objects is possible. Strong thunderstorms will be near... Horseshoe Bend, Gardena, Bogus Basin Ski Area,...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Special Weather Statement"
-        ],
-        "rawHash": "9f1c4dcbcfa4d529"
       },
       {
         "id": "ea2dff3dabe83adf",
@@ -3130,20 +3178,36 @@
         "rawHash": "3363b7cf17e27a71"
       },
       {
-        "id": "8af38d495cef9a34",
-        "title": "Special Marine Warning issued January 3 at 8:58PM EST until January 3 at 10:30PM EST by NWS Tallahassee FL",
+        "id": "6d83d14c529a8877",
+        "title": "Coastal Flood Advisory issued January 3 at 5:57PM PST until January 4 at 2:00PM PST by NWS Eureka CA",
         "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T20:58:00-05:00",
-        "summary": "SMWTAE The National Weather Service in Tallahassee has issued a * Special Marine Warning for... Coastal Waters from Mexico Beach to Apalachicola out 20 NM... Coastal waters from Okaloosa-Walton County Line to Mexico Beach out 20 NM... Waters from Mexico Beach to Apalachicola FL from 20 to 60 NM... Waters from Okaloosa-Walton County Line to Mexico Beach from 20 to 60 NM... Waters from Suwannee River to Apalachicola FL from 20 to 60 NM... * Until 1030 PM EST/930 PM CST/. * At 858 PM EST/758 PM ...",
+        "publishedAt": "2026-01-03T17:57:00-08:00",
+        "summary": "* WHAT...High astronomical tides and increased water levels due to southerly winds will cause minor flooding in low lying areas along the coast. Up to one half foot of saltwater inundation above ground level is possible near shorelines and tidal waterways. * WHERE...Coastal Del Norte, Southwestern Humboldt and Mendocino Coast Counties. * WHEN...From 10 AM to 2 PM PST Sunday. High tide is at 10:42 AM at the Arena Cove tide gauge and 11:25 AM at the Crescent city tide gauge. Saltwater inundatio...",
         "tags": [
           "weather",
           "alerts",
           "USA",
           "NWS",
           "national",
-          "Special Marine Warning"
+          "Coastal Flood Advisory"
         ],
-        "rawHash": "ade15a1d4b95a745"
+        "rawHash": "df82c1fd4ad4f098"
+      },
+      {
+        "id": "4efa269f08fba874",
+        "title": "The Coastal Flood Watch has been replaced. Please see the latest information from NWS Eureka CA on this developing situation.",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T17:57:00-08:00",
+        "summary": "The Coastal Flood Watch has been replaced. Please see the latest information from NWS Eureka CA on this developing situation.",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Coastal Flood Watch"
+        ],
+        "rawHash": "4905c5da21a03332"
       },
       {
         "id": "2746cae2434b8a64",
@@ -3176,38 +3240,6 @@
           "Coastal Flood Warning"
         ],
         "rawHash": "39ea4018f1b8ce81"
-      },
-      {
-        "id": "6d83d14c529a8877",
-        "title": "Coastal Flood Advisory issued January 3 at 5:57PM PST until January 4 at 2:00PM PST by NWS Eureka CA",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T17:57:00-08:00",
-        "summary": "* WHAT...High astronomical tides and increased water levels due to southerly winds will cause minor flooding in low lying areas along the coast. Up to one half foot of saltwater inundation above ground level is possible near shorelines and tidal waterways. * WHERE...Coastal Del Norte, Southwestern Humboldt and Mendocino Coast Counties. * WHEN...From 10 AM to 2 PM PST Sunday. High tide is at 10:42 AM at the Arena Cove tide gauge and 11:25 AM at the Crescent city tide gauge. Saltwater inundatio...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Coastal Flood Advisory"
-        ],
-        "rawHash": "df82c1fd4ad4f098"
-      },
-      {
-        "id": "4efa269f08fba874",
-        "title": "The Coastal Flood Watch has been replaced. Please see the latest information from NWS Eureka CA on this developing situation.",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T17:57:00-08:00",
-        "summary": "The Coastal Flood Watch has been replaced. Please see the latest information from NWS Eureka CA on this developing situation.",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Coastal Flood Watch"
-        ],
-        "rawHash": "4905c5da21a03332"
       },
       {
         "id": "d67499c50eb223b9",
@@ -3274,6 +3306,118 @@
         "rawHash": "f27ddc9ea42d290d"
       },
       {
+        "id": "0d6cda1a5cdb7889",
+        "title": "Gale Warning issued January 3 at 3:49PM AKST until January 4 at 5:00PM AKST by NWS Fairbanks AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T15:49:00-09:00",
+        "summary": "Northwestern Alaska Coastal Waters out 100 NM Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height. .TONIGHT...E winds 25 kt. Seas 7 ft. Blowing snow. Vsby 1 NM or less. Heavy freezing spray. .SUN...E winds 35 kt. Seas 9 ft. Blowing snow. Vsby 1 NM or less. Heavy freezing spray. .SUN NIGHT...NE winds 40 kt. Seas 10 ft. Blowing snow. Vsby 1 NM or less. Heavy freezing spray. ...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Gale Warning"
+        ],
+        "rawHash": "e87c381c27020732"
+      },
+      {
+        "id": "c73c07710da2cbbf",
+        "title": "Heavy Freezing Spray Warning issued January 3 at 3:49PM AKST until January 4 at 5:00PM AKST by NWS Fairbanks AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T15:49:00-09:00",
+        "summary": "Northwestern Alaska Coastal Waters out 100 NM Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height. .TONIGHT...E winds 25 kt. Seas 7 ft. Blowing snow. Vsby 1 NM or less. Heavy freezing spray. .SUN...E winds 35 kt. Seas 9 ft. Blowing snow. Vsby 1 NM or less. Heavy freezing spray. .SUN NIGHT...NE winds 40 kt. Seas 10 ft. Blowing snow. Vsby 1 NM or less. Heavy freezing spray. ...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Heavy Freezing Spray Warning"
+        ],
+        "rawHash": "04f8ab4ec690076d"
+      },
+      {
+        "id": "c7e05a1f76e98b69",
+        "title": "Brisk Wind Advisory issued January 3 at 3:49PM AKST until January 4 at 5:00PM AKST by NWS Fairbanks AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T15:49:00-09:00",
+        "summary": "Northwestern Alaska Coastal Waters out 100 NM Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height. .TONIGHT...E winds 15 kt. .SUN...NE winds 25 kt. .SUN NIGHT...NE winds 30 kt. .MON...N winds 30 kt. .MON NIGHT...N winds 40 kt. .TUE...N winds 45 kt. .TUE NIGHT...N winds 35 kt. .WED...N winds 25 kt. .THU...N winds 25 kt. Seas 5 ft.",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Brisk Wind Advisory"
+        ],
+        "rawHash": "6a72b1cd4d7ae8ef"
+      },
+      {
+        "id": "ad760dd3d81e1794",
+        "title": "Heavy Freezing Spray Warning issued January 3 at 3:49PM AKST until January 4 at 5:00PM AKST by NWS Fairbanks AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T15:49:00-09:00",
+        "summary": "Northwestern Alaska Coastal Waters out 100 NM Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height. .TONIGHT...E winds 35 kt. Seas 6 ft. Heavy freezing spray. .SUN...E winds 35 kt. Seas 8 ft. Heavy freezing spray. .SUN NIGHT...NE winds 40 kt. Seas 10 ft. Heavy freezing spray. .MON...N winds 45 kt. Seas 11 ft. Heavy freezing spray. .MON NIGHT...N winds 45 kt. Seas 10 ft. Blo...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Heavy Freezing Spray Warning"
+        ],
+        "rawHash": "835002b2e2fb6a54"
+      },
+      {
+        "id": "f3752360bac4d304",
+        "title": "Gale Warning issued January 3 at 3:49PM AKST until January 4 at 5:00PM AKST by NWS Fairbanks AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T15:49:00-09:00",
+        "summary": "Northwestern Alaska Coastal Waters out 100 NM Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height. .TONIGHT...E winds 35 kt. Seas 6 ft. Heavy freezing spray. .SUN...E winds 35 kt. Seas 8 ft. Heavy freezing spray. .SUN NIGHT...NE winds 40 kt. Seas 10 ft. Heavy freezing spray. .MON...N winds 45 kt. Seas 11 ft. Heavy freezing spray. .MON NIGHT...N winds 45 kt. Seas 10 ft. Blo...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Gale Warning"
+        ],
+        "rawHash": "60cce37edab51711"
+      },
+      {
+        "id": "9772549b67283efd",
+        "title": "Heavy Freezing Spray Warning issued January 3 at 3:49PM AKST until January 4 at 5:00PM AKST by NWS Fairbanks AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T15:49:00-09:00",
+        "summary": "Northwestern Alaska Coastal Waters out 100 NM Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height. .TONIGHT...E winds 35 kt. Seas 12 ft. Heavy freezing spray. .SUN...E winds 45 kt. Seas 17 ft. Blowing snow. Vsby 1 NM or less. Heavy freezing spray. .SUN NIGHT...NE winds 50 kt. Seas 20 ft. Blowing snow. Vsby 1 NM or less. Heavy freezing spray. .MON...NE winds 45 kt. Seas 19 ...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Heavy Freezing Spray Warning"
+        ],
+        "rawHash": "b7d3eacc0369a732"
+      },
+      {
+        "id": "8f4506c1c8a3c756",
+        "title": "Brisk Wind Advisory issued January 3 at 3:49PM AKST until January 4 at 5:00PM AKST by NWS Fairbanks AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T15:49:00-09:00",
+        "summary": "Northwestern Alaska Coastal Waters out 100 NM Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height. .TONIGHT...E winds 20 kt. .SUN...E winds 25 kt. .SUN NIGHT...NE winds 30 kt. Blowing snow. Vsby 1 NM or less. .MON...NE winds 35 kt. Blowing snow. Vsby 1 NM or less. .MON NIGHT...N winds 30 kt. Blowing snow. Vsby 1 NM or less. .TUE...N winds 25 kt. Blowing snow. Vsby 1 NM or ...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Brisk Wind Advisory"
+        ],
+        "rawHash": "48415f62801ebde8"
+      },
+      {
         "id": "a8bf2ee75d90d2bf",
         "title": "Brisk Wind Advisory issued January 3 at 3:49PM AKST until January 4 at 5:00PM AKST by NWS Fairbanks AK",
         "link": "http://www.weather.gov",
@@ -3306,38 +3450,6 @@
         "rawHash": "4f7b20798cc372a5"
       },
       {
-        "id": "0d6cda1a5cdb7889",
-        "title": "Gale Warning issued January 3 at 3:49PM AKST until January 4 at 5:00PM AKST by NWS Fairbanks AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T15:49:00-09:00",
-        "summary": "Northwestern Alaska Coastal Waters out 100 NM Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height. .TONIGHT...E winds 25 kt. Seas 7 ft. Blowing snow. Vsby 1 NM or less. Heavy freezing spray. .SUN...E winds 35 kt. Seas 9 ft. Blowing snow. Vsby 1 NM or less. Heavy freezing spray. .SUN NIGHT...NE winds 40 kt. Seas 10 ft. Blowing snow. Vsby 1 NM or less. Heavy freezing spray. ...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Gale Warning"
-        ],
-        "rawHash": "e87c381c27020732"
-      },
-      {
-        "id": "9772549b67283efd",
-        "title": "Heavy Freezing Spray Warning issued January 3 at 3:49PM AKST until January 4 at 5:00PM AKST by NWS Fairbanks AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T15:49:00-09:00",
-        "summary": "Northwestern Alaska Coastal Waters out 100 NM Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height. .TONIGHT...E winds 35 kt. Seas 12 ft. Heavy freezing spray. .SUN...E winds 45 kt. Seas 17 ft. Blowing snow. Vsby 1 NM or less. Heavy freezing spray. .SUN NIGHT...NE winds 50 kt. Seas 20 ft. Blowing snow. Vsby 1 NM or less. Heavy freezing spray. .MON...NE winds 45 kt. Seas 19 ...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Heavy Freezing Spray Warning"
-        ],
-        "rawHash": "b7d3eacc0369a732"
-      },
-      {
         "id": "a42df48ca3cfbfd3",
         "title": "Gale Warning issued January 3 at 3:49PM AKST until January 4 at 5:00PM AKST by NWS Fairbanks AK",
         "link": "http://www.weather.gov",
@@ -3352,38 +3464,6 @@
           "Gale Warning"
         ],
         "rawHash": "1c81910e719e05d4"
-      },
-      {
-        "id": "f3752360bac4d304",
-        "title": "Gale Warning issued January 3 at 3:49PM AKST until January 4 at 5:00PM AKST by NWS Fairbanks AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T15:49:00-09:00",
-        "summary": "Northwestern Alaska Coastal Waters out 100 NM Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height. .TONIGHT...E winds 35 kt. Seas 6 ft. Heavy freezing spray. .SUN...E winds 35 kt. Seas 8 ft. Heavy freezing spray. .SUN NIGHT...NE winds 40 kt. Seas 10 ft. Heavy freezing spray. .MON...N winds 45 kt. Seas 11 ft. Heavy freezing spray. .MON NIGHT...N winds 45 kt. Seas 10 ft. Blo...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Gale Warning"
-        ],
-        "rawHash": "60cce37edab51711"
-      },
-      {
-        "id": "ad760dd3d81e1794",
-        "title": "Heavy Freezing Spray Warning issued January 3 at 3:49PM AKST until January 4 at 5:00PM AKST by NWS Fairbanks AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T15:49:00-09:00",
-        "summary": "Northwestern Alaska Coastal Waters out 100 NM Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height. .TONIGHT...E winds 35 kt. Seas 6 ft. Heavy freezing spray. .SUN...E winds 35 kt. Seas 8 ft. Heavy freezing spray. .SUN NIGHT...NE winds 40 kt. Seas 10 ft. Heavy freezing spray. .MON...N winds 45 kt. Seas 11 ft. Heavy freezing spray. .MON NIGHT...N winds 45 kt. Seas 10 ft. Blo...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Heavy Freezing Spray Warning"
-        ],
-        "rawHash": "835002b2e2fb6a54"
       },
       {
         "id": "443a04bbf0eae299",
@@ -3402,43 +3482,11 @@
         "rawHash": "a1fb76a9726e0269"
       },
       {
-        "id": "c7e05a1f76e98b69",
-        "title": "Brisk Wind Advisory issued January 3 at 3:49PM AKST until January 4 at 5:00PM AKST by NWS Fairbanks AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T15:49:00-09:00",
-        "summary": "Northwestern Alaska Coastal Waters out 100 NM Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height. .TONIGHT...E winds 15 kt. .SUN...NE winds 25 kt. .SUN NIGHT...NE winds 30 kt. .MON...N winds 30 kt. .MON NIGHT...N winds 40 kt. .TUE...N winds 45 kt. .TUE NIGHT...N winds 35 kt. .WED...N winds 25 kt. .THU...N winds 25 kt. Seas 5 ft.",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Brisk Wind Advisory"
-        ],
-        "rawHash": "6a72b1cd4d7ae8ef"
-      },
-      {
-        "id": "c73c07710da2cbbf",
-        "title": "Heavy Freezing Spray Warning issued January 3 at 3:49PM AKST until January 4 at 5:00PM AKST by NWS Fairbanks AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T15:49:00-09:00",
-        "summary": "Northwestern Alaska Coastal Waters out 100 NM Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height. .TONIGHT...E winds 25 kt. Seas 7 ft. Blowing snow. Vsby 1 NM or less. Heavy freezing spray. .SUN...E winds 35 kt. Seas 9 ft. Blowing snow. Vsby 1 NM or less. Heavy freezing spray. .SUN NIGHT...NE winds 40 kt. Seas 10 ft. Blowing snow. Vsby 1 NM or less. Heavy freezing spray. ...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Heavy Freezing Spray Warning"
-        ],
-        "rawHash": "04f8ab4ec690076d"
-      },
-      {
-        "id": "7fe30e0985bb139f",
+        "id": "484aab17c39945f6",
         "title": "Gale Warning issued January 3 at 3:49PM AKST until January 4 at 5:00PM AKST by NWS Fairbanks AK",
         "link": "http://www.weather.gov",
         "publishedAt": "2026-01-03T15:49:00-09:00",
-        "summary": "Northwestern Alaska Coastal Waters out 100 NM Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height. .TONIGHT...E winds 25 kt. Blowing snow. Vsby 1 NM or less. .SUN...E winds 35 kt. Blowing snow. Vsby 1 NM or less. .SUN NIGHT...NE winds 40 kt. Blowing snow. Vsby 1 NM or less. .MON...NE winds 35 kt. Blowing snow. Vsby 1 NM or less. .MON NIGHT...N winds 30 kt. Blowing snow. Vs...",
+        "summary": "Northwestern Alaska Coastal Waters out 100 NM Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height. .TONIGHT...E winds 30 kt. Seas 7 ft. Heavy freezing spray. .SUN...E winds 40 kt. Seas 10 ft. Heavy freezing spray. .SUN NIGHT...NE winds 45 kt. Seas 11 ft. Blowing snow. Vsby 1 NM or less. Heavy freezing spray. .MON...NE winds 45 kt. Seas 12 ft. Blowing snow. Vsby 1 NM or les...",
         "tags": [
           "weather",
           "alerts",
@@ -3447,7 +3495,71 @@
           "national",
           "Gale Warning"
         ],
-        "rawHash": "49b0eb781b2d0514"
+        "rawHash": "0b35c9b234403989"
+      },
+      {
+        "id": "112e4849eb432f34",
+        "title": "Gale Warning issued January 3 at 3:49PM AKST until January 4 at 5:00PM AKST by NWS Fairbanks AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T15:49:00-09:00",
+        "summary": "Northwestern Alaska Coastal Waters out 100 NM Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height. .TONIGHT...E winds 20 kt. Blowing snow. Vsby 1 NM or less. .SUN...E winds 35 kt. Blowing snow. Vsby 1 NM or less. .SUN NIGHT...NE winds 35 kt. Blowing snow. Snow. Vsby 1 NM or less. .MON...NE winds 35 kt. Blowing snow. Vsby 1 NM or less. .MON NIGHT...N winds 30 kt. Blowing sn...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Gale Warning"
+        ],
+        "rawHash": "9f08b8d9527b0bdb"
+      },
+      {
+        "id": "e41f33b185c86487",
+        "title": "Brisk Wind Advisory issued January 3 at 3:49PM AKST until January 4 at 5:00PM AKST by NWS Fairbanks AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T15:49:00-09:00",
+        "summary": "Northwestern Alaska Coastal Waters out 100 NM Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height. .TONIGHT...E winds 20 kt. .SUN...E winds 25 kt. .SUN NIGHT...NE winds 30 kt. .MON...NE winds 30 kt. .MON NIGHT...N winds 40 kt. .TUE...N winds 40 kt. .TUE NIGHT...N winds 30 kt. .WED...N winds 25 kt. .THU...N winds 20 kt. Seas 4 ft.",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Brisk Wind Advisory"
+        ],
+        "rawHash": "fd79e28c4b1d1fe4"
+      },
+      {
+        "id": "ad520601df641396",
+        "title": "Gale Warning issued January 3 at 3:49PM AKST until January 4 at 5:00PM AKST by NWS Fairbanks AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T15:49:00-09:00",
+        "summary": "Northwestern Alaska Coastal Waters out 100 NM Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height. .TONIGHT...E winds 35 kt. Seas 12 ft. Heavy freezing spray. .SUN...E winds 45 kt. Seas 17 ft. Blowing snow. Vsby 1 NM or less. Heavy freezing spray. .SUN NIGHT...NE winds 50 kt. Seas 20 ft. Blowing snow. Vsby 1 NM or less. Heavy freezing spray. .MON...NE winds 45 kt. Seas 19 ...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Gale Warning"
+        ],
+        "rawHash": "ad1039685d4d86cd"
+      },
+      {
+        "id": "c719b488c8d1e994",
+        "title": "Heavy Freezing Spray Warning issued January 3 at 3:49PM AKST until January 4 at 5:00PM AKST by NWS Fairbanks AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T15:49:00-09:00",
+        "summary": "Northwestern Alaska Coastal Waters out 100 NM Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height. .TONIGHT...E winds 30 kt. Seas 7 ft. Heavy freezing spray. .SUN...E winds 40 kt. Seas 10 ft. Heavy freezing spray. .SUN NIGHT...NE winds 45 kt. Seas 11 ft. Blowing snow. Vsby 1 NM or less. Heavy freezing spray. .MON...NE winds 45 kt. Seas 12 ft. Blowing snow. Vsby 1 NM or les...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Heavy Freezing Spray Warning"
+        ],
+        "rawHash": "8753ca312c59faa9"
       },
       {
         "id": "b95e1c3182e4e914",
@@ -3482,27 +3594,11 @@
         "rawHash": "d587be17dd4028c5"
       },
       {
-        "id": "c719b488c8d1e994",
-        "title": "Heavy Freezing Spray Warning issued January 3 at 3:49PM AKST until January 4 at 5:00PM AKST by NWS Fairbanks AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T15:49:00-09:00",
-        "summary": "Northwestern Alaska Coastal Waters out 100 NM Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height. .TONIGHT...E winds 30 kt. Seas 7 ft. Heavy freezing spray. .SUN...E winds 40 kt. Seas 10 ft. Heavy freezing spray. .SUN NIGHT...NE winds 45 kt. Seas 11 ft. Blowing snow. Vsby 1 NM or less. Heavy freezing spray. .MON...NE winds 45 kt. Seas 12 ft. Blowing snow. Vsby 1 NM or les...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Heavy Freezing Spray Warning"
-        ],
-        "rawHash": "8753ca312c59faa9"
-      },
-      {
-        "id": "ad520601df641396",
+        "id": "7fe30e0985bb139f",
         "title": "Gale Warning issued January 3 at 3:49PM AKST until January 4 at 5:00PM AKST by NWS Fairbanks AK",
         "link": "http://www.weather.gov",
         "publishedAt": "2026-01-03T15:49:00-09:00",
-        "summary": "Northwestern Alaska Coastal Waters out 100 NM Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height. .TONIGHT...E winds 35 kt. Seas 12 ft. Heavy freezing spray. .SUN...E winds 45 kt. Seas 17 ft. Blowing snow. Vsby 1 NM or less. Heavy freezing spray. .SUN NIGHT...NE winds 50 kt. Seas 20 ft. Blowing snow. Vsby 1 NM or less. Heavy freezing spray. .MON...NE winds 45 kt. Seas 19 ...",
+        "summary": "Northwestern Alaska Coastal Waters out 100 NM Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height. .TONIGHT...E winds 25 kt. Blowing snow. Vsby 1 NM or less. .SUN...E winds 35 kt. Blowing snow. Vsby 1 NM or less. .SUN NIGHT...NE winds 40 kt. Blowing snow. Vsby 1 NM or less. .MON...NE winds 35 kt. Blowing snow. Vsby 1 NM or less. .MON NIGHT...N winds 30 kt. Blowing snow. Vs...",
         "tags": [
           "weather",
           "alerts",
@@ -3511,87 +3607,7 @@
           "national",
           "Gale Warning"
         ],
-        "rawHash": "ad1039685d4d86cd"
-      },
-      {
-        "id": "e41f33b185c86487",
-        "title": "Brisk Wind Advisory issued January 3 at 3:49PM AKST until January 4 at 5:00PM AKST by NWS Fairbanks AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T15:49:00-09:00",
-        "summary": "Northwestern Alaska Coastal Waters out 100 NM Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height. .TONIGHT...E winds 20 kt. .SUN...E winds 25 kt. .SUN NIGHT...NE winds 30 kt. .MON...NE winds 30 kt. .MON NIGHT...N winds 40 kt. .TUE...N winds 40 kt. .TUE NIGHT...N winds 30 kt. .WED...N winds 25 kt. .THU...N winds 20 kt. Seas 4 ft.",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Brisk Wind Advisory"
-        ],
-        "rawHash": "fd79e28c4b1d1fe4"
-      },
-      {
-        "id": "112e4849eb432f34",
-        "title": "Gale Warning issued January 3 at 3:49PM AKST until January 4 at 5:00PM AKST by NWS Fairbanks AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T15:49:00-09:00",
-        "summary": "Northwestern Alaska Coastal Waters out 100 NM Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height. .TONIGHT...E winds 20 kt. Blowing snow. Vsby 1 NM or less. .SUN...E winds 35 kt. Blowing snow. Vsby 1 NM or less. .SUN NIGHT...NE winds 35 kt. Blowing snow. Snow. Vsby 1 NM or less. .MON...NE winds 35 kt. Blowing snow. Vsby 1 NM or less. .MON NIGHT...N winds 30 kt. Blowing sn...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Gale Warning"
-        ],
-        "rawHash": "9f08b8d9527b0bdb"
-      },
-      {
-        "id": "484aab17c39945f6",
-        "title": "Gale Warning issued January 3 at 3:49PM AKST until January 4 at 5:00PM AKST by NWS Fairbanks AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T15:49:00-09:00",
-        "summary": "Northwestern Alaska Coastal Waters out 100 NM Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height. .TONIGHT...E winds 30 kt. Seas 7 ft. Heavy freezing spray. .SUN...E winds 40 kt. Seas 10 ft. Heavy freezing spray. .SUN NIGHT...NE winds 45 kt. Seas 11 ft. Blowing snow. Vsby 1 NM or less. Heavy freezing spray. .MON...NE winds 45 kt. Seas 12 ft. Blowing snow. Vsby 1 NM or les...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Gale Warning"
-        ],
-        "rawHash": "0b35c9b234403989"
-      },
-      {
-        "id": "8f4506c1c8a3c756",
-        "title": "Brisk Wind Advisory issued January 3 at 3:49PM AKST until January 4 at 5:00PM AKST by NWS Fairbanks AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T15:49:00-09:00",
-        "summary": "Northwestern Alaska Coastal Waters out 100 NM Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height. .TONIGHT...E winds 20 kt. .SUN...E winds 25 kt. .SUN NIGHT...NE winds 30 kt. Blowing snow. Vsby 1 NM or less. .MON...NE winds 35 kt. Blowing snow. Vsby 1 NM or less. .MON NIGHT...N winds 30 kt. Blowing snow. Vsby 1 NM or less. .TUE...N winds 25 kt. Blowing snow. Vsby 1 NM or ...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Brisk Wind Advisory"
-        ],
-        "rawHash": "48415f62801ebde8"
-      },
-      {
-        "id": "2bd32f51bb51762e",
-        "title": "Brisk Wind Advisory issued January 3 at 3:48PM AKST until January 4 at 5:00PM AKST by NWS Fairbanks AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T15:48:00-09:00",
-        "summary": "Arctic Alaska Coastal Waters out 100 NM Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height. .TONIGHT...NE winds 25 kt. .SUN...NE winds 25 kt. .SUN NIGHT...NE winds 30 kt. .MON...NE winds 35 kt. .MON NIGHT...NE winds 35 kt. .TUE...N winds 35 kt. .TUE NIGHT...N winds 30 kt. .WED...N winds 20 kt. .THU...NW winds 15 kt. Seas 3 ft.",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Brisk Wind Advisory"
-        ],
-        "rawHash": "6dafed89a31bac41"
+        "rawHash": "49b0eb781b2d0514"
       },
       {
         "id": "2bf7f062ae448539",
@@ -3626,6 +3642,22 @@
         "rawHash": "9d9f4ed417e8bf06"
       },
       {
+        "id": "2bd32f51bb51762e",
+        "title": "Brisk Wind Advisory issued January 3 at 3:48PM AKST until January 4 at 5:00PM AKST by NWS Fairbanks AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T15:48:00-09:00",
+        "summary": "Arctic Alaska Coastal Waters out 100 NM Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height. .TONIGHT...NE winds 25 kt. .SUN...NE winds 25 kt. .SUN NIGHT...NE winds 30 kt. .MON...NE winds 35 kt. .MON NIGHT...NE winds 35 kt. .TUE...N winds 35 kt. .TUE NIGHT...N winds 30 kt. .WED...N winds 20 kt. .THU...NW winds 15 kt. Seas 3 ft.",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Brisk Wind Advisory"
+        ],
+        "rawHash": "6dafed89a31bac41"
+      },
+      {
         "id": "9440a0db0e7106e1",
         "title": "Brisk Wind Advisory issued January 3 at 3:48PM AKST until January 4 at 5:00PM AKST by NWS Fairbanks AK",
         "link": "http://www.weather.gov",
@@ -3658,11 +3690,11 @@
         "rawHash": "e4137bfbab5a3289"
       },
       {
-        "id": "cb59be14ce026495",
+        "id": "dbaf74534fdffe0f",
         "title": "Gale Warning issued January 3 at 3:23PM AKST until January 4 at 5:00PM AKST by NWS Juneau AK",
         "link": "http://www.weather.gov",
         "publishedAt": "2026-01-03T15:23:00-09:00",
-        "summary": "Southeast Alaska Inside Waters from Dixon Entrance to Skagway Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one-third of the combined windwave and swell height. .TONIGHT...N wind 30 kt. Gusts to 45 kt. Seas 10 ft. Freezing spray. .SUN...N wind 35 kt. Seas 10 ft. Heavy freezing spray. .SUN NIGHT...N wind 25 kt. Seas 9 ft subsiding to 4 ft late. Freezing spray. .MON...N wind 30 kt. Gusts to 45 kt. Seas 6 ft. Light freezin...",
+        "summary": "Southeast Alaska Inside Waters from Dixon Entrance to Skagway Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one-third of the combined windwave and swell height. .TONIGHT...N wind 35 kt. Seas 10 ft. Heavy freezing spray. .SUN...N wind 35 kt. Gusts to 50 kt. Seas 9 ft. Heavy freezing spray. .SUN NIGHT...N wind 30 kt. Seas 8 ft subsiding to 5 ft late. Freezing spray. .MON...N wind 30 kt. Seas 6 ft. Light freezing spray. Sn...",
         "tags": [
           "weather",
           "alerts",
@@ -3671,7 +3703,7 @@
           "national",
           "Gale Warning"
         ],
-        "rawHash": "0ff0d59d18bcc2c3"
+        "rawHash": "c905811c465fd683"
       },
       {
         "id": "640ba078fa28aa95",
@@ -3770,8 +3802,8 @@
         "rawHash": "b5d8a42cd9dd39c8"
       },
       {
-        "id": "c1a6c419aae68bff",
-        "title": "Heavy Freezing Spray Warning issued January 3 at 3:23PM AKST until January 4 at 5:00PM AKST by NWS Juneau AK",
+        "id": "cb59be14ce026495",
+        "title": "Gale Warning issued January 3 at 3:23PM AKST until January 4 at 5:00PM AKST by NWS Juneau AK",
         "link": "http://www.weather.gov",
         "publishedAt": "2026-01-03T15:23:00-09:00",
         "summary": "Southeast Alaska Inside Waters from Dixon Entrance to Skagway Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one-third of the combined windwave and swell height. .TONIGHT...N wind 30 kt. Gusts to 45 kt. Seas 10 ft. Freezing spray. .SUN...N wind 35 kt. Seas 10 ft. Heavy freezing spray. .SUN NIGHT...N wind 25 kt. Seas 9 ft subsiding to 4 ft late. Freezing spray. .MON...N wind 30 kt. Gusts to 45 kt. Seas 6 ft. Light freezin...",
@@ -3781,25 +3813,9 @@
           "USA",
           "NWS",
           "national",
-          "Heavy Freezing Spray Warning"
-        ],
-        "rawHash": "05b536c259f98b1f"
-      },
-      {
-        "id": "dbaf74534fdffe0f",
-        "title": "Gale Warning issued January 3 at 3:23PM AKST until January 4 at 5:00PM AKST by NWS Juneau AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T15:23:00-09:00",
-        "summary": "Southeast Alaska Inside Waters from Dixon Entrance to Skagway Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one-third of the combined windwave and swell height. .TONIGHT...N wind 35 kt. Seas 10 ft. Heavy freezing spray. .SUN...N wind 35 kt. Gusts to 50 kt. Seas 9 ft. Heavy freezing spray. .SUN NIGHT...N wind 30 kt. Seas 8 ft subsiding to 5 ft late. Freezing spray. .MON...N wind 30 kt. Seas 6 ft. Light freezing spray. Sn...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
           "Gale Warning"
         ],
-        "rawHash": "c905811c465fd683"
+        "rawHash": "0ff0d59d18bcc2c3"
       },
       {
         "id": "e118f46b39ca47ad",
@@ -3834,6 +3850,22 @@
         "rawHash": "bab8baf04b480fc8"
       },
       {
+        "id": "c1a6c419aae68bff",
+        "title": "Heavy Freezing Spray Warning issued January 3 at 3:23PM AKST until January 4 at 5:00PM AKST by NWS Juneau AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T15:23:00-09:00",
+        "summary": "Southeast Alaska Inside Waters from Dixon Entrance to Skagway Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one-third of the combined windwave and swell height. .TONIGHT...N wind 30 kt. Gusts to 45 kt. Seas 10 ft. Freezing spray. .SUN...N wind 35 kt. Seas 10 ft. Heavy freezing spray. .SUN NIGHT...N wind 25 kt. Seas 9 ft subsiding to 4 ft late. Freezing spray. .MON...N wind 30 kt. Gusts to 45 kt. Seas 6 ft. Light freezin...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Heavy Freezing Spray Warning"
+        ],
+        "rawHash": "05b536c259f98b1f"
+      },
+      {
         "id": "158726b0a31b5aea",
         "title": "Small Craft Advisory issued January 3 at 3:21PM AKST until January 4 at 5:00PM AKST by NWS Juneau AK",
         "link": "http://www.weather.gov",
@@ -3864,6 +3896,38 @@
           "Small Craft Advisory"
         ],
         "rawHash": "0caf310a9dab4c76"
+      },
+      {
+        "id": "ee59d1194892f102",
+        "title": "Gale Warning issued January 3 at 2:57PM AKST until January 5 at 5:00AM AKST by NWS Anchorage AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T14:57:00-09:00",
+        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TONIGHT...W wind 15 kt. Seas 6 ft. .SUN...SW wind 15 kt becoming S 30 kt in the afternoon. Seas 6 ft building to 10 ft in the afternoon. Rain. .SUN NIGHT...SW wind 45 kt. Seas 18 ft building to 2...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Gale Warning"
+        ],
+        "rawHash": "2f53444b04f84f45"
+      },
+      {
+        "id": "536407300d18c357",
+        "title": "Gale Warning issued January 3 at 2:57PM AKST until January 5 at 5:00AM AKST by NWS Anchorage AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T14:57:00-09:00",
+        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TONIGHT...SE wind 20 kt. .SUN...E wind 30 kt increasing to 45 kt in the afternoon. Snow. .SUN NIGHT...E wind 40 kt. Widespread snow showers. .MON...NE wind 30 kt. .MON NIGHT...N wind 30 kt. .TUE....",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Gale Warning"
+        ],
+        "rawHash": "b690ce3f8de1f669"
       },
       {
         "id": "188311cfe5b223ec",
@@ -3930,11 +3994,11 @@
         "rawHash": "02129bcef70c594c"
       },
       {
-        "id": "ee59d1194892f102",
+        "id": "632e50f5b9f669aa",
         "title": "Gale Warning issued January 3 at 2:57PM AKST until January 5 at 5:00AM AKST by NWS Anchorage AK",
         "link": "http://www.weather.gov",
         "publishedAt": "2026-01-03T14:57:00-09:00",
-        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TONIGHT...W wind 15 kt. Seas 6 ft. .SUN...SW wind 15 kt becoming S 30 kt in the afternoon. Seas 6 ft building to 10 ft in the afternoon. Rain. .SUN NIGHT...SW wind 45 kt. Seas 18 ft building to 2...",
+        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TONIGHT...E wind 15 kt. .SUN...E wind 25 kt increasing to 40 kt in the afternoon. Blowing snow. Snow. .SUN NIGHT...E wind 35 kt diminishing to 25 kt after midnight. Widespread snow showers. .MON....",
         "tags": [
           "weather",
           "alerts",
@@ -3943,23 +4007,7 @@
           "national",
           "Gale Warning"
         ],
-        "rawHash": "2f53444b04f84f45"
-      },
-      {
-        "id": "a0015f913d7c4d81",
-        "title": "Storm Warning issued January 3 at 2:57PM AKST until January 5 at 5:00AM AKST by NWS Anchorage AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T14:57:00-09:00",
-        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TONIGHT...SW wind 20 kt. Seas 6 ft. .SUN...SE wind 30 kt. Seas 8 ft. Rain. .SUN NIGHT...SW wind 40 kt increasing to 50 kt after midnight. Seas 15 ft building to 24 ft after midnight. Widespread r...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Storm Warning"
-        ],
-        "rawHash": "fd0e5e72bc24e8dc"
+        "rawHash": "7a3657a46e1a53b2"
       },
       {
         "id": "a1b3502528940a58",
@@ -4186,38 +4234,6 @@
         "rawHash": "9be7eb1dfd1904b1"
       },
       {
-        "id": "2a2fa16f7d14d546",
-        "title": "Gale Warning issued January 3 at 2:57PM AKST until January 5 at 5:00AM AKST by NWS Anchorage AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T14:57:00-09:00",
-        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TONIGHT...SW wind 20 kt in the evening becoming variable 10 kt. Seas 5 ft. .SUN...SE wind 25 kt. Seas 5 ft. Rain. .SUN NIGHT...SW wind 35 kt increasing to 45 kt after midnight. Seas 9 ft building...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Gale Warning"
-        ],
-        "rawHash": "b615135e44d4c831"
-      },
-      {
-        "id": "5e74d686f5db6bbf",
-        "title": "Storm Warning issued January 3 at 2:57PM AKST until January 5 at 5:00AM AKST by NWS Anchorage AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T14:57:00-09:00",
-        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TONIGHT...S wind 45 kt. Seas 19 ft building to 29 ft after midnight. Rain. .SUN...W wind 60 kt. Gusts to 75 kt in the afternoon. Seas 33 ft building to 40 ft in the afternoon. Widespread rain sho...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Storm Warning"
-        ],
-        "rawHash": "b4beb6860233e842"
-      },
-      {
         "id": "bac332fef6b769fb",
         "title": "Storm Warning issued January 3 at 2:57PM AKST until January 5 at 5:00AM AKST by NWS Anchorage AK",
         "link": "http://www.weather.gov",
@@ -4234,11 +4250,11 @@
         "rawHash": "c403f24fd82310fd"
       },
       {
-        "id": "536407300d18c357",
+        "id": "2a2fa16f7d14d546",
         "title": "Gale Warning issued January 3 at 2:57PM AKST until January 5 at 5:00AM AKST by NWS Anchorage AK",
         "link": "http://www.weather.gov",
         "publishedAt": "2026-01-03T14:57:00-09:00",
-        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TONIGHT...SE wind 20 kt. .SUN...E wind 30 kt increasing to 45 kt in the afternoon. Snow. .SUN NIGHT...E wind 40 kt. Widespread snow showers. .MON...NE wind 30 kt. .MON NIGHT...N wind 30 kt. .TUE....",
+        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TONIGHT...SW wind 20 kt in the evening becoming variable 10 kt. Seas 5 ft. .SUN...SE wind 25 kt. Seas 5 ft. Rain. .SUN NIGHT...SW wind 35 kt increasing to 45 kt after midnight. Seas 9 ft building...",
         "tags": [
           "weather",
           "alerts",
@@ -4247,23 +4263,23 @@
           "national",
           "Gale Warning"
         ],
-        "rawHash": "b690ce3f8de1f669"
+        "rawHash": "b615135e44d4c831"
       },
       {
-        "id": "632e50f5b9f669aa",
-        "title": "Gale Warning issued January 3 at 2:57PM AKST until January 5 at 5:00AM AKST by NWS Anchorage AK",
+        "id": "a0015f913d7c4d81",
+        "title": "Storm Warning issued January 3 at 2:57PM AKST until January 5 at 5:00AM AKST by NWS Anchorage AK",
         "link": "http://www.weather.gov",
         "publishedAt": "2026-01-03T14:57:00-09:00",
-        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TONIGHT...E wind 15 kt. .SUN...E wind 25 kt increasing to 40 kt in the afternoon. Blowing snow. Snow. .SUN NIGHT...E wind 35 kt diminishing to 25 kt after midnight. Widespread snow showers. .MON....",
+        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TONIGHT...SW wind 20 kt. Seas 6 ft. .SUN...SE wind 30 kt. Seas 8 ft. Rain. .SUN NIGHT...SW wind 40 kt increasing to 50 kt after midnight. Seas 15 ft building to 24 ft after midnight. Widespread r...",
         "tags": [
           "weather",
           "alerts",
           "USA",
           "NWS",
           "national",
-          "Gale Warning"
+          "Storm Warning"
         ],
-        "rawHash": "7a3657a46e1a53b2"
+        "rawHash": "fd0e5e72bc24e8dc"
       },
       {
         "id": "4fb59c4e97d19955",
@@ -4330,11 +4346,11 @@
         "rawHash": "9d87826a9bdc2fa6"
       },
       {
-        "id": "5b318309fbd22a57",
+        "id": "9cd996b3c5caae34",
         "title": "Storm Warning issued January 3 at 2:57PM AKST until January 5 at 5:00AM AKST by NWS Anchorage AK",
         "link": "http://www.weather.gov",
         "publishedAt": "2026-01-03T14:57:00-09:00",
-        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TONIGHT...E wind 40 kt becoming S after midnight. Seas 14 ft building to 23 ft after midnight. Rain and snow. .SUN...W wind 55 kt. Gusts to 70 kt in the afternoon. Seas 33 ft. .SUN NIGHT...W wind...",
+        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TONIGHT...SE wind 45 kt. Seas 15 ft. Rain and snow. .SUN...W wind 45 kt increasing to 55 kt in the afternoon. Gusts to 70 kt in the afternoon. Seas 19 ft building to 28 ft in the afternoon. Rain ...",
         "tags": [
           "weather",
           "alerts",
@@ -4343,7 +4359,7 @@
           "national",
           "Storm Warning"
         ],
-        "rawHash": "70899ef693a03554"
+        "rawHash": "7af711b6d30296b6"
       },
       {
         "id": "45d1650409419143",
@@ -4426,11 +4442,11 @@
         "rawHash": "5291cf1b3c6f9469"
       },
       {
-        "id": "9cd996b3c5caae34",
+        "id": "5e74d686f5db6bbf",
         "title": "Storm Warning issued January 3 at 2:57PM AKST until January 5 at 5:00AM AKST by NWS Anchorage AK",
         "link": "http://www.weather.gov",
         "publishedAt": "2026-01-03T14:57:00-09:00",
-        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TONIGHT...SE wind 45 kt. Seas 15 ft. Rain and snow. .SUN...W wind 45 kt increasing to 55 kt in the afternoon. Gusts to 70 kt in the afternoon. Seas 19 ft building to 28 ft in the afternoon. Rain ...",
+        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TONIGHT...S wind 45 kt. Seas 19 ft building to 29 ft after midnight. Rain. .SUN...W wind 60 kt. Gusts to 75 kt in the afternoon. Seas 33 ft building to 40 ft in the afternoon. Widespread rain sho...",
         "tags": [
           "weather",
           "alerts",
@@ -4439,23 +4455,23 @@
           "national",
           "Storm Warning"
         ],
-        "rawHash": "7af711b6d30296b6"
+        "rawHash": "b4beb6860233e842"
       },
       {
-        "id": "5823c99184cc3a22",
-        "title": "Small Craft Advisory issued January 3 at 2:55PM AKST until January 5 at 5:00AM AKST by NWS Anchorage AK",
+        "id": "5b318309fbd22a57",
+        "title": "Storm Warning issued January 3 at 2:57PM AKST until January 5 at 5:00AM AKST by NWS Anchorage AK",
         "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T14:55:00-09:00",
-        "summary": "Coastal Waters Forecast for the Northern Gulf of Alaska Coast up to 100 nm out including Kodiak Island and Cook Inlet. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TONIGHT...Variable wind 10 kt. Seas 4 ft. .SUN...Variable wind 10 kt becoming E 15 kt in the afternoon. Seas 4 ft. .SUN NIGHT...SE wind 30 kt. Seas 7 ft. Snow and rain. .MON...NW wind 30 kt. Seas 15 ft. ....",
+        "publishedAt": "2026-01-03T14:57:00-09:00",
+        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TONIGHT...E wind 40 kt becoming S after midnight. Seas 14 ft building to 23 ft after midnight. Rain and snow. .SUN...W wind 55 kt. Gusts to 70 kt in the afternoon. Seas 33 ft. .SUN NIGHT...W wind...",
         "tags": [
           "weather",
           "alerts",
           "USA",
           "NWS",
           "national",
-          "Small Craft Advisory"
+          "Storm Warning"
         ],
-        "rawHash": "b7fc41d1d7366f76"
+        "rawHash": "70899ef693a03554"
       },
       {
         "id": "de41f9f22fcc0bfc",
@@ -4506,38 +4522,6 @@
         "rawHash": "d8e7bc611f87309e"
       },
       {
-        "id": "4e643c3cf04f818c",
-        "title": "Heavy Freezing Spray Warning issued January 3 at 2:55PM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T14:55:00-09:00",
-        "summary": "Coastal Waters Forecast for the Northern Gulf of Alaska Coast up to 100 nm out including Kodiak Island and Cook Inlet. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TONIGHT...W wind 25 kt. Gusts to 40 kt near Whittier. Seas 3 ft. Heavy freezing spray. .SUN...W wind 20 kt. Gusts to 30 kt in the morning near Whittier. Seas 3 ft. Heavy freezing spray. .SUN NIGHT...Varia...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Heavy Freezing Spray Warning"
-        ],
-        "rawHash": "4d09fe1f79d7f7e4"
-      },
-      {
-        "id": "74d3966a689afe67",
-        "title": "Small Craft Advisory issued January 3 at 2:55PM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T14:55:00-09:00",
-        "summary": "Coastal Waters Forecast for the Northern Gulf of Alaska Coast up to 100 nm out including Kodiak Island and Cook Inlet. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TONIGHT...N wind 30 kt. Seas 6 ft. Freezing spray. .SUN...N wind 25 kt. Seas 5 ft. Freezing spray. .SUN NIGHT...NE wind 20 kt. Seas 4 ft. Snow. Freezing spray. .MON AND MON NIGHT...NE wind 15 kt. Seas 3 f...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Small Craft Advisory"
-        ],
-        "rawHash": "bd52b2963bef5470"
-      },
-      {
         "id": "f3af9e96896c832b",
         "title": "Gale Warning issued January 3 at 2:55PM AKST until January 5 at 5:00AM AKST by NWS Anchorage AK",
         "link": "http://www.weather.gov",
@@ -4570,6 +4554,38 @@
         "rawHash": "072ff1fe7544279a"
       },
       {
+        "id": "4e643c3cf04f818c",
+        "title": "Heavy Freezing Spray Warning issued January 3 at 2:55PM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T14:55:00-09:00",
+        "summary": "Coastal Waters Forecast for the Northern Gulf of Alaska Coast up to 100 nm out including Kodiak Island and Cook Inlet. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TONIGHT...W wind 25 kt. Gusts to 40 kt near Whittier. Seas 3 ft. Heavy freezing spray. .SUN...W wind 20 kt. Gusts to 30 kt in the morning near Whittier. Seas 3 ft. Heavy freezing spray. .SUN NIGHT...Varia...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Heavy Freezing Spray Warning"
+        ],
+        "rawHash": "4d09fe1f79d7f7e4"
+      },
+      {
+        "id": "74d3966a689afe67",
+        "title": "Small Craft Advisory issued January 3 at 2:55PM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T14:55:00-09:00",
+        "summary": "Coastal Waters Forecast for the Northern Gulf of Alaska Coast up to 100 nm out including Kodiak Island and Cook Inlet. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TONIGHT...N wind 30 kt. Seas 6 ft. Freezing spray. .SUN...N wind 25 kt. Seas 5 ft. Freezing spray. .SUN NIGHT...NE wind 20 kt. Seas 4 ft. Snow. Freezing spray. .MON AND MON NIGHT...NE wind 15 kt. Seas 3 f...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Small Craft Advisory"
+        ],
+        "rawHash": "bd52b2963bef5470"
+      },
+      {
         "id": "6eb56a92a6b26cc9",
         "title": "Small Craft Advisory issued January 3 at 2:55PM AKST until January 5 at 5:00AM AKST by NWS Anchorage AK",
         "link": "http://www.weather.gov",
@@ -4600,6 +4616,54 @@
           "Gale Warning"
         ],
         "rawHash": "2ae1b008d09a1e88"
+      },
+      {
+        "id": "00bd3ab75f50106f",
+        "title": "Gale Warning issued January 3 at 2:55PM AKST until January 5 at 5:00AM AKST by NWS Anchorage AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T14:55:00-09:00",
+        "summary": "Offshore waters forecast for the Gulf of Alaska West of 144W Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TONIGHT...W wind 15 kt. Seas 6 ft. .SUN...W wind 10 to 20 kt. Seas 6 ft. Rain. .SUN NIGHT...S wind 15 to 30 kt becoming SW 30 to 40 kt after midnight. Seas 6 to 9 ft building to 9 to 17 ft after midnight. Rain. .MON...W wind 35 to 45 kt. Seas 15 to 23 ft. .MON N...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Gale Warning"
+        ],
+        "rawHash": "9aacb576ae6eebe2"
+      },
+      {
+        "id": "9e024a5cb755f8e1",
+        "title": "Gale Warning issued January 3 at 2:55PM AKST until January 5 at 5:00AM AKST by NWS Anchorage AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T14:55:00-09:00",
+        "summary": "Offshore waters forecast for the Gulf of Alaska West of 144W Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TONIGHT...NW wind 10 to 15 kt. Seas 6 ft. .SUN...W wind 10 to 15 kt. Seas 5 ft. .SUN NIGHT...S wind 15 to 30 kt increasing to 25 to 35 kt after midnight. Seas 5 to 10 ft. Rain and snow. .MON...W wind 25 to 40 kt. Seas 11 to 19 ft. .MON NIGHT...W wind 35 kt. Seas...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Gale Warning"
+        ],
+        "rawHash": "8ea12fbbf694b277"
+      },
+      {
+        "id": "5823c99184cc3a22",
+        "title": "Small Craft Advisory issued January 3 at 2:55PM AKST until January 5 at 5:00AM AKST by NWS Anchorage AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T14:55:00-09:00",
+        "summary": "Coastal Waters Forecast for the Northern Gulf of Alaska Coast up to 100 nm out including Kodiak Island and Cook Inlet. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TONIGHT...Variable wind 10 kt. Seas 4 ft. .SUN...Variable wind 10 kt becoming E 15 kt in the afternoon. Seas 4 ft. .SUN NIGHT...SE wind 30 kt. Seas 7 ft. Snow and rain. .MON...NW wind 30 kt. Seas 15 ft. ....",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Small Craft Advisory"
+        ],
+        "rawHash": "b7fc41d1d7366f76"
       },
       {
         "id": "b824e97fb05a4602",
@@ -4794,54 +4858,6 @@
         "rawHash": "ecc1e7fe1d3cc144"
       },
       {
-        "id": "00bd3ab75f50106f",
-        "title": "Gale Warning issued January 3 at 2:55PM AKST until January 5 at 5:00AM AKST by NWS Anchorage AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T14:55:00-09:00",
-        "summary": "Offshore waters forecast for the Gulf of Alaska West of 144W Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TONIGHT...W wind 15 kt. Seas 6 ft. .SUN...W wind 10 to 20 kt. Seas 6 ft. Rain. .SUN NIGHT...S wind 15 to 30 kt becoming SW 30 to 40 kt after midnight. Seas 6 to 9 ft building to 9 to 17 ft after midnight. Rain. .MON...W wind 35 to 45 kt. Seas 15 to 23 ft. .MON N...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Gale Warning"
-        ],
-        "rawHash": "9aacb576ae6eebe2"
-      },
-      {
-        "id": "9e024a5cb755f8e1",
-        "title": "Gale Warning issued January 3 at 2:55PM AKST until January 5 at 5:00AM AKST by NWS Anchorage AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T14:55:00-09:00",
-        "summary": "Offshore waters forecast for the Gulf of Alaska West of 144W Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TONIGHT...NW wind 10 to 15 kt. Seas 6 ft. .SUN...W wind 10 to 15 kt. Seas 5 ft. .SUN NIGHT...S wind 15 to 30 kt increasing to 25 to 35 kt after midnight. Seas 5 to 10 ft. Rain and snow. .MON...W wind 25 to 40 kt. Seas 11 to 19 ft. .MON NIGHT...W wind 35 kt. Seas...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Gale Warning"
-        ],
-        "rawHash": "8ea12fbbf694b277"
-      },
-      {
-        "id": "8e8fc7785cd9c69d",
-        "title": "Storm Warning issued January 3 at 2:51PM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T14:51:00-09:00",
-        "summary": "Offshore Waters Forecast for the Bering Sea Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TONIGHT...SE wind 10 to 25 kt becoming E 30 to 45 kt after midnight. Seas 11 to 16 ft. Snow and rain. .SUN...SE wind 35 to 50 kt diminishing to 15 to 30 kt in the afternoon. Seas 12 to 19 ft. Rain. .SUN NIGHT...SE wind 15 to 30 kt becoming W 25 to 40 kt after midnight. Seas 15 t...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Storm Warning"
-        ],
-        "rawHash": "8e0a8cae459544e7"
-      },
-      {
         "id": "8fb025aa961da1c1",
         "title": "Storm Warning issued January 3 at 2:51PM AKST until January 5 at 5:00AM AKST by NWS Anchorage AK",
         "link": "http://www.weather.gov",
@@ -4890,6 +4906,22 @@
         "rawHash": "6a42370e5aaf58a9"
       },
       {
+        "id": "8e8fc7785cd9c69d",
+        "title": "Storm Warning issued January 3 at 2:51PM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T14:51:00-09:00",
+        "summary": "Offshore Waters Forecast for the Bering Sea Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TONIGHT...SE wind 10 to 25 kt becoming E 30 to 45 kt after midnight. Seas 11 to 16 ft. Snow and rain. .SUN...SE wind 35 to 50 kt diminishing to 15 to 30 kt in the afternoon. Seas 12 to 19 ft. Rain. .SUN NIGHT...SE wind 15 to 30 kt becoming W 25 to 40 kt after midnight. Seas 15 t...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Storm Warning"
+        ],
+        "rawHash": "8e0a8cae459544e7"
+      },
+      {
         "id": "beda4cdb6ab5904c",
         "title": "High Surf Advisory issued January 3 at 2:41PM AKST until January 5 at 7:00PM AKST by NWS Anchorage AK",
         "link": "http://www.weather.gov",
@@ -4922,22 +4954,6 @@
         "rawHash": "f9b242be743a6967"
       },
       {
-        "id": "88c484b2844b53bf",
-        "title": "Small Craft Advisory issued January 3 at 2:38PM PST until January 4 at 3:00AM PST by NWS San Francisco CA",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T14:38:00-08:00",
-        "summary": "* WHAT...South winds 15 to 25 kt with gusts up to 30 kt and seas 11 to 13 ft expected. * WHERE...Waters from Point Reyes to Pigeon Point 10-60 NM. * WHEN...Until 3 AM PST Sunday. * IMPACTS...Conditions will be hazardous to small craft.",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Small Craft Advisory"
-        ],
-        "rawHash": "7e8a3bf9e14bfd25"
-      },
-      {
         "id": "08b54a9fc7b17454",
         "title": "Small Craft Advisory issued January 3 at 2:38PM PST until January 4 at 3:00AM PST by NWS San Francisco CA",
         "link": "http://www.weather.gov",
@@ -4954,20 +4970,20 @@
         "rawHash": "9c3ebb2bef16b77c"
       },
       {
-        "id": "58a29311caf7e182",
-        "title": "Flood Advisory issued January 3 at 2:36PM PST until January 3 at 10:00PM PST by NWS Los Angeles/Oxnard CA",
+        "id": "88c484b2844b53bf",
+        "title": "Small Craft Advisory issued January 3 at 2:38PM PST until January 4 at 3:00AM PST by NWS San Francisco CA",
         "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T14:36:00-08:00",
-        "summary": "* WHAT...Flooding caused by excessive rainfall is expected. * WHERE...Most of Los Angeles County. * WHEN...Until 1000 PM PST Saturday. * IMPACTS...Minor flooding in low-lying and poor drainage areas with water over roadways. Minor mud or debris flows possible, especially near steep terrain or recent burn scars. * ADDITIONAL DETAILS... - At 224 PM PST, Minor flooding is ongoing or expected to begin shortly in the advisory area. Doppler radar and automated rain gauges indicated moderate to heav...",
+        "publishedAt": "2026-01-03T14:38:00-08:00",
+        "summary": "* WHAT...South winds 15 to 25 kt with gusts up to 30 kt and seas 11 to 13 ft expected. * WHERE...Waters from Point Reyes to Pigeon Point 10-60 NM. * WHEN...Until 3 AM PST Sunday. * IMPACTS...Conditions will be hazardous to small craft.",
         "tags": [
           "weather",
           "alerts",
           "USA",
           "NWS",
           "national",
-          "Flood Advisory"
+          "Small Craft Advisory"
         ],
-        "rawHash": "5198a4376473ecac"
+        "rawHash": "7e8a3bf9e14bfd25"
       },
       {
         "id": "e307f3c2a58bb086",
@@ -4986,7 +5002,7 @@
         "rawHash": "4df5e7ddc14cf622"
       },
       {
-        "id": "eb5abd12e870ea75",
+        "id": "76d82208f3bccb4e",
         "title": "Winter Storm Watch issued January 3 at 1:28PM AKST until January 7 at 3:00AM AKST by NWS Juneau AK",
         "link": "http://www.weather.gov",
         "publishedAt": "2026-01-03T13:28:00-09:00",
@@ -4999,23 +5015,7 @@
           "national",
           "Winter Storm Watch"
         ],
-        "rawHash": "ec687c3d5a6aa7a2"
-      },
-      {
-        "id": "fb5063937855c5c9",
-        "title": "Winter Storm Watch issued January 3 at 1:28PM AKST until January 7 at 3:00AM AKST by NWS Juneau AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T13:28:00-09:00",
-        "summary": "...HEAVY SNOW RETURNS TO SOUTHEAST ALASKA ON MONDAY... ..A weather system arriving late Sunday night will sweep into southeast Alaska on Monday, bringing with it heavy snow across the region. An initial warmup moving up from the south through the afternoon and overnight hours on Monday will result in some locations changing over to a rain and snow mix along the Icy Strait Corridor from Elfin Cove to Gustavus and Juneau, as well as areas farther to the south. However, weakening winds combined ...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Winter Storm Watch"
-        ],
-        "rawHash": "1e083324e09bfbe3"
+        "rawHash": "bff88088d63aeff1"
       },
       {
         "id": "68c1b6e7fe9d2052",
@@ -5034,7 +5034,7 @@
         "rawHash": "83662e7534b6d345"
       },
       {
-        "id": "76d82208f3bccb4e",
+        "id": "fb5063937855c5c9",
         "title": "Winter Storm Watch issued January 3 at 1:28PM AKST until January 7 at 3:00AM AKST by NWS Juneau AK",
         "link": "http://www.weather.gov",
         "publishedAt": "2026-01-03T13:28:00-09:00",
@@ -5047,71 +5047,23 @@
           "national",
           "Winter Storm Watch"
         ],
-        "rawHash": "bff88088d63aeff1"
+        "rawHash": "1e083324e09bfbe3"
       },
       {
-        "id": "65187da024ad6f3f",
-        "title": "Winter Weather Advisory issued January 3 at 1:00PM AKST until January 4 at 9:00PM AKST by NWS Anchorage AK",
+        "id": "eb5abd12e870ea75",
+        "title": "Winter Storm Watch issued January 3 at 1:28PM AKST until January 7 at 3:00AM AKST by NWS Juneau AK",
         "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T13:00:00-09:00",
-        "summary": "* WHAT...Mixed precipitation expected with areas of blowing snow possible. Total snow accumulations between 2 and 4 inches. A light glaze of ice accumulation possible. Winds gusting as high as 45 mph. * WHERE...Northern Alaska Peninsula. * WHEN...From 11 AM to 9 PM AKST Sunday. * IMPACTS...Travel could be very difficult. Areas of blowing snow could significantly reduce visibility. Gusty winds could blow around unsecured objects. * ADDITIONAL DETAILS...A frontal system moving across the Alaska...",
+        "publishedAt": "2026-01-03T13:28:00-09:00",
+        "summary": "...HEAVY SNOW RETURNS TO SOUTHEAST ALASKA ON MONDAY... ..A weather system arriving late Sunday night will sweep into southeast Alaska on Monday, bringing with it heavy snow across the region. An initial warmup moving up from the south through the afternoon and overnight hours on Monday will result in some locations changing over to a rain and snow mix along the Icy Strait Corridor from Elfin Cove to Gustavus and Juneau, as well as areas farther to the south. However, weakening winds combined ...",
         "tags": [
           "weather",
           "alerts",
           "USA",
           "NWS",
           "national",
-          "Winter Weather Advisory"
+          "Winter Storm Watch"
         ],
-        "rawHash": "609a6db005b2a919"
-      },
-      {
-        "id": "f283db3f4bce2b70",
-        "title": "Blizzard Warning issued January 3 at 1:00PM AKST until January 5 at 3:00PM AKST by NWS Anchorage AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T13:00:00-09:00",
-        "summary": "* WHAT...Blizzard conditions expected. Total snow accumulations between 8 and 16 inches. Winds gusting as high as 50 mph. Visibility reduced to as low as one quarter mile or less at times. * WHERE...Kuskokwim Delta, and Western Capes. * WHEN...From 11 AM Sunday to 3 PM AKST Monday. * IMPACTS...Visibilities reduced to one quarter mile or less due to blowing snow. Travel could be very difficult. Areas of blowing snow could significantly reduce visibility. Gusty winds could blow around unsecured...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Blizzard Warning"
-        ],
-        "rawHash": "57135d6d1b7f352e"
-      },
-      {
-        "id": "4215363651500ac7",
-        "title": "Winter Storm Warning issued January 3 at 1:00PM AKST until January 6 at 11:00AM AKST by NWS Anchorage AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T13:00:00-09:00",
-        "summary": "* WHAT...Heavy snow expected. Total snow accumulations between 12 and 24 inches, with localized amounts up to 30 inches from Port Alsworth to Iliamna. Winds gusting as high as 40 mph. Visibility reduced to one half mile or less at times. * WHERE...Lake Iliamna / Nila Vena / Nanvarpak and Lime Village. * WHEN...From 5 PM Sunday to 11 AM AKST Tuesday. * IMPACTS...Travel could be very difficult. Areas of blowing snow could significantly reduce visibility. Gusty winds could blow around unsecured ...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Winter Storm Warning"
-        ],
-        "rawHash": "56de2a1e9357b32f"
-      },
-      {
-        "id": "d3e76b8d7f19f7b4",
-        "title": "Winter Storm Warning issued January 3 at 1:00PM AKST until January 5 at 9:00PM AKST by NWS Anchorage AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T13:00:00-09:00",
-        "summary": "* WHAT...Heavy snow and blowing snow expected. A brief period of a wintry mix of precipitation is also possible. Total snow accumulations between 8 and 14 inches. A light glaze of ice accumulation possible. Winds gusting as high as 40 mph. Visibility reduced to one half mile or less at times. * WHERE...Bristol Bay Borough (Naknek and King Salmon). * WHEN...From 11 AM Sunday to 9 PM AKST Monday. * IMPACTS...Travel could be very difficult. Gusty winds could blow around unsecured objects. * ADDI...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Winter Storm Warning"
-        ],
-        "rawHash": "ca505d843b7c1514"
+        "rawHash": "ec687c3d5a6aa7a2"
       },
       {
         "id": "e43d83a295054b0a",
@@ -5146,6 +5098,70 @@
         "rawHash": "1d7496247e698fec"
       },
       {
+        "id": "d3e76b8d7f19f7b4",
+        "title": "Winter Storm Warning issued January 3 at 1:00PM AKST until January 5 at 9:00PM AKST by NWS Anchorage AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T13:00:00-09:00",
+        "summary": "* WHAT...Heavy snow and blowing snow expected. A brief period of a wintry mix of precipitation is also possible. Total snow accumulations between 8 and 14 inches. A light glaze of ice accumulation possible. Winds gusting as high as 40 mph. Visibility reduced to one half mile or less at times. * WHERE...Bristol Bay Borough (Naknek and King Salmon). * WHEN...From 11 AM Sunday to 9 PM AKST Monday. * IMPACTS...Travel could be very difficult. Gusty winds could blow around unsecured objects. * ADDI...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Winter Storm Warning"
+        ],
+        "rawHash": "ca505d843b7c1514"
+      },
+      {
+        "id": "f283db3f4bce2b70",
+        "title": "Blizzard Warning issued January 3 at 1:00PM AKST until January 5 at 3:00PM AKST by NWS Anchorage AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T13:00:00-09:00",
+        "summary": "* WHAT...Blizzard conditions expected. Total snow accumulations between 8 and 16 inches. Winds gusting as high as 50 mph. Visibility reduced to as low as one quarter mile or less at times. * WHERE...Kuskokwim Delta, and Western Capes. * WHEN...From 11 AM Sunday to 3 PM AKST Monday. * IMPACTS...Visibilities reduced to one quarter mile or less due to blowing snow. Travel could be very difficult. Areas of blowing snow could significantly reduce visibility. Gusty winds could blow around unsecured...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Blizzard Warning"
+        ],
+        "rawHash": "57135d6d1b7f352e"
+      },
+      {
+        "id": "4215363651500ac7",
+        "title": "Winter Storm Warning issued January 3 at 1:00PM AKST until January 6 at 11:00AM AKST by NWS Anchorage AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T13:00:00-09:00",
+        "summary": "* WHAT...Heavy snow expected. Total snow accumulations between 12 and 24 inches, with localized amounts up to 30 inches from Port Alsworth to Iliamna. Winds gusting as high as 40 mph. Visibility reduced to one half mile or less at times. * WHERE...Lake Iliamna / Nila Vena / Nanvarpak and Lime Village. * WHEN...From 5 PM Sunday to 11 AM AKST Tuesday. * IMPACTS...Travel could be very difficult. Areas of blowing snow could significantly reduce visibility. Gusty winds could blow around unsecured ...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Winter Storm Warning"
+        ],
+        "rawHash": "56de2a1e9357b32f"
+      },
+      {
+        "id": "65187da024ad6f3f",
+        "title": "Winter Weather Advisory issued January 3 at 1:00PM AKST until January 4 at 9:00PM AKST by NWS Anchorage AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T13:00:00-09:00",
+        "summary": "* WHAT...Mixed precipitation expected with areas of blowing snow possible. Total snow accumulations between 2 and 4 inches. A light glaze of ice accumulation possible. Winds gusting as high as 45 mph. * WHERE...Northern Alaska Peninsula. * WHEN...From 11 AM to 9 PM AKST Sunday. * IMPACTS...Travel could be very difficult. Areas of blowing snow could significantly reduce visibility. Gusty winds could blow around unsecured objects. * ADDITIONAL DETAILS...A frontal system moving across the Alaska...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Winter Weather Advisory"
+        ],
+        "rawHash": "609a6db005b2a919"
+      },
+      {
         "id": "2659ec9f1690ebad",
         "title": "Winter Storm Watch issued January 3 at 12:36PM AKST until January 6 at 3:00AM AKST by NWS Fairbanks AK",
         "link": "http://www.weather.gov",
@@ -5178,22 +5194,6 @@
         "rawHash": "c4fee236a139b675"
       },
       {
-        "id": "94f9cd43543f189d",
-        "title": "Beach Hazards Statement issued January 3 at 1:28PM PST until January 5 at 10:00AM PST by NWS San Diego CA",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T13:28:00-08:00",
-        "summary": "* WHAT...High astronomical tides in the morning will result in minor tidal overflow and local beach flooding. Additionally, elevated surf of 4 to 6 feet with local sets to 7 feet Sunday into Monday morning will increase the risk for tidal overflow. * WHERE...San Diego County coastal areas. * WHEN...Through Monday morning. * IMPACTS...Minor tidal overflow, beach flooding, and coastal erosion most likely during times of high tides. Strong rip currents and dangerous swimming conditions Sunday. *...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Beach Hazards Statement"
-        ],
-        "rawHash": "99863e924b346f32"
-      },
-      {
         "id": "bed298189a15f3b3",
         "title": "Beach Hazards Statement issued January 3 at 1:28PM PST until January 4 at 10:00AM PST by NWS San Diego CA",
         "link": "http://www.weather.gov",
@@ -5208,6 +5208,22 @@
           "Beach Hazards Statement"
         ],
         "rawHash": "a0f409a490b63059"
+      },
+      {
+        "id": "94f9cd43543f189d",
+        "title": "Beach Hazards Statement issued January 3 at 1:28PM PST until January 5 at 10:00AM PST by NWS San Diego CA",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T13:28:00-08:00",
+        "summary": "* WHAT...High astronomical tides in the morning will result in minor tidal overflow and local beach flooding. Additionally, elevated surf of 4 to 6 feet with local sets to 7 feet Sunday into Monday morning will increase the risk for tidal overflow. * WHERE...San Diego County coastal areas. * WHEN...Through Monday morning. * IMPACTS...Minor tidal overflow, beach flooding, and coastal erosion most likely during times of high tides. Strong rip currents and dangerous swimming conditions Sunday. *...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Beach Hazards Statement"
+        ],
+        "rawHash": "99863e924b346f32"
       },
       {
         "id": "337996245ec5351e",
@@ -5258,6 +5274,22 @@
         "rawHash": "654c75bad44991ad"
       },
       {
+        "id": "d2d9b82557b6efa4",
+        "title": "Fire Weather Watch issued January 3 at 1:38PM MST until January 5 at 5:00PM MST by NWS Pueblo CO",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T13:38:00-07:00",
+        "summary": "The National Weather Service in Pueblo has issued a Fire Weather Watch for gusty winds and low relative humidity, which is in effect from Monday morning through Monday afternoon. The Fire Weather Watch for Sunday has been cancelled. * AFFECTED AREA...Fire Weather Zone 230. * WINDS...West 10 to 20 mph with gusts up to 35 mph on Monday. * RELATIVE HUMIDITY...As low as 11 percent. * IMPACTS...Fires will catch and spread quickly. Exercise extreme caution with any outdoor burning.",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Fire Weather Watch"
+        ],
+        "rawHash": "18df53f80b4bbe6f"
+      },
+      {
         "id": "e554f0fb68fe93e8",
         "title": "Fire Weather Watch issued January 3 at 1:38PM MST until January 5 at 5:00PM MST by NWS Pueblo CO",
         "link": "http://www.weather.gov",
@@ -5272,22 +5304,6 @@
           "Fire Weather Watch"
         ],
         "rawHash": "a0029f7a577ed85b"
-      },
-      {
-        "id": "80323eb6892f7649",
-        "title": "Red Flag Warning issued January 3 at 1:38PM MST until January 4 at 5:00PM MST by NWS Pueblo CO",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T13:38:00-07:00",
-        "summary": "The National Weather Service in Pueblo has issued a Red Flag Warning for gusty winds and low relative humidity, which is in effect from 10 AM to 5 PM MST Sunday. The Fire Weather Watch is no longer in effect. * AFFECTED AREA...Fire Weather Zones 221, 222, 226, 227 and 228. * WINDS...Southwest 10 to 20 mph with gusts up to 45 mph across the higher terrain and gusts up to 35 mph across the lower elevations. * RELATIVE HUMIDITY...As low as 12 percent. * IMPACTS...Fires will catch and spread quic...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Red Flag Warning"
-        ],
-        "rawHash": "5c265493650978f7"
       },
       {
         "id": "8809eaa7819ea9a7",
@@ -5306,20 +5322,20 @@
         "rawHash": "59ebc6edb845f26a"
       },
       {
-        "id": "d2d9b82557b6efa4",
-        "title": "Fire Weather Watch issued January 3 at 1:38PM MST until January 5 at 5:00PM MST by NWS Pueblo CO",
+        "id": "80323eb6892f7649",
+        "title": "Red Flag Warning issued January 3 at 1:38PM MST until January 4 at 5:00PM MST by NWS Pueblo CO",
         "link": "http://www.weather.gov",
         "publishedAt": "2026-01-03T13:38:00-07:00",
-        "summary": "The National Weather Service in Pueblo has issued a Fire Weather Watch for gusty winds and low relative humidity, which is in effect from Monday morning through Monday afternoon. The Fire Weather Watch for Sunday has been cancelled. * AFFECTED AREA...Fire Weather Zone 230. * WINDS...West 10 to 20 mph with gusts up to 35 mph on Monday. * RELATIVE HUMIDITY...As low as 11 percent. * IMPACTS...Fires will catch and spread quickly. Exercise extreme caution with any outdoor burning.",
+        "summary": "The National Weather Service in Pueblo has issued a Red Flag Warning for gusty winds and low relative humidity, which is in effect from 10 AM to 5 PM MST Sunday. The Fire Weather Watch is no longer in effect. * AFFECTED AREA...Fire Weather Zones 221, 222, 226, 227 and 228. * WINDS...Southwest 10 to 20 mph with gusts up to 45 mph across the higher terrain and gusts up to 35 mph across the lower elevations. * RELATIVE HUMIDITY...As low as 12 percent. * IMPACTS...Fires will catch and spread quic...",
         "tags": [
           "weather",
           "alerts",
           "USA",
           "NWS",
           "national",
-          "Fire Weather Watch"
+          "Red Flag Warning"
         ],
-        "rawHash": "18df53f80b4bbe6f"
+        "rawHash": "5c265493650978f7"
       },
       {
         "id": "19fcdc79157618e8",
@@ -5418,22 +5434,6 @@
         "rawHash": "facfe13a0685d914"
       },
       {
-        "id": "7855430c1e9d1c32",
-        "title": "Wind Advisory issued January 3 at 12:21PM MST until January 4 at 8:00AM MST by NWS Rapid City SD",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T12:21:00-07:00",
-        "summary": "* WHAT...Southwest winds 25 to 35 mph with gusts up to 50 mph expected, especially over the higher elevations. * WHERE...Hermosa Foothills and Rapid City. * WHEN...From 3 AM to 8 AM MST Sunday. * IMPACTS...Sudden wind gusts can cause drivers to lose control, especially in lightweight or high profile vehicles. Strong winds can cause blowing dust, reduced visibility, and flying debris.",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Wind Advisory"
-        ],
-        "rawHash": "2e1b47d358cd8cb1"
-      },
-      {
         "id": "571c7015517be70b",
         "title": "Wind Advisory issued January 3 at 12:21PM MST until January 4 at 8:00AM MST by NWS Rapid City SD",
         "link": "http://www.weather.gov",
@@ -5448,6 +5448,22 @@
           "Wind Advisory"
         ],
         "rawHash": "d74416f54784a27a"
+      },
+      {
+        "id": "7855430c1e9d1c32",
+        "title": "Wind Advisory issued January 3 at 12:21PM MST until January 4 at 8:00AM MST by NWS Rapid City SD",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T12:21:00-07:00",
+        "summary": "* WHAT...Southwest winds 25 to 35 mph with gusts up to 50 mph expected, especially over the higher elevations. * WHERE...Hermosa Foothills and Rapid City. * WHEN...From 3 AM to 8 AM MST Sunday. * IMPACTS...Sudden wind gusts can cause drivers to lose control, especially in lightweight or high profile vehicles. Strong winds can cause blowing dust, reduced visibility, and flying debris.",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Wind Advisory"
+        ],
+        "rawHash": "2e1b47d358cd8cb1"
       },
       {
         "id": "b6f962da2949b08c",
@@ -5482,6 +5498,102 @@
         "rawHash": "f066662e0ea822c3"
       },
       {
+        "id": "c290ceb6ae0d3c93",
+        "title": "Small Craft Advisory issued January 3 at 9:14AM AKST until January 4 at 5:00AM AKST by NWS Juneau AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T09:14:00-09:00",
+        "summary": "Southeast Alaska Inside Waters from Dixon Entrance to Skagway Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one-third of the combined windwave and swell height. UPDATED ...SMALL CRAFT ADVISORY THROUGH LATE TONIGHT... .REST OF TODAY...E wind 20 kt. Seas 3 ft. Near Point Couverden N wind 40 kt. Gusts to 50 kt. Seas 9 ft. Light freezing spray. .TONIGHT...E wind 20 kt. Seas 9 ft. Light freezing spray. .SUN...E wind 20 kt. S...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Small Craft Advisory"
+        ],
+        "rawHash": "ac5cd206ee85e713"
+      },
+      {
+        "id": "51ce4c238b561f32",
+        "title": "Small Craft Advisory issued January 3 at 9:14AM AKST until January 4 at 5:00AM AKST by NWS Juneau AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T09:14:00-09:00",
+        "summary": "Southeast Alaska Inside Waters from Dixon Entrance to Skagway Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one-third of the combined windwave and swell height. UPDATED ...SMALL CRAFT ADVISORY THROUGH LATE TONIGHT... .REST OF TODAY...N wind 20 kt. Seas 8 ft. Light freezing spray. .TONIGHT...NE wind 25 kt. Seas 8 ft. Light freezing spray. .SUN...E wind 25 kt. Seas 5 ft. Light freezing spray. .SUN NIGHT...E wind 20 kt. Se...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Small Craft Advisory"
+        ],
+        "rawHash": "96f636fe2d9eab8e"
+      },
+      {
+        "id": "6f223e0349a9749c",
+        "title": "Small Craft Advisory issued January 3 at 9:14AM AKST until January 4 at 5:00AM AKST by NWS Juneau AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T09:14:00-09:00",
+        "summary": "Southeast Alaska Inside Waters from Dixon Entrance to Skagway Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one-third of the combined windwave and swell height. UPDATED ...SMALL CRAFT ADVISORY THROUGH LATE TONIGHT... .REST OF TODAY...N wind 30 kt. Taku Inlet NE Wind 35 kt. Seas 10 ft. Light freezing spray. .TONIGHT...N wind 30 kt. Seas 10 ft. Freezing spray. .SUN...N wind 30 kt diminishing to 20 kt in the afternoon. Sea...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Small Craft Advisory"
+        ],
+        "rawHash": "1dbddceaab150555"
+      },
+      {
+        "id": "1147986a1cb62699",
+        "title": "Heavy Freezing Spray Warning issued January 3 at 9:14AM AKST until January 4 at 5:00AM AKST by NWS Juneau AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T09:14:00-09:00",
+        "summary": "Southeast Alaska Inside Waters from Dixon Entrance to Skagway Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one-third of the combined windwave and swell height. UPDATED ...GALE WARNING THROUGH LATE TONIGHT... ...HEAVY FREEZING SPRAY WARNING THROUGH LATE TONIGHT... .REST OF TODAY...N wind 35 kt. Gusts to 50 kt. Seas 11 ft. Heavy freezing spray. .TONIGHT...N wind 35 kt. Seas 11 ft. Freezing spray. .SUN...N gale to 35 kt. ...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Heavy Freezing Spray Warning"
+        ],
+        "rawHash": "446d2a0cb5729aa0"
+      },
+      {
+        "id": "cdf32fb4e37a96d0",
+        "title": "Small Craft Advisory issued January 3 at 9:14AM AKST until January 4 at 5:00AM AKST by NWS Juneau AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T09:14:00-09:00",
+        "summary": "Southeast Alaska Inside Waters from Dixon Entrance to Skagway Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one-third of the combined windwave and swell height. UPDATED ...SMALL CRAFT ADVISORY THROUGH LATE TONIGHT... .REST OF TODAY...NE wind 25 kt. Seas 5 ft. Light freezing spray. .TONIGHT...NE wind 25 kt. Seas 5 ft. Light freezing spray. .SUN...E wind 25 kt. Seas 5 ft. Light freezing spray. .SUN NIGHT...NE wind 20 kt. ...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Small Craft Advisory"
+        ],
+        "rawHash": "daa7cf6e0d662785"
+      },
+      {
+        "id": "30187666193b4016",
+        "title": "Gale Warning issued January 3 at 9:14AM AKST until January 4 at 5:00AM AKST by NWS Juneau AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T09:14:00-09:00",
+        "summary": "Southeast Alaska Inside Waters from Dixon Entrance to Skagway Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one-third of the combined windwave and swell height. UPDATED ...GALE WARNING THROUGH LATE TONIGHT... .REST OF TODAY...Southern Bay. N wind 25 kt. Northern Inlets N wind 35 kt. Gusts to 45 kt. Seas 6 ft. Light freezing spray. .TONIGHT...N wind 30 kt. Seas 6 ft. Freezing spray. .SUN...N wind 25 kt diminishing to 15 ...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Gale Warning"
+        ],
+        "rawHash": "afd968f3d72ff4fc"
+      },
+      {
         "id": "39600ddfb1a5ef9e",
         "title": "Gale Warning issued January 3 at 9:14AM AKST until January 4 at 5:00AM AKST by NWS Juneau AK",
         "link": "http://www.weather.gov",
@@ -5512,102 +5624,6 @@
           "Gale Warning"
         ],
         "rawHash": "2f6d1062bba2b36d"
-      },
-      {
-        "id": "30187666193b4016",
-        "title": "Gale Warning issued January 3 at 9:14AM AKST until January 4 at 5:00AM AKST by NWS Juneau AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T09:14:00-09:00",
-        "summary": "Southeast Alaska Inside Waters from Dixon Entrance to Skagway Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one-third of the combined windwave and swell height. UPDATED ...GALE WARNING THROUGH LATE TONIGHT... .REST OF TODAY...Southern Bay. N wind 25 kt. Northern Inlets N wind 35 kt. Gusts to 45 kt. Seas 6 ft. Light freezing spray. .TONIGHT...N wind 30 kt. Seas 6 ft. Freezing spray. .SUN...N wind 25 kt diminishing to 15 ...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Gale Warning"
-        ],
-        "rawHash": "afd968f3d72ff4fc"
-      },
-      {
-        "id": "cdf32fb4e37a96d0",
-        "title": "Small Craft Advisory issued January 3 at 9:14AM AKST until January 4 at 5:00AM AKST by NWS Juneau AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T09:14:00-09:00",
-        "summary": "Southeast Alaska Inside Waters from Dixon Entrance to Skagway Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one-third of the combined windwave and swell height. UPDATED ...SMALL CRAFT ADVISORY THROUGH LATE TONIGHT... .REST OF TODAY...NE wind 25 kt. Seas 5 ft. Light freezing spray. .TONIGHT...NE wind 25 kt. Seas 5 ft. Light freezing spray. .SUN...E wind 25 kt. Seas 5 ft. Light freezing spray. .SUN NIGHT...NE wind 20 kt. ...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Small Craft Advisory"
-        ],
-        "rawHash": "daa7cf6e0d662785"
-      },
-      {
-        "id": "1147986a1cb62699",
-        "title": "Heavy Freezing Spray Warning issued January 3 at 9:14AM AKST until January 4 at 5:00AM AKST by NWS Juneau AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T09:14:00-09:00",
-        "summary": "Southeast Alaska Inside Waters from Dixon Entrance to Skagway Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one-third of the combined windwave and swell height. UPDATED ...GALE WARNING THROUGH LATE TONIGHT... ...HEAVY FREEZING SPRAY WARNING THROUGH LATE TONIGHT... .REST OF TODAY...N wind 35 kt. Gusts to 50 kt. Seas 11 ft. Heavy freezing spray. .TONIGHT...N wind 35 kt. Seas 11 ft. Freezing spray. .SUN...N gale to 35 kt. ...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Heavy Freezing Spray Warning"
-        ],
-        "rawHash": "446d2a0cb5729aa0"
-      },
-      {
-        "id": "6f223e0349a9749c",
-        "title": "Small Craft Advisory issued January 3 at 9:14AM AKST until January 4 at 5:00AM AKST by NWS Juneau AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T09:14:00-09:00",
-        "summary": "Southeast Alaska Inside Waters from Dixon Entrance to Skagway Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one-third of the combined windwave and swell height. UPDATED ...SMALL CRAFT ADVISORY THROUGH LATE TONIGHT... .REST OF TODAY...N wind 30 kt. Taku Inlet NE Wind 35 kt. Seas 10 ft. Light freezing spray. .TONIGHT...N wind 30 kt. Seas 10 ft. Freezing spray. .SUN...N wind 30 kt diminishing to 20 kt in the afternoon. Sea...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Small Craft Advisory"
-        ],
-        "rawHash": "1dbddceaab150555"
-      },
-      {
-        "id": "51ce4c238b561f32",
-        "title": "Small Craft Advisory issued January 3 at 9:14AM AKST until January 4 at 5:00AM AKST by NWS Juneau AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T09:14:00-09:00",
-        "summary": "Southeast Alaska Inside Waters from Dixon Entrance to Skagway Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one-third of the combined windwave and swell height. UPDATED ...SMALL CRAFT ADVISORY THROUGH LATE TONIGHT... .REST OF TODAY...N wind 20 kt. Seas 8 ft. Light freezing spray. .TONIGHT...NE wind 25 kt. Seas 8 ft. Light freezing spray. .SUN...E wind 25 kt. Seas 5 ft. Light freezing spray. .SUN NIGHT...E wind 20 kt. Se...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Small Craft Advisory"
-        ],
-        "rawHash": "96f636fe2d9eab8e"
-      },
-      {
-        "id": "c290ceb6ae0d3c93",
-        "title": "Small Craft Advisory issued January 3 at 9:14AM AKST until January 4 at 5:00AM AKST by NWS Juneau AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T09:14:00-09:00",
-        "summary": "Southeast Alaska Inside Waters from Dixon Entrance to Skagway Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one-third of the combined windwave and swell height. UPDATED ...SMALL CRAFT ADVISORY THROUGH LATE TONIGHT... .REST OF TODAY...E wind 20 kt. Seas 3 ft. Near Point Couverden N wind 40 kt. Gusts to 50 kt. Seas 9 ft. Light freezing spray. .TONIGHT...E wind 20 kt. Seas 9 ft. Light freezing spray. .SUN...E wind 20 kt. S...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Small Craft Advisory"
-        ],
-        "rawHash": "ac5cd206ee85e713"
       },
       {
         "id": "885f271689d249ca",
@@ -5690,11 +5706,11 @@
         "rawHash": "cf579d1abfbd7ff0"
       },
       {
-        "id": "fbd96adc66d17221",
+        "id": "1b07e99aa6b28af9",
         "title": "Small Craft Advisory issued January 3 at 4:05AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
         "link": "http://www.weather.gov",
         "publishedAt": "2026-01-03T04:05:00-09:00",
-        "summary": "Coastal Waters Forecast for the Northern Gulf of Alaska Coast up to 100 nm out including Kodiak Island and Cook Inlet. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...NE wind 15 kt. Seas 3 ft. Freezing spray. .TONIGHT...NE wind 15 kt. Seas 3 ft. .SUN...NE wind 15 kt becoming E 25 kt in the afternoon. Seas 3 ft building to 5 ft in the afternoon. Snow. Freezing s...",
+        "summary": "Coastal Waters Forecast for the Northern Gulf of Alaska Coast up to 100 nm out including Kodiak Island and Cook Inlet. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...NE wind 30 kt. Seas 5 ft. Freezing spray. .TONIGHT...NE wind 30 kt. Seas 4 ft. Freezing spray. .SUN...N wind 30 kt. Seas 5 ft. Freezing spray. .SUN NIGHT...E wind 45 kt. Seas 10 ft. .MON...SE wind...",
         "tags": [
           "weather",
           "alerts",
@@ -5703,7 +5719,7 @@
           "national",
           "Small Craft Advisory"
         ],
-        "rawHash": "f8c7ffb60b2a96e4"
+        "rawHash": "51977d7cfc0392f4"
       },
       {
         "id": "14ae344767eb4f3b",
@@ -5738,6 +5754,22 @@
         "rawHash": "8cc7526c0379d1b2"
       },
       {
+        "id": "6fd82e19139746c8",
+        "title": "Heavy Freezing Spray Warning issued January 3 at 4:05AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T04:05:00-09:00",
+        "summary": "Coastal Waters Forecast for the Northern Gulf of Alaska Coast up to 100 nm out including Kodiak Island and Cook Inlet. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...N wind 20 kt. Seas in ice free waters 5 ft. Heavy freezing spray. .TONIGHT...N wind 25 kt. Seas in ice free waters 5 ft. Heavy freezing spray. .SUN...NE wind 30 kt. Seas in ice free waters 7 ft. H...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Heavy Freezing Spray Warning"
+        ],
+        "rawHash": "a5ff75cb440d3729"
+      },
+      {
         "id": "751b9fd05f1e37d2",
         "title": "Small Craft Advisory issued January 3 at 4:05AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
         "link": "http://www.weather.gov",
@@ -5752,22 +5784,6 @@
           "Small Craft Advisory"
         ],
         "rawHash": "c50198ef0acdf08e"
-      },
-      {
-        "id": "1b07e99aa6b28af9",
-        "title": "Small Craft Advisory issued January 3 at 4:05AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T04:05:00-09:00",
-        "summary": "Coastal Waters Forecast for the Northern Gulf of Alaska Coast up to 100 nm out including Kodiak Island and Cook Inlet. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...NE wind 30 kt. Seas 5 ft. Freezing spray. .TONIGHT...NE wind 30 kt. Seas 4 ft. Freezing spray. .SUN...N wind 30 kt. Seas 5 ft. Freezing spray. .SUN NIGHT...E wind 45 kt. Seas 10 ft. .MON...SE wind...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Small Craft Advisory"
-        ],
-        "rawHash": "51977d7cfc0392f4"
       },
       {
         "id": "3f4c3d996e5af0fd",
@@ -5802,6 +5818,22 @@
         "rawHash": "c0dee79fe302c20a"
       },
       {
+        "id": "fbd96adc66d17221",
+        "title": "Small Craft Advisory issued January 3 at 4:05AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T04:05:00-09:00",
+        "summary": "Coastal Waters Forecast for the Northern Gulf of Alaska Coast up to 100 nm out including Kodiak Island and Cook Inlet. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...NE wind 15 kt. Seas 3 ft. Freezing spray. .TONIGHT...NE wind 15 kt. Seas 3 ft. .SUN...NE wind 15 kt becoming E 25 kt in the afternoon. Seas 3 ft building to 5 ft in the afternoon. Snow. Freezing s...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Small Craft Advisory"
+        ],
+        "rawHash": "f8c7ffb60b2a96e4"
+      },
+      {
         "id": "c6de604ded432cd7",
         "title": "Heavy Freezing Spray Warning issued January 3 at 4:05AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
         "link": "http://www.weather.gov",
@@ -5818,20 +5850,36 @@
         "rawHash": "63d00468cb15d596"
       },
       {
-        "id": "6fd82e19139746c8",
-        "title": "Heavy Freezing Spray Warning issued January 3 at 4:05AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
+        "id": "c1bad997614b8bc4",
+        "title": "Storm Warning issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
         "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T04:05:00-09:00",
-        "summary": "Coastal Waters Forecast for the Northern Gulf of Alaska Coast up to 100 nm out including Kodiak Island and Cook Inlet. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...N wind 20 kt. Seas in ice free waters 5 ft. Heavy freezing spray. .TONIGHT...N wind 25 kt. Seas in ice free waters 5 ft. Heavy freezing spray. .SUN...NE wind 30 kt. Seas in ice free waters 7 ft. H...",
+        "publishedAt": "2026-01-03T03:56:00-09:00",
+        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...SW wind 30 kt. Seas 16 ft. Rain. .TONIGHT...E wind 40 kt. Seas 14 ft. Rain and snow. .SUN...W wind 45 kt increasing to 55 kt in the afternoon. Gusts to 70 kt. Seas 18 ft building to 26 ft...",
         "tags": [
           "weather",
           "alerts",
           "USA",
           "NWS",
           "national",
-          "Heavy Freezing Spray Warning"
+          "Storm Warning"
         ],
-        "rawHash": "a5ff75cb440d3729"
+        "rawHash": "5b2de0c1a2691064"
+      },
+      {
+        "id": "a6e7aee0477a35ca",
+        "title": "Small Craft Advisory issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T03:56:00-09:00",
+        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...Variable wind 10 kt. Seas 6 ft. .TONIGHT...SW wind 15 kt. Seas 6 ft. .SUN...S wind 15 kt increasing to 30 kt in the afternoon. Seas 9 ft. Rain. .SUN NIGHT...SW wind 45 kt. Seas 23 ft. .MO...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Small Craft Advisory"
+        ],
+        "rawHash": "7b96244c0839f3e4"
       },
       {
         "id": "754a085c69e8d0be",
@@ -5850,11 +5898,11 @@
         "rawHash": "b67462cc3cb087e8"
       },
       {
-        "id": "71b3e6cd54acb3fb",
+        "id": "8c70fb82d37bab4e",
         "title": "Storm Warning issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
         "link": "http://www.weather.gov",
         "publishedAt": "2026-01-03T03:56:00-09:00",
-        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...SE wind 20 kt. Seas 11 ft. Rain. .TONIGHT...S wind 35 kt increasing to 45 kt after midnight. Seas 15 ft building to 23 ft after midnight. Rain. .SUN...S wind 50 kt becoming SW 60 kt in th...",
+        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...SW wind 15 kt becoming SE 30 kt in the afternoon. Seas 12 ft. Rain. .TONIGHT...S wind 45 kt. Seas 18 ft building to 26 ft after midnight. Rain. .SUN...SW wind 60 kt. Seas 33 ft building t...",
         "tags": [
           "weather",
           "alerts",
@@ -5863,39 +5911,7 @@
           "national",
           "Storm Warning"
         ],
-        "rawHash": "c73161638dc48755"
-      },
-      {
-        "id": "cbdb2d914ba04b75",
-        "title": "Small Craft Advisory issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T03:56:00-09:00",
-        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...Variable wind 10 kt. Seas 2 ft. .TONIGHT...Variable wind 10 kt. Seas 2 ft. .SUN...SE wind 15 kt becoming S 30 kt in the afternoon. Seas 5 ft. Widespread rain showers. .SUN NIGHT...SW wind...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Small Craft Advisory"
-        ],
-        "rawHash": "12f9aa085f410993"
-      },
-      {
-        "id": "9cfe095c58247d47",
-        "title": "Heavy Freezing Spray Warning issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T03:56:00-09:00",
-        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...SE wind 35 kt becoming SW 25 kt in the afternoon. Seas 14 ft. .TONIGHT...S wind 15 kt becoming E 30 kt after midnight. Seas 14 ft. .SUN...E wind 45 kt E of Saint Matthew Island...E 55 kt ...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Heavy Freezing Spray Warning"
-        ],
-        "rawHash": "8b06c0bf8d337912"
+        "rawHash": "fd97e551173864b2"
       },
       {
         "id": "d3c324d7c325b5aa",
@@ -5914,11 +5930,27 @@
         "rawHash": "2b2301d11a6c659c"
       },
       {
-        "id": "8c70fb82d37bab4e",
+        "id": "9cfe095c58247d47",
+        "title": "Heavy Freezing Spray Warning issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T03:56:00-09:00",
+        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...SE wind 35 kt becoming SW 25 kt in the afternoon. Seas 14 ft. .TONIGHT...S wind 15 kt becoming E 30 kt after midnight. Seas 14 ft. .SUN...E wind 45 kt E of Saint Matthew Island...E 55 kt ...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Heavy Freezing Spray Warning"
+        ],
+        "rawHash": "8b06c0bf8d337912"
+      },
+      {
+        "id": "71b3e6cd54acb3fb",
         "title": "Storm Warning issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
         "link": "http://www.weather.gov",
         "publishedAt": "2026-01-03T03:56:00-09:00",
-        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...SW wind 15 kt becoming SE 30 kt in the afternoon. Seas 12 ft. Rain. .TONIGHT...S wind 45 kt. Seas 18 ft building to 26 ft after midnight. Rain. .SUN...SW wind 60 kt. Seas 33 ft building t...",
+        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...SE wind 20 kt. Seas 11 ft. Rain. .TONIGHT...S wind 35 kt increasing to 45 kt after midnight. Seas 15 ft building to 23 ft after midnight. Rain. .SUN...S wind 50 kt becoming SW 60 kt in th...",
         "tags": [
           "weather",
           "alerts",
@@ -5927,7 +5959,7 @@
           "national",
           "Storm Warning"
         ],
-        "rawHash": "fd97e551173864b2"
+        "rawHash": "c73161638dc48755"
       },
       {
         "id": "3db47f055e01ca54",
@@ -5946,11 +5978,11 @@
         "rawHash": "d31287facb10471e"
       },
       {
-        "id": "4342cc0a7b6ed38f",
+        "id": "0ef9c01c78903827",
         "title": "Storm Warning issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
         "link": "http://www.weather.gov",
         "publishedAt": "2026-01-03T03:56:00-09:00",
-        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...Variable wind 10 kt becoming SE 20 kt in the afternoon. Seas 6 ft. Rain. .TONIGHT...S wind 40 kt. Seas 11 ft. Rain. .SUN...S wind 50 kt becoming SW 60 kt in the afternoon. Seas 13 ft buil...",
+        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...Variable wind 10 kt becoming SE 20 kt in the afternoon. Seas 8 ft. Rain. .TONIGHT...SE wind 30 kt becoming S 40 kt after midnight. Seas 13 ft. Rain. .SUN...S wind 45 kt becoming SW 60 kt ...",
         "tags": [
           "weather",
           "alerts",
@@ -5959,71 +5991,7 @@
           "national",
           "Storm Warning"
         ],
-        "rawHash": "a08a4a5d92abc576"
-      },
-      {
-        "id": "7640a6d649dedeb5",
-        "title": "Gale Warning issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T03:56:00-09:00",
-        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...SW wind 20 kt. Seas 6 ft. .TONIGHT...SE wind 20 kt. Seas 5 ft. Rain. .SUN...SE wind 30 kt becoming S 45 kt in the afternoon. Seas 8 ft. Rain. .SUN NIGHT...SW wind 55 kt. Seas 22 ft. .MON....",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Gale Warning"
-        ],
-        "rawHash": "d3400bfeb030c3e9"
-      },
-      {
-        "id": "12aa262b9cf3d9eb",
-        "title": "Storm Warning issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T03:56:00-09:00",
-        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...W wind 15 kt. Seas 8 ft. .TONIGHT...S wind 30 kt. Seas 7 ft building to 11 ft after midnight. Rain. .SUN...SW wind 35 kt increasing to 50 kt in the afternoon. Seas 15 ft building to 22 ft...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Storm Warning"
-        ],
-        "rawHash": "2508145113a2585e"
-      },
-      {
-        "id": "72f027d36fdf1781",
-        "title": "Storm Warning issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T03:56:00-09:00",
-        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...W wind 15 kt. Seas 7 ft. .TONIGHT...SE wind 20 kt becoming S 35 kt after midnight. Seas 6 ft building to 10 ft after midnight. Rain. .SUN...S wind 35 kt becoming SW 50 kt in the afternoon...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Storm Warning"
-        ],
-        "rawHash": "38353a57e66e265c"
-      },
-      {
-        "id": "4cdbf116ee155d73",
-        "title": "Storm Warning issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T03:56:00-09:00",
-        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...S wind 15 kt becoming E 25 kt in the afternoon. Seas 11 ft. Rain. .TONIGHT...SE wind 30 kt becoming S 40 kt after midnight. Seas 10 ft building to 17 ft after midnight. Rain. .SUN...S win...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Storm Warning"
-        ],
-        "rawHash": "de025aee6551d280"
+        "rawHash": "2696493b8e0b5325"
       },
       {
         "id": "0beb80bb31eac98a",
@@ -6042,11 +6010,11 @@
         "rawHash": "7195008e53692cf7"
       },
       {
-        "id": "0ef9c01c78903827",
+        "id": "4cdbf116ee155d73",
         "title": "Storm Warning issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
         "link": "http://www.weather.gov",
         "publishedAt": "2026-01-03T03:56:00-09:00",
-        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...Variable wind 10 kt becoming SE 20 kt in the afternoon. Seas 8 ft. Rain. .TONIGHT...SE wind 30 kt becoming S 40 kt after midnight. Seas 13 ft. Rain. .SUN...S wind 45 kt becoming SW 60 kt ...",
+        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...S wind 15 kt becoming E 25 kt in the afternoon. Seas 11 ft. Rain. .TONIGHT...SE wind 30 kt becoming S 40 kt after midnight. Seas 10 ft building to 17 ft after midnight. Rain. .SUN...S win...",
         "tags": [
           "weather",
           "alerts",
@@ -6055,14 +6023,14 @@
           "national",
           "Storm Warning"
         ],
-        "rawHash": "2696493b8e0b5325"
+        "rawHash": "de025aee6551d280"
       },
       {
-        "id": "887f352fbb28ffd3",
+        "id": "72f027d36fdf1781",
         "title": "Storm Warning issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
         "link": "http://www.weather.gov",
         "publishedAt": "2026-01-03T03:56:00-09:00",
-        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...SW wind 25 kt becoming E in the afternoon. Seas 15 ft. Rain and snow. .TONIGHT...E wind 35 kt becoming S after midnight. Seas 13 ft building to 22 ft after midnight. Widespread rain showe...",
+        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...W wind 15 kt. Seas 7 ft. .TONIGHT...SE wind 20 kt becoming S 35 kt after midnight. Seas 6 ft building to 10 ft after midnight. Rain. .SUN...S wind 35 kt becoming SW 50 kt in the afternoon...",
         "tags": [
           "weather",
           "alerts",
@@ -6071,14 +6039,30 @@
           "national",
           "Storm Warning"
         ],
-        "rawHash": "6390039c9062bdcb"
+        "rawHash": "38353a57e66e265c"
       },
       {
-        "id": "8ebd2b255e5dd0fe",
+        "id": "12aa262b9cf3d9eb",
+        "title": "Storm Warning issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T03:56:00-09:00",
+        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...W wind 15 kt. Seas 8 ft. .TONIGHT...S wind 30 kt. Seas 7 ft building to 11 ft after midnight. Rain. .SUN...SW wind 35 kt increasing to 50 kt in the afternoon. Seas 15 ft building to 22 ft...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Storm Warning"
+        ],
+        "rawHash": "2508145113a2585e"
+      },
+      {
+        "id": "7640a6d649dedeb5",
         "title": "Gale Warning issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
         "link": "http://www.weather.gov",
         "publishedAt": "2026-01-03T03:56:00-09:00",
-        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...Variable wind 10 kt. Seas 8 ft. .TONIGHT...W wind 15 kt. Seas 8 ft. .SUN...S wind 20 kt becoming SW wind 35 kt in the afternoon. Seas 8 ft building to 15 ft in the afternoon. Widespread r...",
+        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...SW wind 20 kt. Seas 6 ft. .TONIGHT...SE wind 20 kt. Seas 5 ft. Rain. .SUN...SE wind 30 kt becoming S 45 kt in the afternoon. Seas 8 ft. Rain. .SUN NIGHT...SW wind 55 kt. Seas 22 ft. .MON....",
         "tags": [
           "weather",
           "alerts",
@@ -6087,30 +6071,14 @@
           "national",
           "Gale Warning"
         ],
-        "rawHash": "39008037eed66e87"
+        "rawHash": "d3400bfeb030c3e9"
       },
       {
-        "id": "0b5886836e53f4fb",
-        "title": "Gale Warning issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T03:56:00-09:00",
-        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...Variable wind 10 kt becoming SW 15 kt in the afternoon. Seas 6 ft. .TONIGHT...Variable wind 10 kt becoming S 15 kt after midnight. Seas 5 ft. Rain. .SUN...S wind 30 kt becoming SW 40 kt i...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Gale Warning"
-        ],
-        "rawHash": "4b67cf9b91f6afaa"
-      },
-      {
-        "id": "ea06014c5f131889",
+        "id": "4342cc0a7b6ed38f",
         "title": "Storm Warning issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
         "link": "http://www.weather.gov",
         "publishedAt": "2026-01-03T03:56:00-09:00",
-        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...W wind 15 kt becoming SE in the afternoon. Seas 8 ft. Rain. .TONIGHT...S wind 30 kt increasing to 40 kt after midnight. Seas 9 ft building to 14 ft after midnight. Rain. .SUN...S wind 40 ...",
+        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...Variable wind 10 kt becoming SE 20 kt in the afternoon. Seas 6 ft. Rain. .TONIGHT...S wind 40 kt. Seas 11 ft. Rain. .SUN...S wind 50 kt becoming SW 60 kt in the afternoon. Seas 13 ft buil...",
         "tags": [
           "weather",
           "alerts",
@@ -6119,7 +6087,7 @@
           "national",
           "Storm Warning"
         ],
-        "rawHash": "a67e70e8a947987c"
+        "rawHash": "a08a4a5d92abc576"
       },
       {
         "id": "5104804aec85a811",
@@ -6138,22 +6106,6 @@
         "rawHash": "df805414bf61ca78"
       },
       {
-        "id": "b379c7ef06da65bb",
-        "title": "Gale Warning issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T03:56:00-09:00",
-        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...SW wind 15 kt becoming W in the afternoon. Seas 3 ft. .TONIGHT...SE wind 10 kt becoming S 20 kt after midnight. Seas 3 ft. Rain. .SUN...S wind 20 kt becoming SW 40 kt in the afternoon. Gu...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Gale Warning"
-        ],
-        "rawHash": "fb47d9d50301fe1d"
-      },
-      {
         "id": "349a122f90e30387",
         "title": "Storm Warning issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
         "link": "http://www.weather.gov",
@@ -6170,11 +6122,11 @@
         "rawHash": "f08ed700ff0b60fb"
       },
       {
-        "id": "0a2134b6944cee40",
+        "id": "b379c7ef06da65bb",
         "title": "Gale Warning issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
         "link": "http://www.weather.gov",
         "publishedAt": "2026-01-03T03:56:00-09:00",
-        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...W wind 20 kt. Seas 8 ft. .TONIGHT...E wind 20 kt increasing to 30 kt after midnight. Seas 10 ft. Rain and snow. .SUN...SE wind 35 kt. Gusts to 50 kt. Seas 11 ft building to 15 ft in the a...",
+        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...SW wind 15 kt becoming W in the afternoon. Seas 3 ft. .TONIGHT...SE wind 10 kt becoming S 20 kt after midnight. Seas 3 ft. Rain. .SUN...S wind 20 kt becoming SW 40 kt in the afternoon. Gu...",
         "tags": [
           "weather",
           "alerts",
@@ -6183,14 +6135,14 @@
           "national",
           "Gale Warning"
         ],
-        "rawHash": "eb23edea6580d9d9"
+        "rawHash": "fb47d9d50301fe1d"
       },
       {
-        "id": "c1bad997614b8bc4",
+        "id": "ea06014c5f131889",
         "title": "Storm Warning issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
         "link": "http://www.weather.gov",
         "publishedAt": "2026-01-03T03:56:00-09:00",
-        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...SW wind 30 kt. Seas 16 ft. Rain. .TONIGHT...E wind 40 kt. Seas 14 ft. Rain and snow. .SUN...W wind 45 kt increasing to 55 kt in the afternoon. Gusts to 70 kt. Seas 18 ft building to 26 ft...",
+        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...W wind 15 kt becoming SE in the afternoon. Seas 8 ft. Rain. .TONIGHT...S wind 30 kt increasing to 40 kt after midnight. Seas 9 ft building to 14 ft after midnight. Rain. .SUN...S wind 40 ...",
         "tags": [
           "weather",
           "alerts",
@@ -6199,7 +6151,55 @@
           "national",
           "Storm Warning"
         ],
-        "rawHash": "5b2de0c1a2691064"
+        "rawHash": "a67e70e8a947987c"
+      },
+      {
+        "id": "0b5886836e53f4fb",
+        "title": "Gale Warning issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T03:56:00-09:00",
+        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...Variable wind 10 kt becoming SW 15 kt in the afternoon. Seas 6 ft. .TONIGHT...Variable wind 10 kt becoming S 15 kt after midnight. Seas 5 ft. Rain. .SUN...S wind 30 kt becoming SW 40 kt i...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Gale Warning"
+        ],
+        "rawHash": "4b67cf9b91f6afaa"
+      },
+      {
+        "id": "8ebd2b255e5dd0fe",
+        "title": "Gale Warning issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T03:56:00-09:00",
+        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...Variable wind 10 kt. Seas 8 ft. .TONIGHT...W wind 15 kt. Seas 8 ft. .SUN...S wind 20 kt becoming SW wind 35 kt in the afternoon. Seas 8 ft building to 15 ft in the afternoon. Widespread r...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Gale Warning"
+        ],
+        "rawHash": "39008037eed66e87"
+      },
+      {
+        "id": "cbdb2d914ba04b75",
+        "title": "Small Craft Advisory issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T03:56:00-09:00",
+        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...Variable wind 10 kt. Seas 2 ft. .TONIGHT...Variable wind 10 kt. Seas 2 ft. .SUN...SE wind 15 kt becoming S 30 kt in the afternoon. Seas 5 ft. Widespread rain showers. .SUN NIGHT...SW wind...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Small Craft Advisory"
+        ],
+        "rawHash": "12f9aa085f410993"
       },
       {
         "id": "4b29ac3b287b17ff",
@@ -6330,6 +6330,22 @@
         "rawHash": "e2934b33d6d88edf"
       },
       {
+        "id": "0a2134b6944cee40",
+        "title": "Gale Warning issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T03:56:00-09:00",
+        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...W wind 20 kt. Seas 8 ft. .TONIGHT...E wind 20 kt increasing to 30 kt after midnight. Seas 10 ft. Rain and snow. .SUN...SE wind 35 kt. Gusts to 50 kt. Seas 11 ft building to 15 ft in the a...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Gale Warning"
+        ],
+        "rawHash": "eb23edea6580d9d9"
+      },
+      {
         "id": "0969b4cbbd9f9cda",
         "title": "Storm Warning issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
         "link": "http://www.weather.gov",
@@ -6344,22 +6360,6 @@
           "Storm Warning"
         ],
         "rawHash": "3a7f2b98bef0508e"
-      },
-      {
-        "id": "976323f9d7263c73",
-        "title": "Gale Warning issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T03:56:00-09:00",
-        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...NE wind 20 kt. Seas in ice free waters 2 ft. .TONIGHT...E wind 20 kt. Seas in ice free waters 1 foot. .SUN...NE wind 25 kt becoming E 35 kt in the afternoon. Seas in ice free waters 3 ft....",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Gale Warning"
-        ],
-        "rawHash": "2b1dff98ae5f7085"
       },
       {
         "id": "4a630d314a5e2298",
@@ -6378,36 +6378,36 @@
         "rawHash": "f07391ca4ac044e8"
       },
       {
-        "id": "a6e7aee0477a35ca",
-        "title": "Small Craft Advisory issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
+        "id": "976323f9d7263c73",
+        "title": "Gale Warning issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
         "link": "http://www.weather.gov",
         "publishedAt": "2026-01-03T03:56:00-09:00",
-        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...Variable wind 10 kt. Seas 6 ft. .TONIGHT...SW wind 15 kt. Seas 6 ft. .SUN...S wind 15 kt increasing to 30 kt in the afternoon. Seas 9 ft. Rain. .SUN NIGHT...SW wind 45 kt. Seas 23 ft. .MO...",
+        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...NE wind 20 kt. Seas in ice free waters 2 ft. .TONIGHT...E wind 20 kt. Seas in ice free waters 1 foot. .SUN...NE wind 25 kt becoming E 35 kt in the afternoon. Seas in ice free waters 3 ft....",
         "tags": [
           "weather",
           "alerts",
           "USA",
           "NWS",
           "national",
-          "Small Craft Advisory"
+          "Gale Warning"
         ],
-        "rawHash": "7b96244c0839f3e4"
+        "rawHash": "2b1dff98ae5f7085"
       },
       {
-        "id": "d0566241ebd2cf34",
-        "title": "Heavy Freezing Spray Warning issued January 3 at 3:46AM AKST until January 4 at 5:00AM AKST by NWS Fairbanks AK",
+        "id": "887f352fbb28ffd3",
+        "title": "Storm Warning issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
         "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T03:47:00-09:00",
-        "summary": "Northwestern Alaska Coastal Waters out 100 NM Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height. .TODAY...E winds 25 kt. Seas 6 ft. Heavy freezing spray. .TONIGHT...E winds 25 kt. Seas 6 ft. Heavy freezing spray. .SUN...NE winds 30 kt. Seas 8 ft. Blowing snow. Heavy freezing spray. .SUN NIGHT...NE winds 40 kt. Seas 10 ft. Blowing snow. Heavy freezing spray. .MON...N wind...",
+        "publishedAt": "2026-01-03T03:56:00-09:00",
+        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...SW wind 25 kt becoming E in the afternoon. Seas 15 ft. Rain and snow. .TONIGHT...E wind 35 kt becoming S after midnight. Seas 13 ft building to 22 ft after midnight. Widespread rain showe...",
         "tags": [
           "weather",
           "alerts",
           "USA",
           "NWS",
           "national",
-          "Heavy Freezing Spray Warning"
+          "Storm Warning"
         ],
-        "rawHash": "8c2feec2bce0122a"
+        "rawHash": "6390039c9062bdcb"
       },
       {
         "id": "5030a4219607be25",
@@ -6424,6 +6424,22 @@
           "Heavy Freezing Spray Warning"
         ],
         "rawHash": "5c6f7fb1f1aa5762"
+      },
+      {
+        "id": "d0566241ebd2cf34",
+        "title": "Heavy Freezing Spray Warning issued January 3 at 3:46AM AKST until January 4 at 5:00AM AKST by NWS Fairbanks AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T03:47:00-09:00",
+        "summary": "Northwestern Alaska Coastal Waters out 100 NM Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height. .TODAY...E winds 25 kt. Seas 6 ft. Heavy freezing spray. .TONIGHT...E winds 25 kt. Seas 6 ft. Heavy freezing spray. .SUN...NE winds 30 kt. Seas 8 ft. Blowing snow. Heavy freezing spray. .SUN NIGHT...NE winds 40 kt. Seas 10 ft. Blowing snow. Heavy freezing spray. .MON...N wind...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Heavy Freezing Spray Warning"
+        ],
+        "rawHash": "8c2feec2bce0122a"
       },
       {
         "id": "ac8f0f3b31e3adb6",
@@ -6586,20 +6602,20 @@
         "rawHash": "77bfc3be21969b90"
       },
       {
-        "id": "86858c538249b530",
-        "title": "Heavy Freezing Spray Warning issued January 3 at 2:28AM AKST until January 4 at 5:00AM AKST by NWS Juneau AK",
+        "id": "7e05c4193c8eb4e2",
+        "title": "Small Craft Advisory issued January 3 at 2:28AM AKST until January 4 at 5:00AM AKST by NWS Juneau AK",
         "link": "http://www.weather.gov",
         "publishedAt": "2026-01-03T02:28:00-09:00",
-        "summary": "Southeast Alaska Inside Waters from Dixon Entrance to Skagway Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one-third of the combined windwave and swell height. .TODAY...N wind 35 kt. Gusts to 50 kt. Seas 11 ft. Heavy freezing spray. .TONIGHT...N wind 35 kt. Seas 11 ft. Freezing spray. .SUN...N gale to 35 kt. Gusts to 50 kt. Seas 9 ft. Heavy freezing spray. .SUN NIGHT...N wind 30 kt. Seas 8 ft. Freezing spray. .MON...N ...",
+        "summary": "Southeast Alaska Inside Waters from Dixon Entrance to Skagway Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one-third of the combined windwave and swell height. .TODAY...N wind 20 kt. Seas 9 ft. Light freezing spray. .TONIGHT...N wind 20 kt. Gusts to 35 kt late. Seas 9 ft. Light freezing spray. .SUN...N wind 20 kt. Seas 8 ft. Light freezing spray. .SUN NIGHT...SE wind 15 kt. Seas 7 ft. Light freezing spray. .MON...SE wi...",
         "tags": [
           "weather",
           "alerts",
           "USA",
           "NWS",
           "national",
-          "Heavy Freezing Spray Warning"
+          "Small Craft Advisory"
         ],
-        "rawHash": "b9cd58939ed73d44"
+        "rawHash": "513ae6eba0c91c60"
       },
       {
         "id": "2259a3225a0111c8",
@@ -6698,6 +6714,22 @@
         "rawHash": "8ce8cd022c736a4b"
       },
       {
+        "id": "86858c538249b530",
+        "title": "Heavy Freezing Spray Warning issued January 3 at 2:28AM AKST until January 4 at 5:00AM AKST by NWS Juneau AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T02:28:00-09:00",
+        "summary": "Southeast Alaska Inside Waters from Dixon Entrance to Skagway Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one-third of the combined windwave and swell height. .TODAY...N wind 35 kt. Gusts to 50 kt. Seas 11 ft. Heavy freezing spray. .TONIGHT...N wind 35 kt. Seas 11 ft. Freezing spray. .SUN...N gale to 35 kt. Gusts to 50 kt. Seas 9 ft. Heavy freezing spray. .SUN NIGHT...N wind 30 kt. Seas 8 ft. Freezing spray. .MON...N ...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Heavy Freezing Spray Warning"
+        ],
+        "rawHash": "b9cd58939ed73d44"
+      },
+      {
         "id": "96b497a8f908c224",
         "title": "Small Craft Advisory issued January 3 at 2:28AM AKST until January 4 at 5:00AM AKST by NWS Juneau AK",
         "link": "http://www.weather.gov",
@@ -6712,22 +6744,6 @@
           "Small Craft Advisory"
         ],
         "rawHash": "2bcfde817b1ec86d"
-      },
-      {
-        "id": "7e05c4193c8eb4e2",
-        "title": "Small Craft Advisory issued January 3 at 2:28AM AKST until January 4 at 5:00AM AKST by NWS Juneau AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T02:28:00-09:00",
-        "summary": "Southeast Alaska Inside Waters from Dixon Entrance to Skagway Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one-third of the combined windwave and swell height. .TODAY...N wind 20 kt. Seas 9 ft. Light freezing spray. .TONIGHT...N wind 20 kt. Gusts to 35 kt late. Seas 9 ft. Light freezing spray. .SUN...N wind 20 kt. Seas 8 ft. Light freezing spray. .SUN NIGHT...SE wind 15 kt. Seas 7 ft. Light freezing spray. .MON...SE wi...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Small Craft Advisory"
-        ],
-        "rawHash": "513ae6eba0c91c60"
       },
       {
         "id": "8e76db780f648d06",
@@ -7340,7 +7356,7 @@
     ]
   },
   "canada-usa": {
-    "lastFetchedAt": "2026-01-04T03:07:24.562Z",
+    "lastFetchedAt": "2026-01-04T03:31:18.136Z",
     "ok": true,
     "error": null,
     "changeCount": 0,
@@ -7349,7 +7365,7 @@
         "id": "e1ef21b111fbb961",
         "title": "Canada - USA Travel Advice: Travel advice and advisories for United States (USA)",
         "link": "https://travel.gc.ca/destinations/united-states",
-        "publishedAt": "2026-01-04T03:07:24.562Z",
+        "publishedAt": "2026-01-04T03:31:18.136Z",
         "summary": "Travel Advice and Advisories from the Government of Canada for United States (USA)",
         "tags": [
           "travel",
