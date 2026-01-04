@@ -885,7 +885,7 @@ export default function Dashboard() {
                       <img 
                         src={logoImage} 
                         alt="Get US Alerts" 
-                        className="h-8 w-auto" 
+                        className="h-12 w-auto" 
                       />
                     </SheetTitle>
                   </SheetHeader>
@@ -922,7 +922,7 @@ export default function Dashboard() {
                 <img 
                   src={logoImage} 
                   alt="Get US Alerts" 
-                  className="h-10 w-auto" 
+                  className="h-14 w-auto" 
                   data-testid="img-logo"
                 />
               </Link>
