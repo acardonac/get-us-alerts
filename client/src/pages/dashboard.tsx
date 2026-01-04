@@ -1334,7 +1334,7 @@ export default function Dashboard() {
       </main>
 
       <footer className="border-t mt-12">
-        <div className="max-w-7xl mx-auto px-4 lg:px-8 py-6 space-y-4">
+        <div className="max-w-7xl mx-auto px-4 lg:px-8 py-6 pb-16 space-y-4">
           <div className="flex flex-wrap justify-center gap-4 text-xs">
             <Link href="/about" className="text-muted-foreground hover:text-foreground" data-testid="link-about">About</Link>
             <Link href="/terms" className="text-muted-foreground hover:text-foreground" data-testid="link-terms">Terms of Use</Link>
