@@ -450,18 +450,8 @@ function MapFilterComponent({
                     size="sm"
                     onClick={() => onRegionClick(territory.id)}
                     data-testid={`button-territory-${territory.id}`}
-                    className="relative"
                   >
                     {territory.name}
-                    {alertCounts[territory.id] > 0 && (
-                      <Badge 
-                        variant="destructive" 
-                        className="ml-1.5 text-xs px-1.5 py-0"
-                        data-testid={`badge-alert-count-${territory.id}`}
-                      >
-                        {alertCounts[territory.id] > 99 ? "99+" : alertCounts[territory.id]}
-                      </Badge>
-                    )}
                   </Button>
                 ))}
               </div>

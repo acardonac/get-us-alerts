@@ -1,30 +1,30 @@
 {
   "faa-tfr": {
-    "lastFetchedAt": "2026-01-04T06:20:55.428Z",
+    "lastFetchedAt": "2026-01-04T06:21:58.476Z",
     "ok": false,
     "error": "Unexpected token '<', \"<!doctype \"... is not valid JSON",
     "changeCount": 0,
     "items": []
   },
   "nws-alerts-pr": {
-    "lastFetchedAt": "2026-01-04T06:20:56.491Z",
+    "lastFetchedAt": "2026-01-04T06:21:59.476Z",
     "ok": true,
     "error": null,
     "changeCount": 0,
     "items": []
   },
   "nws-alerts-vi": {
-    "lastFetchedAt": "2026-01-04T06:20:56.887Z",
+    "lastFetchedAt": "2026-01-04T06:21:59.933Z",
     "ok": true,
     "error": null,
     "changeCount": 0,
     "items": []
   },
   "state-dept-travel": {
-    "lastFetchedAt": "2026-01-04T06:20:57.337Z",
+    "lastFetchedAt": "2026-01-04T06:22:00.277Z",
     "ok": true,
     "error": null,
-    "changeCount": 53,
+    "changeCount": 0,
     "items": [
       {
         "id": "79ea6ae39a22408f",
@@ -2983,7 +2983,7 @@
     ]
   },
   "uk-fcdo-usa": {
-    "lastFetchedAt": "2026-01-04T06:20:57.618Z",
+    "lastFetchedAt": "2026-01-04T06:22:00.932Z",
     "ok": true,
     "error": null,
     "changeCount": 1,
@@ -2992,7 +2992,7 @@
         "id": "75e22ce1863546ec",
         "title": "UK FCDO - USA Travel Advice:   USA travel advice - GOV.UK\n",
         "link": "https://www.gov.uk/foreign-travel-advice/usa",
-        "publishedAt": "2026-01-04T06:20:57.618Z",
+        "publishedAt": "2026-01-04T06:22:00.932Z",
         "summary": "FCDO travel advice for USA. Includes safety and security, insurance, entry requirements and legal differences.",
         "tags": [
           "travel",
@@ -3001,12 +3001,12 @@
           "foreign advisory",
           "USA"
         ],
-        "rawHash": "3155bcb24cf9c5ba"
+        "rawHash": "c83c940c574d00f4"
       }
     ]
   },
   "canada-pr": {
-    "lastFetchedAt": "2026-01-04T06:20:58.149Z",
+    "lastFetchedAt": "2026-01-04T06:22:01.486Z",
     "ok": true,
     "error": null,
     "changeCount": 0,
@@ -3015,7 +3015,7 @@
         "id": "c69aca117f376a77",
         "title": "Canada - Puerto Rico Travel Advice: Travel advice and advisories for Puerto Rico",
         "link": "https://travel.gc.ca/destinations/puerto-rico",
-        "publishedAt": "2026-01-04T06:20:58.149Z",
+        "publishedAt": "2026-01-04T06:22:01.486Z",
         "summary": "Travel Advice and Advisories from the Government of Canada for Puerto Rico",
         "tags": [
           "travel",
@@ -3028,10 +3028,10 @@
     ]
   },
   "nws-alerts-us": {
-    "lastFetchedAt": "2026-01-04T06:20:56.044Z",
+    "lastFetchedAt": "2026-01-04T06:21:59.019Z",
     "ok": true,
     "error": null,
-    "changeCount": 1,
+    "changeCount": 0,
     "items": [
       {
         "id": "65ec81f65db1da14",
@@ -7340,7 +7340,7 @@
     ]
   },
   "canada-usa": {
-    "lastFetchedAt": "2026-01-04T06:20:57.984Z",
+    "lastFetchedAt": "2026-01-04T06:22:01.311Z",
     "ok": true,
     "error": null,
     "changeCount": 0,
@@ -7349,7 +7349,7 @@
         "id": "e1ef21b111fbb961",
         "title": "Canada - USA Travel Advice: Travel advice and advisories for United States (USA)",
         "link": "https://travel.gc.ca/destinations/united-states",
-        "publishedAt": "2026-01-04T06:20:57.984Z",
+        "publishedAt": "2026-01-04T06:22:01.311Z",
         "summary": "Travel Advice and Advisories from the Government of Canada for United States (USA)",
         "tags": [
           "travel",
