@@ -47,6 +47,11 @@ import {
   SheetTitle,
   SheetTrigger,
 } from "@/components/ui/sheet";
+import {
+  Tooltip,
+  TooltipContent,
+  TooltipTrigger,
+} from "@/components/ui/tooltip";
 import { formatDistanceToNow, format } from "date-fns";
 import { MapFilter } from "@/components/MapFilter";
 import { regions } from "@shared/regions";
@@ -488,24 +493,43 @@ function ItemCard({ item }: { item: NormalizedItem }) {
             />
           )}
 
-          {item.tags.length > 0 && (
-            <div className="flex items-center gap-1.5 flex-wrap">
-              {item.tags.slice(0, 5).map((tag, idx) => (
-                <Badge
-                  key={idx}
-                  variant="secondary"
-                  className="text-xs bg-muted/50"
+          <div className="flex items-center justify-between gap-2 flex-wrap">
+            {item.tags.length > 0 && (
+              <div className="flex items-center gap-1.5 flex-wrap">
+                {item.tags.slice(0, 5).map((tag, idx) => (
+                  <Badge
+                    key={idx}
+                    variant="secondary"
+                    className="text-xs bg-muted/50"
+                  >
+                    {tag}
+                  </Badge>
+                ))}
+                {item.tags.length > 5 && (
+                  <span className="text-xs text-muted-foreground">
+                    +{item.tags.length - 5} more
+                  </span>
+                )}
+              </div>
+            )}
+            <Tooltip>
+              <TooltipTrigger asChild>
+                <Button
+                  variant="ghost"
+                  size="sm"
+                  onClick={() => explainAlert(item)}
+                  className="ml-auto text-muted-foreground hover:text-foreground"
+                  data-testid={`button-ask-ai-${item.id}`}
                 >
-                  {tag}
-                </Badge>
-              ))}
-              {item.tags.length > 5 && (
-                <span className="text-xs text-muted-foreground">
-                  +{item.tags.length - 5} more
-                </span>
-              )}
-            </div>
-          )}
+                  <HelpCircle className="w-4 h-4 mr-1" />
+                  Ask AI
+                </Button>
+              </TooltipTrigger>
+              <TooltipContent>
+                <p>Get an AI explanation of this alert</p>
+              </TooltipContent>
+            </Tooltip>
+          </div>
         </div>
       </CardContent>
     </Card>
