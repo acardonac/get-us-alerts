@@ -1012,13 +1012,28 @@ export default function Dashboard() {
                 </div>
               </div>
               <div className="flex items-center justify-between mt-4 gap-4 flex-wrap">
-                <Button
-                  variant="default"
-                  onClick={handleApplyFilters}
-                  data-testid="button-apply-filters"
-                >
-                  Apply Filters
-                </Button>
+                <div className="flex items-center gap-2">
+                  <Button
+                    variant="default"
+                    onClick={handleApplyFilters}
+                    data-testid="button-apply-filters"
+                  >
+                    Apply Filters
+                  </Button>
+                  <Button
+                    variant="outline"
+                    onClick={() => {
+                      setSelectedCategory("all");
+                      setSelectedRegion(null);
+                      setSelectedSource("all");
+                      setSearchQuery("");
+                      setAppliedFilters({ category: "all", region: null, sourceId: "all", q: "" });
+                    }}
+                    data-testid="button-clear-filters"
+                  >
+                    Clear Filters
+                  </Button>
+                </div>
                 {hasActiveFilters && (
                   <div className="flex items-center gap-2 flex-wrap">
                     <span className="text-xs text-muted-foreground">Active:</span>
