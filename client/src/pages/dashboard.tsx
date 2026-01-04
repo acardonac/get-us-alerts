@@ -829,6 +829,7 @@ export default function Dashboard() {
       setSelectedRegion(regionId);
       setAppliedFilters((prev) => ({ ...prev, region: regionId }));
     }
+    document.getElementById("items-feed-section")?.scrollIntoView({ behavior: "smooth" });
   };
 
   const handleClearRegion = () => {
@@ -1210,7 +1211,7 @@ export default function Dashboard() {
         </section>
 
         {hasActiveFilters ? (
-          <section className="space-y-4">
+          <section className="space-y-4" id="items-feed-section">
             <div className="flex items-center justify-between gap-2 flex-wrap">
               <h2 className="text-lg font-medium">Items Feed</h2>
               <div className="flex items-center gap-3 flex-wrap">
