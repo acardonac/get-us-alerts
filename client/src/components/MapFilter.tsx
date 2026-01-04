@@ -1,4 +1,4 @@
-import { useState, memo } from "react";
+import { useState, memo, useRef } from "react";
 import {
   ComposableMap,
   Geographies,
@@ -6,16 +6,24 @@ import {
   ZoomableGroup,
 } from "react-simple-maps";
 import { geoCentroid, geoAlbersUsa } from "d3-geo";
+import html2canvas from "html2canvas";
 import { regions, type Region } from "@shared/regions";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { MapPin, X, ZoomIn, ZoomOut } from "lucide-react";
+import { MapPin, X, ZoomIn, ZoomOut, Share2, Download, Copy, Check } from "lucide-react";
 import {
   Tooltip,
   TooltipContent,
   TooltipTrigger,
 } from "@/components/ui/tooltip";
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu";
+import { useToast } from "@/hooks/use-toast";
 
 const USA_TOPO_JSON = "https://cdn.jsdelivr.net/npm/us-atlas@3/states-10m.json";
 
@@ -76,10 +84,95 @@ function MapFilterComponent({
   const [center, setCenter] = useState<[number, number]>([-96, 38]);
   const [hoveredState, setHoveredState] = useState<string | null>(null);
   const [tooltipPos, setTooltipPos] = useState<{ x: number; y: number } | null>(null);
+  const [isCapturing, setIsCapturing] = useState(false);
+  const mapContainerRef = useRef<HTMLDivElement>(null);
+  const { toast } = useToast();
 
   const selectedRegionData = selectedRegion
     ? regions.find((r) => r.id === selectedRegion)
     : null;
+
+  const captureMapScreenshot = async (): Promise<Blob | null> => {
+    if (!mapContainerRef.current) return null;
+    setIsCapturing(true);
+    try {
+      const canvas = await html2canvas(mapContainerRef.current, {
+        backgroundColor: null,
+        scale: 2,
+        logging: false,
+        useCORS: true,
+      });
+      return new Promise((resolve) => {
+        canvas.toBlob((blob) => resolve(blob), "image/png");
+      });
+    } catch (error) {
+      console.error("Failed to capture screenshot:", error);
+      return null;
+    } finally {
+      setIsCapturing(false);
+    }
+  };
+
+  const handleCopyToClipboard = async () => {
+    const blob = await captureMapScreenshot();
+    if (!blob) {
+      toast({ title: "Failed to capture map", variant: "destructive" });
+      return;
+    }
+    try {
+      await navigator.clipboard.write([
+        new ClipboardItem({ "image/png": blob }),
+      ]);
+      toast({ title: "Map copied to clipboard" });
+    } catch (error) {
+      toast({ title: "Failed to copy to clipboard", variant: "destructive" });
+    }
+  };
+
+  const handleDownload = async () => {
+    const blob = await captureMapScreenshot();
+    if (!blob) {
+      toast({ title: "Failed to capture map", variant: "destructive" });
+      return;
+    }
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = `us-alerts-map-${selectedRegion || "all"}-${Date.now()}.png`;
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+    URL.revokeObjectURL(url);
+    toast({ title: "Map downloaded" });
+  };
+
+  const handleNativeShare = async () => {
+    const blob = await captureMapScreenshot();
+    if (!blob) {
+      toast({ title: "Failed to capture map", variant: "destructive" });
+      return;
+    }
+    const file = new File([blob], `us-alerts-map-${selectedRegion || "all"}.png`, {
+      type: "image/png",
+    });
+    if (navigator.share && navigator.canShare({ files: [file] })) {
+      try {
+        await navigator.share({
+          title: "US Alerts Map",
+          text: selectedRegion
+            ? `Check out alerts for ${selectedRegionData?.name || selectedRegion}`
+            : "Check out the US Alerts Map",
+          files: [file],
+        });
+      } catch (error) {
+        if ((error as Error).name !== "AbortError") {
+          toast({ title: "Failed to share", variant: "destructive" });
+        }
+      }
+    } else {
+      toast({ title: "Sharing not supported on this device", variant: "destructive" });
+    }
+  };
 
   const getStateStyle = (geoId: string) => {
     const abbr = stateIdToAbbr[geoId];
@@ -142,22 +235,62 @@ function MapFilterComponent({
                 <MapPin className="w-5 h-5 text-muted-foreground" />
                 <CardTitle className="text-lg">Filter by Location</CardTitle>
               </div>
-              {selectedRegionData && (
-                <div className="flex items-center gap-2 flex-wrap">
-                  <Badge variant="default" className="text-sm">
-                    {selectedRegionData.name}
-                  </Badge>
-                  <Button
-                    size="sm"
-                    variant="ghost"
-                    onClick={onClearRegion}
-                    data-testid="button-clear-region"
-                  >
-                    <X className="w-4 h-4 mr-1" />
-                    Clear
-                  </Button>
-                </div>
-              )}
+              <div className="flex items-center gap-2 flex-wrap">
+                {selectedRegionData && (
+                  <>
+                    <Badge variant="default" className="text-sm">
+                      {selectedRegionData.name}
+                    </Badge>
+                    <Button
+                      size="sm"
+                      variant="ghost"
+                      onClick={onClearRegion}
+                      data-testid="button-clear-region"
+                    >
+                      <X className="w-4 h-4 mr-1" />
+                      Clear
+                    </Button>
+                  </>
+                )}
+                <DropdownMenu>
+                  <DropdownMenuTrigger asChild>
+                    <Button
+                      size="sm"
+                      variant="outline"
+                      disabled={isCapturing}
+                      data-testid="button-share-map"
+                    >
+                      <Share2 className="w-4 h-4 mr-1" />
+                      Share
+                    </Button>
+                  </DropdownMenuTrigger>
+                  <DropdownMenuContent align="end">
+                    <DropdownMenuItem 
+                      onClick={handleCopyToClipboard}
+                      data-testid="menu-item-copy-map"
+                    >
+                      <Copy className="w-4 h-4 mr-2" />
+                      Copy to clipboard
+                    </DropdownMenuItem>
+                    <DropdownMenuItem 
+                      onClick={handleDownload}
+                      data-testid="menu-item-download-map"
+                    >
+                      <Download className="w-4 h-4 mr-2" />
+                      Download image
+                    </DropdownMenuItem>
+                    {typeof navigator !== "undefined" && navigator.share && (
+                      <DropdownMenuItem 
+                        onClick={handleNativeShare}
+                        data-testid="menu-item-share-map"
+                      >
+                        <Share2 className="w-4 h-4 mr-2" />
+                        Share...
+                      </DropdownMenuItem>
+                    )}
+                  </DropdownMenuContent>
+                </DropdownMenu>
+              </div>
             </div>
             <p className="text-sm text-muted-foreground">
               Click a state or territory to filter alerts by location
@@ -184,6 +317,7 @@ function MapFilterComponent({
                 </Button>
               </div>
               <div
+                ref={mapContainerRef}
                 className="w-full aspect-[2/1] rounded-md overflow-hidden bg-background border relative"
                 data-testid="map-container"
               >
