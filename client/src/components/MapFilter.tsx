@@ -91,6 +91,8 @@ function MapFilterComponent({
 }: MapFilterProps) {
   const [zoom, setZoom] = useState(1);
   const [center, setCenter] = useState<[number, number]>([-96, 38]);
+  const [hoveredState, setHoveredState] = useState<string | null>(null);
+  const [tooltipPos, setTooltipPos] = useState<{ x: number; y: number } | null>(null);
 
   const selectedRegionData = selectedRegion
     ? regions.find((r) => r.id === selectedRegion)
@@ -237,6 +239,17 @@ function MapFilterComponent({
                                   geography={geo}
                                   style={getStateStyle(geoId)}
                                   onClick={() => onRegionClick(abbr)}
+                                  onMouseEnter={(e: React.MouseEvent) => {
+                                    setHoveredState(abbr);
+                                    setTooltipPos({ x: e.clientX, y: e.clientY });
+                                  }}
+                                  onMouseMove={(e: React.MouseEvent) => {
+                                    setTooltipPos({ x: e.clientX, y: e.clientY });
+                                  }}
+                                  onMouseLeave={() => {
+                                    setHoveredState(null);
+                                    setTooltipPos(null);
+                                  }}
                                   data-testid={`map-state-${abbr}`}
                                 />
                               );
@@ -295,30 +308,67 @@ function MapFilterComponent({
                   </ZoomableGroup>
                 </ComposableMap>
                 
+                {hoveredState && tooltipPos && (
+                  <div
+                    className="fixed z-50 px-3 py-2 bg-popover text-popover-foreground border rounded-md shadow-md pointer-events-none"
+                    style={{
+                      left: tooltipPos.x + 10,
+                      top: tooltipPos.y + 10,
+                    }}
+                  >
+                    <div className="space-y-1">
+                      <p className="font-medium">{regions.find(r => r.id === hoveredState)?.name || hoveredState}</p>
+                      {(() => {
+                        const stateCategories = getAllCategoryIds(hoveredState);
+                        return stateCategories && stateCategories.length > 0 ? (
+                          <div className="flex flex-wrap gap-1">
+                            {stateCategories.map((catId) => (
+                              <span
+                                key={catId}
+                                className="inline-flex items-center gap-1 text-xs"
+                              >
+                                <span
+                                  className="w-2 h-2 rounded-full"
+                                  style={{ backgroundColor: categoryColors[catId] || "#888" }}
+                                />
+                                {categoryLabels[catId] || catId}
+                              </span>
+                            ))}
+                          </div>
+                        ) : (
+                          <p className="text-xs text-muted-foreground">No active alerts</p>
+                        );
+                      })()}
+                    </div>
+                  </div>
+                )}
+                
                 <div className="absolute bottom-2 right-2 flex gap-1">
                   {territoryMarkers.filter(t => t.id === "PR" || t.id === "VI").map((territory) => {
                     const isSelected = selectedRegion === territory.id;
                     const hoverColor = getHoverColor(territory.id);
+                    const terrCategories = getAllCategoryIds(territory.id);
                     return (
-                      <button
-                        key={territory.id}
-                        onClick={() => onRegionClick(territory.id)}
-                        className="group flex flex-col items-center p-1 rounded transition-colors"
-                        style={{
-                          backgroundColor: isSelected ? "hsl(var(--primary))" : "hsl(var(--muted))",
-                        }}
-                        onMouseEnter={(e) => {
-                          if (!isSelected) {
-                            e.currentTarget.style.backgroundColor = hoverColor;
-                          }
-                        }}
-                        onMouseLeave={(e) => {
-                          if (!isSelected) {
-                            e.currentTarget.style.backgroundColor = "hsl(var(--muted))";
-                          }
-                        }}
-                        data-testid={`map-territory-${territory.id}`}
-                      >
+                      <Tooltip key={territory.id}>
+                        <TooltipTrigger asChild>
+                          <button
+                            onClick={() => onRegionClick(territory.id)}
+                            className="group flex flex-col items-center p-1 rounded transition-colors"
+                            style={{
+                              backgroundColor: isSelected ? "hsl(var(--primary))" : "hsl(var(--muted))",
+                            }}
+                            onMouseEnter={(e) => {
+                              if (!isSelected) {
+                                e.currentTarget.style.backgroundColor = hoverColor;
+                              }
+                            }}
+                            onMouseLeave={(e) => {
+                              if (!isSelected) {
+                                e.currentTarget.style.backgroundColor = "hsl(var(--muted))";
+                              }
+                            }}
+                            data-testid={`map-territory-${territory.id}`}
+                          >
                             <div className="relative">
                               <svg width="32" height="24" viewBox="0 0 32 24">
                                 <rect
@@ -332,7 +382,6 @@ function MapFilterComponent({
                                   strokeWidth="1"
                                 />
                                 {(() => {
-                                  const terrCategories = getAllCategoryIds(territory.id);
                                   if (!terrCategories || terrCategories.length === 0) return null;
                                   const limited = terrCategories.slice(0, 3);
                                   const startX = 16 - ((limited.length - 1) * 6) / 2;
@@ -358,15 +407,40 @@ function MapFilterComponent({
                                 </span>
                               )}
                             </div>
-                        <span 
-                          className="text-xs font-medium mt-0.5"
-                          style={{
-                            color: isSelected ? "hsl(var(--primary-foreground))" : "hsl(var(--foreground))",
-                          }}
-                        >
-                          {territory.id}
-                        </span>
-                      </button>
+                            <span 
+                              className="text-xs font-medium mt-0.5"
+                              style={{
+                                color: isSelected ? "hsl(var(--primary-foreground))" : "hsl(var(--foreground))",
+                              }}
+                            >
+                              {territory.id}
+                            </span>
+                          </button>
+                        </TooltipTrigger>
+                        <TooltipContent>
+                          <div className="space-y-1">
+                            <p className="font-medium">{territory.name}</p>
+                            {terrCategories && terrCategories.length > 0 ? (
+                              <div className="flex flex-wrap gap-1">
+                                {terrCategories.map((catId) => (
+                                  <span
+                                    key={catId}
+                                    className="inline-flex items-center gap-1 text-xs"
+                                  >
+                                    <span
+                                      className="w-2 h-2 rounded-full"
+                                      style={{ backgroundColor: categoryColors[catId] || "#888" }}
+                                    />
+                                    {categoryLabels[catId] || catId}
+                                  </span>
+                                ))}
+                              </div>
+                            ) : (
+                              <p className="text-xs text-muted-foreground">No active alerts</p>
+                            )}
+                          </div>
+                        </TooltipContent>
+                      </Tooltip>
                     );
                   })}
                 </div>
