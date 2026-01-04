@@ -145,8 +145,8 @@ const alertCategories = [
 ];
 
 function HeroSection() {
-  const scrollToSources = () => {
-    document.getElementById("sources-section")?.scrollIntoView({ behavior: "smooth" });
+  const scrollToMap = () => {
+    document.getElementById("map-section")?.scrollIntoView({ behavior: "smooth" });
   };
 
   return (
@@ -168,7 +168,7 @@ function HeroSection() {
             Get reliable public safety alerts and practical preparedness tips for your area. See real-time updates from trusted official sources, all in one place.
           </p>
           <div className="flex flex-wrap gap-3 items-center">
-            <Button onClick={scrollToSources} data-testid="button-hero-regional">
+            <Button onClick={scrollToMap} data-testid="button-hero-regional">
               <Radio className="w-4 h-4 mr-2" />
               View Regional Alerts
             </Button>
@@ -874,14 +874,16 @@ export default function Dashboard() {
         activeCategory={appliedFilters.category}
       />
 
-      <MapFilter
-        selectedRegion={selectedRegion}
-        onRegionClick={handleRegionClick}
-        onClearRegion={handleClearRegion}
-        alertCounts={alertCounts}
-        alertCategoriesByRegion={alertCategoriesByRegion}
-        categoryColors={categoryColors}
-      />
+      <div id="map-section">
+        <MapFilter
+          selectedRegion={selectedRegion}
+          onRegionClick={handleRegionClick}
+          onClearRegion={handleClearRegion}
+          alertCounts={alertCounts}
+          alertCategoriesByRegion={alertCategoriesByRegion}
+          categoryColors={categoryColors}
+        />
+      </div>
 
       <main className="max-w-7xl mx-auto px-4 lg:px-8 py-8 space-y-8" id="sources-section">
         <section className="space-y-4">
