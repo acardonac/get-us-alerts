@@ -1,0 +1,206 @@
+📘 About Get US Alerts
+
+Get US Alerts is an independent, web-based platform designed to help people stay informed about public safety conditions across the United States, Puerto Rico, and U.S. territories.
+
+We aggregate alerts and advisories from official public government sources—including weather alerts, airspace restrictions, travel advisories, and international safety notices—and present them in a single, easy-to-navigate dashboard.
+
+Our goal is simple:
+clarity without panic.
+
+Public alerts are often fragmented across agencies and written in highly technical language. Get US Alerts brings these sources together and, where helpful, provides plain-language explanations to help users understand:
+
+what an alert is,
+
+who it may affect,
+
+and where to find official guidance.
+
+What Get US Alerts is
+
+An informational aggregation and monitoring service
+
+A transparency-focused dashboard showing alert sources and update times
+
+A preparedness-oriented resource to support public awareness
+
+What Get US Alerts is not
+
+Not a government website
+
+Not an emergency response service
+
+Not a replacement for official instructions from authorities
+
+For emergencies or urgent situations, always follow guidance from local, state, or federal emergency management agencies.
+
+📜 Terms of Use
+
+Effective Date: January 2026
+
+By accessing or using Get US Alerts, you agree to the following terms.
+
+1. Informational Use Only
+
+Get US Alerts provides information for general awareness purposes only. We do not issue emergency orders, safety mandates, or official instructions.
+
+2. No Warranties
+
+While we strive to display accurate and timely information, Get US Alerts makes no guarantees regarding:
+
+completeness,
+
+accuracy,
+
+timeliness, or
+
+availability of alert data.
+
+Alert information originates from third-party public sources that may change, update, or experience outages.
+
+3. No Reliance for Emergency Action
+
+You agree not to rely solely on this site for emergency decision-making. Always consult official government communications and local authorities.
+
+4. Acceptable Use
+
+You agree not to:
+
+misuse the site,
+
+attempt to interfere with its operation,
+
+scrape or republish data in a way that violates source terms,
+
+or use the site for unlawful purposes.
+
+5. Intellectual Property
+
+Site design, original content, and branding are the property of Get US Alerts. Alert data remains the property of the originating agencies.
+
+6. Changes to These Terms
+
+We may update these terms periodically. Continued use of the site constitutes acceptance of any updates.
+
+🔐 Privacy Policy
+
+Effective Date: January 2026
+
+Get US Alerts respects user privacy and is designed to operate with minimal data collection.
+
+Information We Collect
+
+We may collect:
+
+basic, non-identifying usage data (e.g., page views, aggregate analytics),
+
+voluntarily provided information (such as email addresses for newsletters, if enabled).
+
+We do not require user accounts to access the site.
+
+Information We Do Not Collect
+
+We do not:
+
+collect precise location data,
+
+sell personal information,
+
+track users across unrelated websites,
+
+or access device data beyond standard web analytics.
+
+Cookies & Analytics
+
+We may use cookies or similar technologies to:
+
+understand site usage,
+
+improve performance,
+
+support advertising or analytics tools (e.g., Google AdSense).
+
+You can control cookies through your browser settings.
+
+Third-Party Services
+
+Some features may rely on third-party services (e.g., analytics, email delivery). These providers are governed by their own privacy policies.
+
+Data Security
+
+We take reasonable measures to protect information, but no online system is completely secure.
+
+Changes to This Policy
+
+We may update this policy as features evolve. Any updates will be posted on this page.
+
+⚠️ Disclaimer
+
+Get US Alerts is an independent informational website and is not affiliated with or endorsed by any government agency.
+
+Important Notes
+
+Alerts and advisories displayed on this site are sourced from publicly available official feeds.
+
+This site does not issue emergency instructions, evacuation orders, or public safety mandates.
+
+Any summaries or explanations are provided to improve clarity and may be generated using automated tools.
+
+Always Rely on Official Sources
+
+In emergencies, users should always follow instructions from:
+
+local emergency management offices,
+
+state authorities,
+
+federal agencies (such as NWS, FEMA, FAA),
+
+and other authorized officials.
+
+Use of this site is at your own discretion.
+
+❓ Frequently Asked Questions (FAQs)
+Is Get US Alerts an official government website?
+
+No. Get US Alerts is an independent service that aggregates information from official public sources. It is not operated by any government agency.
+
+Where does the alert data come from?
+
+Data is sourced from official public feeds, including:
+
+National Weather Service (NWS)
+
+Federal Aviation Administration (FAA)
+
+U.S. State Department
+
+International government travel advisory agencies
+Each data source is listed transparently on the site.
+
+How often is the data updated?
+
+Update frequency depends on the source. Most feeds are checked every few minutes, and update times are displayed on the site.
+
+What does “airspace restriction” or “TFR” mean?
+
+A Temporary Flight Restriction (TFR) is an FAA notice that restricts aircraft operations in a defined area for safety or security reasons. These are informational for the public and particularly relevant for pilots and travelers.
+
+Does Get US Alerts tell me what to do in an emergency?
+
+No. We provide information and explanations only. Always follow instructions from official emergency authorities.
+
+Why do some sources show “errors” or delays?
+
+Occasionally, official feeds may be unavailable or temporarily delayed. We display these statuses transparently rather than hiding them.
+
+Is the site free to use?
+
+Yes. Get US Alerts is free to access. Some pages may include advertisements or affiliate links to help support site operations.
+
+Does the site use AI?
+
+Some summaries or explanations may be generated using automated tools to help make alerts easier to understand. These do not replace official guidance.
+
+How can I stay updated?
+
+You can bookmark the site, check back regularly, or subscribe to our newsletter (if enabled) for summaries tailored to your area.

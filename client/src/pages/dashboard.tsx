@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "wouter";
 import { useQuery, useMutation } from "@tanstack/react-query";
 import { queryClient, apiRequest } from "@/lib/queryClient";
 import type { SourceStatus, NormalizedItem } from "@shared/schema";
@@ -1078,7 +1079,14 @@ export default function Dashboard() {
       </main>
 
       <footer className="border-t mt-12">
-        <div className="max-w-7xl mx-auto px-4 lg:px-8 py-6">
+        <div className="max-w-7xl mx-auto px-4 lg:px-8 py-6 space-y-4">
+          <div className="flex flex-wrap justify-center gap-4 text-xs">
+            <Link href="/about" className="text-muted-foreground hover:text-foreground" data-testid="link-about">About</Link>
+            <Link href="/terms" className="text-muted-foreground hover:text-foreground" data-testid="link-terms">Terms of Use</Link>
+            <Link href="/privacy" className="text-muted-foreground hover:text-foreground" data-testid="link-privacy">Privacy</Link>
+            <Link href="/disclaimer" className="text-muted-foreground hover:text-foreground" data-testid="link-disclaimer">Disclaimer</Link>
+            <Link href="/faqs" className="text-muted-foreground hover:text-foreground" data-testid="link-faqs">FAQs</Link>
+          </div>
           <p className="text-xs text-muted-foreground text-center">
             Get US Alerts is an independent informational website and is not affiliated with or endorsed by any U.S. government agency. All alerts and advisories displayed on this site are sourced from official public government feeds and are provided for informational purposes only. For official instructions or emergency actions, always follow guidance from local, state, or federal authorities.
           </p>
