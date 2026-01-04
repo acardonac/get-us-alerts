@@ -557,11 +557,14 @@ function ItemCardSkeleton() {
   );
 }
 
+const DISPLAY_LIMITS = [5, 10, 20, 50, 0] as const;
+
 export default function Dashboard() {
   const [selectedSource, setSelectedSource] = useState<string>("all");
   const [searchQuery, setSearchQuery] = useState<string>("");
   const [selectedRegion, setSelectedRegion] = useState<string | null>(null);
   const [selectedCategory, setSelectedCategory] = useState<string>("all");
+  const [displayLimit, setDisplayLimit] = useState<number>(5);
   const [appliedFilters, setAppliedFilters] = useState<{
     sourceId: string;
     q: string;
@@ -1115,11 +1118,28 @@ export default function Dashboard() {
           <section className="space-y-4">
             <div className="flex items-center justify-between gap-2 flex-wrap">
               <h2 className="text-lg font-medium">Items Feed</h2>
-              {itemsQuery.data && (
-                <span className="text-sm text-muted-foreground" data-testid="text-items-count">
-                  {itemsQuery.data.length} item{itemsQuery.data.length !== 1 ? "s" : ""}
-                </span>
-              )}
+              <div className="flex items-center gap-3 flex-wrap">
+                {itemsQuery.data && itemsQuery.data.length > 0 && (
+                  <span className="text-sm text-muted-foreground" data-testid="text-items-count">
+                    Showing {displayLimit === 0 ? itemsQuery.data.length : Math.min(displayLimit, itemsQuery.data.length)} of {itemsQuery.data.length}
+                  </span>
+                )}
+                <Select
+                  value={String(displayLimit)}
+                  onValueChange={(val) => setDisplayLimit(Number(val))}
+                >
+                  <SelectTrigger className="w-28" data-testid="select-display-limit">
+                    <SelectValue />
+                  </SelectTrigger>
+                  <SelectContent>
+                    {DISPLAY_LIMITS.map((limit) => (
+                      <SelectItem key={limit} value={String(limit)}>
+                        {limit === 0 ? "Show all" : `${limit} items`}
+                      </SelectItem>
+                    ))}
+                  </SelectContent>
+                </Select>
+              </div>
             </div>
             <div className="max-w-4xl space-y-4">
               {itemsQuery.isLoading ? (
@@ -1129,9 +1149,22 @@ export default function Dashboard() {
                   <ItemCardSkeleton />
                 </>
               ) : itemsQuery.data?.length ? (
-                itemsQuery.data.map((item) => (
-                  <ItemCard key={item.id} item={item} />
-                ))
+                <>
+                  {(displayLimit === 0 ? itemsQuery.data : itemsQuery.data.slice(0, displayLimit)).map((item) => (
+                    <ItemCard key={item.id} item={item} />
+                  ))}
+                  {displayLimit > 0 && itemsQuery.data.length > displayLimit && (
+                    <div className="flex justify-center pt-2">
+                      <Button
+                        variant="outline"
+                        onClick={() => setDisplayLimit(0)}
+                        data-testid="button-show-all"
+                      >
+                        Show all {itemsQuery.data.length} items
+                      </Button>
+                    </div>
+                  )}
+                </>
               ) : (
                 <Card>
                   <CardContent className="py-12 text-center">
