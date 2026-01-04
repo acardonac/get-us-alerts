@@ -835,7 +835,6 @@ export default function Dashboard() {
     setSelectedRegion(filters.region || null);
     setSelectedCategory(filters.category || "all");
     setAppliedFilters(newFilters);
-    document.getElementById("sources-section")?.scrollIntoView({ behavior: "smooth" });
   };
 
   const lastRefreshed = sourcesQuery.data?.reduce((latest, source) => {
