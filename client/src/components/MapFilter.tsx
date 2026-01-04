@@ -4,7 +4,9 @@ import {
   Geographies,
   Geography,
   ZoomableGroup,
+  Marker,
 } from "react-simple-maps";
+import { geoCentroid } from "d3-geo";
 import { regions, type Region } from "@shared/regions";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -63,12 +65,14 @@ interface MapFilterProps {
   selectedRegion: string | null;
   onRegionClick: (regionId: string) => void;
   onClearRegion: () => void;
+  alertCounts?: Record<string, number>;
 }
 
 function MapFilterComponent({
   selectedRegion,
   onRegionClick,
   onClearRegion,
+  alertCounts = {},
 }: MapFilterProps) {
   const [zoom, setZoom] = useState(1);
   const [center, setCenter] = useState<[number, number]>([-96, 38]);
@@ -191,31 +195,71 @@ function MapFilterComponent({
                     }}
                   >
                     <Geographies geography={USA_TOPO_JSON}>
-                      {({ geographies }) =>
-                        geographies.map((geo) => {
-                          const geoId = geo.id as string;
-                          const abbr = stateIdToAbbr[geoId];
-                          const region = regions.find((r) => r.id === abbr);
+                      {({ geographies }) => (
+                        <>
+                          {geographies.map((geo) => {
+                            const geoId = geo.id as string;
+                            const abbr = stateIdToAbbr[geoId];
+                            const region = regions.find((r) => r.id === abbr);
 
-                          if (!region) return null;
+                            if (!region) return null;
 
-                          return (
-                            <Tooltip key={geo.rsmKey}>
-                              <TooltipTrigger asChild>
-                                <Geography
-                                  geography={geo}
-                                  style={getStateStyle(geoId)}
-                                  onClick={() => onRegionClick(abbr)}
-                                  data-testid={`map-state-${abbr}`}
+                            return (
+                              <Tooltip key={geo.rsmKey}>
+                                <TooltipTrigger asChild>
+                                  <Geography
+                                    geography={geo}
+                                    style={getStateStyle(geoId)}
+                                    onClick={() => onRegionClick(abbr)}
+                                    data-testid={`map-state-${abbr}`}
+                                  />
+                                </TooltipTrigger>
+                                <TooltipContent>
+                                  <p>{region.name}{alertCounts[abbr] ? ` (${alertCounts[abbr]} alerts)` : ""}</p>
+                                </TooltipContent>
+                              </Tooltip>
+                            );
+                          })}
+                          {geographies.map((geo) => {
+                            const geoId = geo.id as string;
+                            const abbr = stateIdToAbbr[geoId];
+                            const count = alertCounts[abbr];
+                            
+                            if (!count || count === 0) return null;
+                            
+                            const centroid = geoCentroid(geo);
+                            
+                            return (
+                              <Marker
+                                key={`marker-${geoId}`}
+                                coordinates={centroid}
+                                onClick={() => onRegionClick(abbr)}
+                              >
+                                <circle
+                                  r={Math.min(8 + Math.log10(count) * 3, 14)}
+                                  fill="hsl(var(--destructive))"
+                                  stroke="hsl(var(--background))"
+                                  strokeWidth={1}
                                 />
-                              </TooltipTrigger>
-                              <TooltipContent>
-                                <p>{region.name}</p>
-                              </TooltipContent>
-                            </Tooltip>
-                          );
-                        })
-                      }
+                                <text
+                                  textAnchor="middle"
+                                  y={4}
+                                  style={{
+                                    fontFamily: "system-ui",
+                                    fontSize: count > 99 ? "8px" : "10px",
+                                    fontWeight: "bold",
+                                    fill: "hsl(var(--destructive-foreground))",
+                                    pointerEvents: "none",
+                                  }}
+                                  data-testid={`text-alert-count-${abbr}`}
+                                >
+                                  {count > 999 ? "999+" : count}
+                                </text>
+                              </Marker>
+                            );
+                          })}
+                        </>
+                      )}
                     </Geographies>
                   </ZoomableGroup>
                 </ComposableMap>
@@ -245,18 +289,28 @@ function MapFilterComponent({
                             }}
                             data-testid={`map-territory-${territory.id}`}
                           >
-                            <svg width="32" height="24" viewBox="0 0 32 24">
-                              <rect
-                                x="2"
-                                y="2"
-                                width="28"
-                                height="20"
-                                rx="2"
-                                fill="transparent"
-                                stroke="hsl(var(--foreground) / 0.3)"
-                                strokeWidth="1"
-                              />
-                            </svg>
+                            <div className="relative">
+                              <svg width="32" height="24" viewBox="0 0 32 24">
+                                <rect
+                                  x="2"
+                                  y="2"
+                                  width="28"
+                                  height="20"
+                                  rx="2"
+                                  fill="transparent"
+                                  stroke="hsl(var(--foreground) / 0.3)"
+                                  strokeWidth="1"
+                                />
+                              </svg>
+                              {alertCounts[territory.id] > 0 && (
+                                <span 
+                                  className="absolute -top-1 -right-1 bg-destructive text-destructive-foreground text-xs font-bold rounded-full min-w-[16px] h-4 flex items-center justify-center px-1"
+                                  data-testid={`badge-alert-count-${territory.id}`}
+                                >
+                                  {alertCounts[territory.id] > 99 ? "99+" : alertCounts[territory.id]}
+                                </span>
+                              )}
+                            </div>
                             <span 
                               className="text-xs font-medium mt-0.5"
                               style={{
@@ -268,7 +322,7 @@ function MapFilterComponent({
                           </button>
                         </TooltipTrigger>
                         <TooltipContent>
-                          <p>{territory.name}</p>
+                          <p>{territory.name}{alertCounts[territory.id] ? ` (${alertCounts[territory.id]} alerts)` : ""}</p>
                         </TooltipContent>
                       </Tooltip>
                     );
@@ -287,8 +341,18 @@ function MapFilterComponent({
                     size="sm"
                     onClick={() => onRegionClick(territory.id)}
                     data-testid={`button-territory-${territory.id}`}
+                    className="relative"
                   >
                     {territory.name}
+                    {alertCounts[territory.id] > 0 && (
+                      <Badge 
+                        variant="destructive" 
+                        className="ml-1.5 text-xs px-1.5 py-0"
+                        data-testid={`badge-alert-count-${territory.id}`}
+                      >
+                        {alertCounts[territory.id] > 99 ? "99+" : alertCounts[territory.id]}
+                      </Badge>
+                    )}
                   </Button>
                 ))}
               </div>

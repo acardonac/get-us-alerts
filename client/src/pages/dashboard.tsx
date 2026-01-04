@@ -28,6 +28,7 @@ import {
 } from "lucide-react";
 import { formatDistanceToNow, format } from "date-fns";
 import { MapFilter } from "@/components/MapFilter";
+import { regions } from "@shared/regions";
 import { 
   GiAirplaneDeparture, 
   GiIsland 
@@ -484,6 +485,29 @@ export default function Dashboard() {
     refetchInterval: 30000,
   });
 
+  const allItemsQuery = useQuery<NormalizedItem[]>({
+    queryKey: ["/api/items", "all-for-counts"],
+    queryFn: async () => {
+      const res = await fetch("/api/items");
+      if (!res.ok) throw new Error("Failed to fetch items");
+      return res.json();
+    },
+    refetchInterval: 60000,
+  });
+
+  const alertCounts = allItemsQuery.data
+    ? regions.reduce((acc, region) => {
+        const count = allItemsQuery.data!.filter((item) => {
+          const searchText = `${item.title} ${item.summary || ""} ${(item.tags || []).join(" ")}`.toLowerCase();
+          return region.filterTokens.some((token) => searchText.includes(token.toLowerCase()));
+        }).length;
+        if (count > 0) {
+          acc[region.id] = count;
+        }
+        return acc;
+      }, {} as Record<string, number>)
+    : {};
+
   const refreshMutation = useMutation({
     mutationFn: async (params: { sourceId?: string; force?: boolean }) => {
       return apiRequest("POST", "/api/refresh", params);
@@ -602,6 +626,7 @@ export default function Dashboard() {
         selectedRegion={selectedRegion}
         onRegionClick={handleRegionClick}
         onClearRegion={handleClearRegion}
+        alertCounts={alertCounts}
       />
 
       <main className="max-w-7xl mx-auto px-4 lg:px-8 py-8 space-y-8" id="sources-section">
