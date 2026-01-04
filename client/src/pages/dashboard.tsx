@@ -55,6 +55,8 @@ import {
 import { 
   WiHurricane 
 } from "react-icons/wi";
+import logoImage from "@assets/getusalerts-logo_1767495575571.png";
+import heroBackground from "@assets/stock_images/american_flag_patrio_298c3d09.jpg";
 
 const alertCategories = [
   {
@@ -137,29 +139,29 @@ function HeroSection() {
   };
 
   return (
-    <section className="relative overflow-hidden bg-gradient-to-br from-primary/5 via-background to-accent/10 border-b">
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-primary/10 via-transparent to-transparent" />
+    <section className="relative overflow-hidden border-b">
+      <div 
+        className="absolute inset-0 bg-cover bg-center"
+        style={{ backgroundImage: `url(${heroBackground})` }}
+      />
+      <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/70 to-black/50" />
       <div className="max-w-7xl mx-auto px-4 lg:px-8 py-16 lg:py-24 relative">
         <div className="max-w-3xl">
           <div className="flex items-center gap-2 mb-4">
-            <div className="p-2 bg-primary/10 rounded-md">
-              <Shield className="w-6 h-6 text-primary" />
-            </div>
-            <Badge variant="secondary" className="text-xs">Real-time Monitoring</Badge>
+            <Badge variant="outline" className="text-xs text-white/90 border-white/30 bg-white/10">Real-time Monitoring</Badge>
           </div>
-          <h1 className="text-3xl lg:text-4xl font-bold tracking-tight mb-4" data-testid="text-hero-title">
-            Get US Alerts
+          <h1 className="text-3xl lg:text-4xl font-bold tracking-tight mb-4 text-white" data-testid="text-hero-title">
+            Stay Informed with Official Alerts & Preparedness Advice
           </h1>
-          <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
-            Stay informed with real-time monitoring of public safety indicators across the United States, Puerto Rico, and the US Virgin Islands. 
-            Track airspace restrictions, weather alerts, travel advisories, and international safety notices from official government sources.
+          <p className="text-lg text-white/80 mb-6 leading-relaxed">
+            Get reliable public safety alerts and practical preparedness tips for your area. See real-time updates from trusted official sources, all in one place.
           </p>
           <div className="flex flex-wrap gap-4 items-center">
             <Button onClick={scrollToSources} data-testid="button-hero-explore">
               Explore Sources
               <ArrowDown className="w-4 h-4 ml-2" />
             </Button>
-            <p className="text-sm text-muted-foreground">
+            <p className="text-sm text-white/70">
               Aggregating data from 8 official sources
             </p>
           </div>
@@ -725,9 +727,12 @@ export default function Dashboard() {
                 </SheetTrigger>
                 <SheetContent side="left" className="w-[280px]">
                   <SheetHeader>
-                    <SheetTitle className="flex items-center gap-2">
-                      <Shield className="w-5 h-5 text-primary" />
-                      Get US Alerts
+                    <SheetTitle>
+                      <img 
+                        src={logoImage} 
+                        alt="Get US Alerts" 
+                        className="h-8 w-auto" 
+                      />
                     </SheetTitle>
                   </SheetHeader>
                   <nav className="mt-6 flex flex-col gap-2">
@@ -753,17 +758,14 @@ export default function Dashboard() {
                   </nav>
                 </SheetContent>
               </Sheet>
-              <div className="p-2 bg-primary/10 rounded-md">
-                <Shield className="w-6 h-6 text-primary" />
-              </div>
-              <div>
-                <h1 className="text-xl font-semibold tracking-tight" data-testid="text-dashboard-title">
-                  Get US Alerts
-                </h1>
-                <p className="text-xs text-muted-foreground">
-                  Monitoring public safety indicators
-                </p>
-              </div>
+              <Link href="/">
+                <img 
+                  src={logoImage} 
+                  alt="Get US Alerts" 
+                  className="h-10 w-auto" 
+                  data-testid="img-logo"
+                />
+              </Link>
             </div>
             <div className="flex items-center gap-3 flex-wrap">
               {lastRefreshed && lastRefreshed.getTime() > 0 && (
