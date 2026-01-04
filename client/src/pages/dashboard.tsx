@@ -31,7 +31,8 @@ import { MapFilter } from "@/components/MapFilter";
 import { regions } from "@shared/regions";
 import { 
   GiAirplaneDeparture, 
-  GiIsland 
+  GiIsland,
+  GiEagleEmblem
 } from "react-icons/gi";
 import { 
   MdTravelExplore, 
@@ -1055,7 +1056,7 @@ export default function Dashboard() {
                         onClick={() => applyQuickFilter({ region: "VI" })}
                         data-testid="button-quick-vi"
                       >
-                        <GiIsland className="w-4 h-4 mr-1.5 text-teal-500" />
+                        <GiEagleEmblem className="w-4 h-4 mr-1.5 text-teal-500" />
                         US Virgin Islands
                       </Button>
                       <Button
