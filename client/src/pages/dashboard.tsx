@@ -1078,10 +1078,13 @@ export default function Dashboard() {
       </main>
 
       <footer className="border-t mt-12">
-        <div className="max-w-7xl mx-auto px-4 lg:px-8 py-6">
+        <div className="max-w-7xl mx-auto px-4 lg:px-8 py-6 space-y-2">
           <p className="text-xs text-muted-foreground text-center">
             Get US Alerts - Real-time monitoring of public safety indicators.
             Data sourced from FAA, NWS, State Department, and international advisories.
+          </p>
+          <p className="text-xs text-muted-foreground text-center">
+            Get US Alerts is an independent informational service and is not an official government website. Always follow instructions from local, state, or federal authorities.
           </p>
         </div>
       </footer>
