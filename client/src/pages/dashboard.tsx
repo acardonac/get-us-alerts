@@ -180,10 +180,10 @@ function AlertCategoryCard({
 
 function AlertCategoriesSection({
   onCategoryClick,
-  activeFilter,
+  activeCategory,
 }: {
-  onCategoryClick: (filterQuery: string) => void;
-  activeFilter: string;
+  onCategoryClick: (filterQuery: string, categoryId: string) => void;
+  activeCategory: string;
 }) {
   return (
     <section className="py-12 bg-muted/30">
@@ -199,8 +199,8 @@ function AlertCategoriesSection({
             <AlertCategoryCard 
               key={category.id} 
               category={category}
-              onClick={() => onCategoryClick(category.filterQuery)}
-              isActive={activeFilter === category.filterQuery}
+              onClick={() => onCategoryClick(category.filterQuery, category.id)}
+              isActive={activeCategory === category.id}
             />
           ))}
         </div>
@@ -448,11 +448,18 @@ export default function Dashboard() {
   const [selectedSource, setSelectedSource] = useState<string>("all");
   const [searchQuery, setSearchQuery] = useState<string>("");
   const [selectedRegion, setSelectedRegion] = useState<string | null>(null);
+  const [selectedCategory, setSelectedCategory] = useState<string>("all");
   const [appliedFilters, setAppliedFilters] = useState<{
     sourceId: string;
     q: string;
     region: string | null;
-  }>({ sourceId: "all", q: "", region: null });
+    category: string;
+  }>({ sourceId: "all", q: "", region: null, category: "all" });
+
+  const hasActiveFilters = appliedFilters.sourceId !== "all" || 
+    appliedFilters.q !== "" || 
+    appliedFilters.region !== null || 
+    appliedFilters.category !== "all";
 
   const sourcesQuery = useQuery<SourceStatus[]>({
     queryKey: ["/api/sources"],
@@ -565,6 +572,7 @@ export default function Dashboard() {
       sourceId: selectedSource,
       q: searchQuery,
       region: selectedRegion,
+      category: selectedCategory,
     });
   };
 
@@ -574,16 +582,18 @@ export default function Dashboard() {
     }
   };
 
-  const handleCategoryClick = (filterQuery: string) => {
-    if (appliedFilters.q === filterQuery) {
+  const handleCategoryClick = (filterQuery: string, categoryId: string) => {
+    if (appliedFilters.category === categoryId) {
       setSearchQuery("");
       setSelectedRegion(null);
-      setAppliedFilters({ sourceId: "all", q: "", region: null });
+      setSelectedCategory("all");
+      setAppliedFilters({ sourceId: "all", q: "", region: null, category: "all" });
     } else {
       setSearchQuery(filterQuery);
       setSelectedSource("all");
       setSelectedRegion(null);
-      setAppliedFilters({ sourceId: "all", q: filterQuery, region: null });
+      setSelectedCategory(categoryId);
+      setAppliedFilters({ sourceId: "all", q: filterQuery, region: null, category: categoryId });
     }
     document.getElementById("sources-section")?.scrollIntoView({ behavior: "smooth" });
   };
@@ -653,7 +663,7 @@ export default function Dashboard() {
       <HeroSection />
       <AlertCategoriesSection 
         onCategoryClick={handleCategoryClick}
-        activeFilter={appliedFilters.q}
+        activeCategory={appliedFilters.category}
       />
 
       <MapFilter
@@ -705,8 +715,61 @@ export default function Dashboard() {
           </div>
           <Card>
             <CardContent className="p-4">
-              <div className="flex flex-col sm:flex-row gap-4">
-                <div className="flex-1">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div>
+                  <label className="text-xs text-muted-foreground mb-1.5 block">Alert Type</label>
+                  <Select
+                    value={selectedCategory}
+                    onValueChange={(val) => {
+                      setSelectedCategory(val);
+                      if (val !== "all") {
+                        const cat = alertCategories.find(c => c.id === val);
+                        if (cat) setSearchQuery(cat.filterQuery);
+                      } else {
+                        setSearchQuery("");
+                      }
+                    }}
+                  >
+                    <SelectTrigger data-testid="select-category-filter">
+                      <SelectValue placeholder="All Types" />
+                    </SelectTrigger>
+                    <SelectContent>
+                      <SelectItem value="all">All Types</SelectItem>
+                      {alertCategories.map((cat) => {
+                        const Icon = cat.icon;
+                        return (
+                          <SelectItem key={cat.id} value={cat.id}>
+                            <span className="flex items-center gap-2">
+                              <Icon className={`w-4 h-4 ${cat.color}`} />
+                              {cat.title}
+                            </span>
+                          </SelectItem>
+                        );
+                      })}
+                    </SelectContent>
+                  </Select>
+                </div>
+                <div>
+                  <label className="text-xs text-muted-foreground mb-1.5 block">State / Territory</label>
+                  <Select
+                    value={selectedRegion || "all"}
+                    onValueChange={(val) => setSelectedRegion(val === "all" ? null : val)}
+                  >
+                    <SelectTrigger data-testid="select-region-filter">
+                      <SelectValue placeholder="All Regions" />
+                    </SelectTrigger>
+                    <SelectContent>
+                      <SelectItem value="all">All Regions</SelectItem>
+                      {regions.map((region) => (
+                        <SelectItem key={region.id} value={region.id}>
+                          {region.name} ({region.id})
+                        </SelectItem>
+                      ))}
+                    </SelectContent>
+                  </Select>
+                </div>
+                <div>
+                  <label className="text-xs text-muted-foreground mb-1.5 block">Data Source</label>
                   <Select
                     value={selectedSource}
                     onValueChange={setSelectedSource}
@@ -724,100 +787,149 @@ export default function Dashboard() {
                     </SelectContent>
                   </Select>
                 </div>
-                <div className="flex-1 relative">
-                  <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground pointer-events-none" />
-                  <Input
-                    type="search"
-                    placeholder="Search by keyword (e.g., airspace, TFR, weather)"
-                    value={searchQuery}
-                    onChange={(e) => setSearchQuery(e.target.value)}
-                    onKeyDown={handleKeyDown}
-                    className="pl-9"
-                    data-testid="input-search"
-                  />
+                <div>
+                  <label className="text-xs text-muted-foreground mb-1.5 block">Search</label>
+                  <div className="relative">
+                    <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground pointer-events-none" />
+                    <Input
+                      type="search"
+                      placeholder="Keyword search..."
+                      value={searchQuery}
+                      onChange={(e) => setSearchQuery(e.target.value)}
+                      onKeyDown={handleKeyDown}
+                      className="pl-9"
+                      data-testid="input-search"
+                    />
+                  </div>
                 </div>
+              </div>
+              <div className="flex items-center justify-between mt-4 gap-4 flex-wrap">
                 <Button
-                  variant="secondary"
+                  variant="default"
                   onClick={handleApplyFilters}
                   data-testid="button-apply-filters"
                 >
-                  Apply
+                  Apply Filters
                 </Button>
+                {hasActiveFilters && (
+                  <div className="flex items-center gap-2 flex-wrap">
+                    <span className="text-xs text-muted-foreground">Active:</span>
+                    {appliedFilters.category !== "all" && (
+                      <Badge
+                        variant="secondary"
+                        className="text-xs cursor-pointer"
+                        onClick={() => {
+                          setSelectedCategory("all");
+                          setSearchQuery("");
+                          setAppliedFilters((prev) => ({ ...prev, category: "all", q: "" }));
+                        }}
+                        data-testid="chip-filter-category"
+                      >
+                        {alertCategories.find(c => c.id === appliedFilters.category)?.title || appliedFilters.category}
+                        <span className="ml-1">&times;</span>
+                      </Badge>
+                    )}
+                    {appliedFilters.region && (
+                      <Badge
+                        variant="secondary"
+                        className="text-xs cursor-pointer"
+                        onClick={() => {
+                          setSelectedRegion(null);
+                          setAppliedFilters((prev) => ({ ...prev, region: null }));
+                        }}
+                        data-testid="chip-filter-region"
+                      >
+                        {regions.find(r => r.id === appliedFilters.region)?.name || appliedFilters.region}
+                        <span className="ml-1">&times;</span>
+                      </Badge>
+                    )}
+                    {appliedFilters.sourceId !== "all" && (
+                      <Badge
+                        variant="secondary"
+                        className="text-xs cursor-pointer"
+                        onClick={() => {
+                          setSelectedSource("all");
+                          setAppliedFilters((prev) => ({ ...prev, sourceId: "all" }));
+                        }}
+                        data-testid="chip-filter-source"
+                      >
+                        {sourcesQuery.data?.find((s) => s.id === appliedFilters.sourceId)?.label || appliedFilters.sourceId}
+                        <span className="ml-1">&times;</span>
+                      </Badge>
+                    )}
+                    {appliedFilters.q && appliedFilters.category === "all" && (
+                      <Badge
+                        variant="secondary"
+                        className="text-xs cursor-pointer"
+                        onClick={() => {
+                          setSearchQuery("");
+                          setAppliedFilters((prev) => ({ ...prev, q: "" }));
+                        }}
+                        data-testid="chip-filter-search"
+                      >
+                        Search: "{appliedFilters.q}"
+                        <span className="ml-1">&times;</span>
+                      </Badge>
+                    )}
+                  </div>
+                )}
               </div>
-              {(appliedFilters.sourceId !== "all" || appliedFilters.q) && (
-                <div className="flex items-center gap-2 mt-4 flex-wrap">
-                  <span className="text-xs text-muted-foreground">Active filters:</span>
-                  {appliedFilters.sourceId !== "all" && (
-                    <Badge
-                      variant="secondary"
-                      className="text-xs cursor-pointer"
-                      onClick={() => {
-                        setSelectedSource("all");
-                        setAppliedFilters((prev) => ({ ...prev, sourceId: "all" }));
-                      }}
-                      data-testid="chip-filter-source"
-                    >
-                      Source: {sourcesQuery.data?.find((s) => s.id === appliedFilters.sourceId)?.label || appliedFilters.sourceId}
-                      <span className="ml-1">&times;</span>
-                    </Badge>
-                  )}
-                  {appliedFilters.q && (
-                    <Badge
-                      variant="secondary"
-                      className="text-xs cursor-pointer"
-                      onClick={() => {
-                        setSearchQuery("");
-                        setAppliedFilters((prev) => ({ ...prev, q: "" }));
-                      }}
-                      data-testid="chip-filter-search"
-                    >
-                      Search: "{appliedFilters.q}"
-                      <span className="ml-1">&times;</span>
-                    </Badge>
-                  )}
-                </div>
-              )}
             </CardContent>
           </Card>
         </section>
 
-        <section className="space-y-4">
-          <div className="flex items-center justify-between gap-2 flex-wrap">
-            <h2 className="text-lg font-medium">Items Feed</h2>
-            {itemsQuery.data && (
-              <span className="text-sm text-muted-foreground" data-testid="text-items-count">
-                {itemsQuery.data.length} item{itemsQuery.data.length !== 1 ? "s" : ""}
-              </span>
-            )}
-          </div>
-          <div className="max-w-4xl space-y-4">
-            {itemsQuery.isLoading ? (
-              <>
-                <ItemCardSkeleton />
-                <ItemCardSkeleton />
-                <ItemCardSkeleton />
-              </>
-            ) : itemsQuery.data?.length ? (
-              itemsQuery.data.map((item) => (
-                <ItemCard key={item.id} item={item} />
-              ))
-            ) : (
-              <Card>
-                <CardContent className="py-12 text-center">
-                  <div className="text-muted-foreground space-y-2">
-                    <Search className="w-10 h-10 mx-auto opacity-50" />
-                    <p className="text-sm">No items found</p>
-                    <p className="text-xs">
-                      {appliedFilters.q || appliedFilters.sourceId !== "all"
-                        ? "Try adjusting your filters"
-                        : "Items will appear after sources are fetched"}
-                    </p>
-                  </div>
-                </CardContent>
-              </Card>
-            )}
-          </div>
-        </section>
+        {hasActiveFilters ? (
+          <section className="space-y-4">
+            <div className="flex items-center justify-between gap-2 flex-wrap">
+              <h2 className="text-lg font-medium">Items Feed</h2>
+              {itemsQuery.data && (
+                <span className="text-sm text-muted-foreground" data-testid="text-items-count">
+                  {itemsQuery.data.length} item{itemsQuery.data.length !== 1 ? "s" : ""}
+                </span>
+              )}
+            </div>
+            <div className="max-w-4xl space-y-4">
+              {itemsQuery.isLoading ? (
+                <>
+                  <ItemCardSkeleton />
+                  <ItemCardSkeleton />
+                  <ItemCardSkeleton />
+                </>
+              ) : itemsQuery.data?.length ? (
+                itemsQuery.data.map((item) => (
+                  <ItemCard key={item.id} item={item} />
+                ))
+              ) : (
+                <Card>
+                  <CardContent className="py-12 text-center">
+                    <div className="text-muted-foreground space-y-2">
+                      <Search className="w-10 h-10 mx-auto opacity-50" />
+                      <p className="text-sm">No items found</p>
+                      <p className="text-xs">Try adjusting your filters</p>
+                    </div>
+                  </CardContent>
+                </Card>
+              )}
+            </div>
+          </section>
+        ) : (
+          <section className="space-y-4">
+            <div className="flex items-center gap-2">
+              <h2 className="text-lg font-medium">Items Feed</h2>
+            </div>
+            <Card>
+              <CardContent className="py-12 text-center">
+                <div className="text-muted-foreground space-y-2">
+                  <Filter className="w-10 h-10 mx-auto opacity-50" />
+                  <p className="text-sm">Select a filter to view alerts</p>
+                  <p className="text-xs">
+                    Choose an alert type, state/territory, source, or enter a search term above
+                  </p>
+                </div>
+              </CardContent>
+            </Card>
+          </section>
+        )}
       </main>
 
       <footer className="border-t mt-12">
