@@ -672,6 +672,29 @@ export default function Dashboard() {
     setAppliedFilters((prev) => ({ ...prev, region: null }));
   };
 
+  const handleClearAllFilters = () => {
+    setSearchQuery("");
+    setSelectedSource("all");
+    setSelectedRegion(null);
+    setSelectedCategory("all");
+    setAppliedFilters({ sourceId: "all", q: "", region: null, category: "all" });
+  };
+
+  const applyQuickFilter = (filters: { category?: string; q?: string; region?: string }) => {
+    const newFilters = {
+      sourceId: "all",
+      q: filters.q || "",
+      region: filters.region || null,
+      category: filters.category || "all",
+    };
+    setSearchQuery(filters.q || "");
+    setSelectedSource("all");
+    setSelectedRegion(filters.region || null);
+    setSelectedCategory(filters.category || "all");
+    setAppliedFilters(newFilters);
+    document.getElementById("sources-section")?.scrollIntoView({ behavior: "smooth" });
+  };
+
   const lastRefreshed = sourcesQuery.data?.reduce((latest, source) => {
     if (!source.lastFetchedAt) return latest;
     const date = new Date(source.lastFetchedAt);
@@ -960,10 +983,21 @@ export default function Dashboard() {
               ) : (
                 <Card>
                   <CardContent className="py-12 text-center">
-                    <div className="text-muted-foreground space-y-2">
-                      <Search className="w-10 h-10 mx-auto opacity-50" />
-                      <p className="text-sm">No items found</p>
-                      <p className="text-xs">Try adjusting your filters</p>
+                    <div className="space-y-4">
+                      <Search className="w-10 h-10 mx-auto text-muted-foreground opacity-50" />
+                      <div className="space-y-1">
+                        <p className="text-sm font-medium">No alerts match your filters</p>
+                        <p className="text-xs text-muted-foreground">
+                          Try broadening your selection or clearing one of the filters.
+                        </p>
+                      </div>
+                      <Button
+                        variant="outline"
+                        onClick={handleClearAllFilters}
+                        data-testid="button-clear-filters"
+                      >
+                        Clear Filters
+                      </Button>
                     </div>
                   </CardContent>
                 </Card>
@@ -976,13 +1010,65 @@ export default function Dashboard() {
               <h2 className="text-lg font-medium">Items Feed</h2>
             </div>
             <Card>
-              <CardContent className="py-12 text-center">
-                <div className="text-muted-foreground space-y-2">
-                  <Filter className="w-10 h-10 mx-auto opacity-50" />
-                  <p className="text-sm">Select a filter to view alerts</p>
-                  <p className="text-xs">
-                    Choose an alert type, state/territory, source, or enter a search term above
-                  </p>
+              <CardContent className="py-10">
+                <div className="max-w-md mx-auto text-center space-y-6">
+                  <div className="space-y-2">
+                    <Filter className="w-10 h-10 mx-auto text-muted-foreground opacity-50" />
+                    <h3 className="text-base font-medium">Choose a filter to view alerts</h3>
+                    <p className="text-sm text-muted-foreground">
+                      Select an alert type, state/territory, data source, or search term to begin.
+                    </p>
+                  </div>
+                  <div className="space-y-3">
+                    <p className="text-xs text-muted-foreground uppercase tracking-wide">Try one of these</p>
+                    <div className="flex flex-wrap justify-center gap-2">
+                      <Button
+                        variant="outline"
+                        size="sm"
+                        onClick={() => applyQuickFilter({ category: "weather", q: "weather" })}
+                        data-testid="button-quick-weather"
+                      >
+                        <WiHurricane className="w-4 h-4 mr-1.5 text-amber-500" />
+                        Weather Alerts (US)
+                      </Button>
+                      <Button
+                        variant="outline"
+                        size="sm"
+                        onClick={() => applyQuickFilter({ category: "airspace", q: "TFR" })}
+                        data-testid="button-quick-airspace"
+                      >
+                        <GiAirplaneDeparture className="w-4 h-4 mr-1.5 text-blue-500" />
+                        Airspace Restrictions
+                      </Button>
+                      <Button
+                        variant="outline"
+                        size="sm"
+                        onClick={() => applyQuickFilter({ region: "PR" })}
+                        data-testid="button-quick-pr"
+                      >
+                        <GiIsland className="w-4 h-4 mr-1.5 text-teal-500" />
+                        Puerto Rico
+                      </Button>
+                      <Button
+                        variant="outline"
+                        size="sm"
+                        onClick={() => applyQuickFilter({ region: "VI" })}
+                        data-testid="button-quick-vi"
+                      >
+                        <GiIsland className="w-4 h-4 mr-1.5 text-teal-500" />
+                        US Virgin Islands
+                      </Button>
+                      <Button
+                        variant="outline"
+                        size="sm"
+                        onClick={() => applyQuickFilter({ q: "travel advisory" })}
+                        data-testid="button-quick-travel"
+                      >
+                        <MdTravelExplore className="w-4 h-4 mr-1.5 text-green-500" />
+                        Travel Advisory
+                      </Button>
+                    </div>
+                  </div>
                 </div>
               </CardContent>
             </Card>
