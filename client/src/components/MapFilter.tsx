@@ -33,24 +33,7 @@ const stateIdToAbbr: Record<string, string> = {
   "56": "WY", "72": "PR", "78": "VI",
 };
 
-const hoverColors = [
-  "hsl(220, 70%, 55%)",
-  "hsl(160, 60%, 45%)",
-  "hsl(280, 55%, 55%)",
-  "hsl(35, 80%, 50%)",
-  "hsl(340, 65%, 55%)",
-  "hsl(190, 70%, 45%)",
-  "hsl(95, 55%, 45%)",
-  "hsl(15, 75%, 55%)",
-];
-
-const getHoverColor = (abbr: string): string => {
-  let hash = 0;
-  for (let i = 0; i < abbr.length; i++) {
-    hash = abbr.charCodeAt(i) + ((hash << 5) - hash);
-  }
-  return hoverColors[Math.abs(hash) % hoverColors.length];
-};
+const HOVER_COLOR = "hsl(var(--foreground) / 0.2)";
 
 const territoryMarkers = [
   { id: "PR", name: "Puerto Rico", coordinates: [-66.5, 18.2] as [number, number] },
@@ -101,7 +84,6 @@ function MapFilterComponent({
   const getStateStyle = (geoId: string) => {
     const abbr = stateIdToAbbr[geoId];
     const isSelected = selectedRegion === abbr;
-    const hoverColor = getHoverColor(abbr);
     
     const getFillColor = () => {
       if (isSelected) return "hsl(var(--primary))";
@@ -119,7 +101,7 @@ function MapFilterComponent({
       hover: {
         fill: isSelected
           ? "hsl(var(--primary))"
-          : hoverColor,
+          : HOVER_COLOR,
         stroke: "hsl(var(--foreground) / 0.5)",
         strokeWidth: 1.5,
         outline: "none",
@@ -346,7 +328,6 @@ function MapFilterComponent({
                 <div className="absolute bottom-2 right-2 flex gap-1">
                   {territoryMarkers.filter(t => t.id === "PR" || t.id === "VI").map((territory) => {
                     const isSelected = selectedRegion === territory.id;
-                    const hoverColor = getHoverColor(territory.id);
                     const terrCategories = getAllCategoryIds(territory.id);
                     return (
                       <Tooltip key={territory.id}>
@@ -359,7 +340,7 @@ function MapFilterComponent({
                             }}
                             onMouseEnter={(e) => {
                               if (!isSelected) {
-                                e.currentTarget.style.backgroundColor = hoverColor;
+                                e.currentTarget.style.backgroundColor = HOVER_COLOR;
                               }
                             }}
                             onMouseLeave={(e) => {
