@@ -1,9 +1,16 @@
 import { Link } from "wouter";
-import { ArrowLeft, ExternalLink, AlertTriangle, Plane, Globe, Zap, ClipboardList } from "lucide-react";
+import { Menu, ExternalLink, AlertTriangle, Plane, Globe, Zap, ClipboardList } from "lucide-react";
 import { WiHurricane } from "react-icons/wi";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
+import {
+  Sheet,
+  SheetContent,
+  SheetHeader,
+  SheetTitle,
+  SheetTrigger,
+} from "@/components/ui/sheet";
 import logoImage from "@assets/getusalerts-logo_1767495575571.png";
 
 interface ResourceCardProps {
@@ -63,18 +70,60 @@ export default function PreparednessTools() {
         <div className="max-w-5xl mx-auto px-4 lg:px-8 py-4">
           <div className="flex items-center justify-between gap-4">
             <Link href="/">
-              <Button variant="ghost" size="sm" data-testid="button-back-dashboard">
-                <ArrowLeft className="w-4 h-4 mr-2" />
-                Back
-              </Button>
-            </Link>
-            <Link href="/">
               <img 
                 src={logoImage} 
                 alt="Get US Alerts" 
                 className="h-20 w-auto" 
               />
             </Link>
+            <Sheet>
+              <SheetTrigger asChild>
+                <Button variant="ghost" size="icon" data-testid="button-nav-menu">
+                  <Menu className="w-5 h-5" />
+                </Button>
+              </SheetTrigger>
+              <SheetContent side="right" className="w-[280px]">
+                <SheetHeader>
+                  <SheetTitle>
+                    <img 
+                      src={logoImage} 
+                      alt="Get US Alerts" 
+                      className="h-12 w-auto" 
+                    />
+                  </SheetTitle>
+                </SheetHeader>
+                <nav className="mt-6 flex flex-col gap-2">
+                  <Link href="/" className="flex items-center gap-2 px-3 py-2 text-sm rounded-md hover-elevate" data-testid="nav-link-home">
+                    Home
+                  </Link>
+                  <Link href="/preparedness-tools" className="flex items-center gap-2 px-3 py-2 text-sm rounded-md hover-elevate" data-testid="nav-link-preparedness">
+                    Preparedness Tools
+                  </Link>
+                  <Link href="/sms-alerts" className="flex items-center gap-2 px-3 py-2 text-sm rounded-md hover-elevate" data-testid="nav-link-sms">
+                    SMS Alerts
+                  </Link>
+                  <Link href="/about" className="flex items-center gap-2 px-3 py-2 text-sm rounded-md hover-elevate" data-testid="nav-link-about">
+                    About
+                  </Link>
+                  <Link href="/ai-transparency" className="flex items-center gap-2 px-3 py-2 text-sm rounded-md hover-elevate" data-testid="nav-link-ai-transparency">
+                    AI Transparency
+                  </Link>
+                  <Link href="/faqs" className="flex items-center gap-2 px-3 py-2 text-sm rounded-md hover-elevate" data-testid="nav-link-faqs">
+                    FAQs
+                  </Link>
+                  <div className="border-t my-2" />
+                  <Link href="/terms" className="flex items-center gap-2 px-3 py-2 text-sm text-muted-foreground rounded-md hover-elevate" data-testid="nav-link-terms">
+                    Terms of Use
+                  </Link>
+                  <Link href="/privacy" className="flex items-center gap-2 px-3 py-2 text-sm text-muted-foreground rounded-md hover-elevate" data-testid="nav-link-privacy">
+                    Privacy Policy
+                  </Link>
+                  <Link href="/disclaimer" className="flex items-center gap-2 px-3 py-2 text-sm text-muted-foreground rounded-md hover-elevate" data-testid="nav-link-disclaimer">
+                    Disclaimer
+                  </Link>
+                </nav>
+              </SheetContent>
+            </Sheet>
           </div>
         </div>
       </header>

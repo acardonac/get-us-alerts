@@ -1,6 +1,13 @@
 import { Link } from "wouter";
-import { ArrowLeft } from "lucide-react";
+import { Menu } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import {
+  Sheet,
+  SheetContent,
+  SheetHeader,
+  SheetTitle,
+  SheetTrigger,
+} from "@/components/ui/sheet";
 import logoImage from "@assets/getusalerts-logo_1767495575571.png";
 
 interface StaticPageLayoutProps {
@@ -15,12 +22,6 @@ export function StaticPageLayout({ title, children }: StaticPageLayoutProps) {
         <div className="max-w-4xl mx-auto px-4 lg:px-8 py-4">
           <div className="flex items-center justify-between gap-4">
             <Link href="/">
-              <Button variant="ghost" size="sm" data-testid="button-back-dashboard">
-                <ArrowLeft className="w-4 h-4 mr-2" />
-                Back to Dashboard
-              </Button>
-            </Link>
-            <Link href="/">
               <img 
                 src={logoImage} 
                 alt="Get US Alerts" 
@@ -28,6 +29,54 @@ export function StaticPageLayout({ title, children }: StaticPageLayoutProps) {
                 data-testid="img-logo"
               />
             </Link>
+            <Sheet>
+              <SheetTrigger asChild>
+                <Button variant="ghost" size="icon" data-testid="button-nav-menu">
+                  <Menu className="w-5 h-5" />
+                </Button>
+              </SheetTrigger>
+              <SheetContent side="right" className="w-[280px]">
+                <SheetHeader>
+                  <SheetTitle>
+                    <img 
+                      src={logoImage} 
+                      alt="Get US Alerts" 
+                      className="h-12 w-auto" 
+                    />
+                  </SheetTitle>
+                </SheetHeader>
+                <nav className="mt-6 flex flex-col gap-2">
+                  <Link href="/" className="flex items-center gap-2 px-3 py-2 text-sm rounded-md hover-elevate" data-testid="nav-link-home">
+                    Home
+                  </Link>
+                  <Link href="/preparedness-tools" className="flex items-center gap-2 px-3 py-2 text-sm rounded-md hover-elevate" data-testid="nav-link-preparedness">
+                    Preparedness Tools
+                  </Link>
+                  <Link href="/sms-alerts" className="flex items-center gap-2 px-3 py-2 text-sm rounded-md hover-elevate" data-testid="nav-link-sms">
+                    SMS Alerts
+                  </Link>
+                  <Link href="/about" className="flex items-center gap-2 px-3 py-2 text-sm rounded-md hover-elevate" data-testid="nav-link-about">
+                    About
+                  </Link>
+                  <Link href="/ai-transparency" className="flex items-center gap-2 px-3 py-2 text-sm rounded-md hover-elevate" data-testid="nav-link-ai-transparency">
+                    AI Transparency
+                  </Link>
+                  <Link href="/faqs" className="flex items-center gap-2 px-3 py-2 text-sm rounded-md hover-elevate" data-testid="nav-link-faqs">
+                    FAQs
+                  </Link>
+                  <div className="border-t my-2" />
+                  <Link href="/terms" className="flex items-center gap-2 px-3 py-2 text-sm text-muted-foreground rounded-md hover-elevate" data-testid="nav-link-terms">
+                    Terms of Use
+                  </Link>
+                  <Link href="/privacy" className="flex items-center gap-2 px-3 py-2 text-sm text-muted-foreground rounded-md hover-elevate" data-testid="nav-link-privacy">
+                    Privacy Policy
+                  </Link>
+                  <Link href="/disclaimer" className="flex items-center gap-2 px-3 py-2 text-sm text-muted-foreground rounded-md hover-elevate" data-testid="nav-link-disclaimer">
+                    Disclaimer
+                  </Link>
+                </nav>
+              </SheetContent>
+            </Sheet>
           </div>
         </div>
       </header>
