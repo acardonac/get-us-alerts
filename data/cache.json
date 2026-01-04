@@ -7,14 +7,14 @@
     "items": []
   },
   "nws-alerts-pr": {
-    "lastFetchedAt": "2026-01-04T06:36:15.379Z",
+    "lastFetchedAt": "2026-01-04T06:42:15.609Z",
     "ok": true,
     "error": null,
     "changeCount": 0,
     "items": []
   },
   "nws-alerts-vi": {
-    "lastFetchedAt": "2026-01-04T06:36:15.835Z",
+    "lastFetchedAt": "2026-01-04T06:42:16.021Z",
     "ok": true,
     "error": null,
     "changeCount": 0,
@@ -3028,10 +3028,10 @@
     ]
   },
   "nws-alerts-us": {
-    "lastFetchedAt": "2026-01-04T06:36:14.919Z",
+    "lastFetchedAt": "2026-01-04T06:42:15.120Z",
     "ok": true,
     "error": null,
-    "changeCount": 1,
+    "changeCount": 0,
     "items": [
       {
         "id": "652116f1da1612df",
