@@ -4,9 +4,7 @@ import {
   Geographies,
   Geography,
   ZoomableGroup,
-  Marker,
 } from "react-simple-maps";
-import { geoCentroid } from "d3-geo";
 import { regions, type Region } from "@shared/regions";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -84,13 +82,18 @@ function MapFilterComponent({
   const getStateStyle = (geoId: string) => {
     const abbr = stateIdToAbbr[geoId];
     const isSelected = selectedRegion === abbr;
+    const hasAlerts = (alertCounts[abbr] || 0) > 0;
     const hoverColor = getHoverColor(abbr);
+    
+    const getFillColor = () => {
+      if (isSelected) return "hsl(var(--primary))";
+      if (hasAlerts) return "hsl(35, 80%, 60%)";
+      return "hsl(var(--muted))";
+    };
 
     return {
       default: {
-        fill: isSelected
-          ? "hsl(var(--primary))"
-          : "hsl(var(--muted))",
+        fill: getFillColor(),
         stroke: "hsl(var(--foreground) / 0.3)",
         strokeWidth: 1,
         outline: "none",
@@ -218,44 +221,6 @@ function MapFilterComponent({
                                   <p>{region.name}{alertCounts[abbr] ? ` (${alertCounts[abbr]} alerts)` : ""}</p>
                                 </TooltipContent>
                               </Tooltip>
-                            );
-                          })}
-                          {geographies.map((geo) => {
-                            const geoId = geo.id as string;
-                            const abbr = stateIdToAbbr[geoId];
-                            const count = alertCounts[abbr];
-                            
-                            if (!count || count === 0) return null;
-                            
-                            const centroid = geoCentroid(geo);
-                            
-                            return (
-                              <Marker
-                                key={`marker-${geoId}`}
-                                coordinates={centroid}
-                                onClick={() => onRegionClick(abbr)}
-                              >
-                                <circle
-                                  r={Math.min(8 + Math.log10(count) * 3, 14)}
-                                  fill="hsl(var(--destructive))"
-                                  stroke="hsl(var(--background))"
-                                  strokeWidth={1}
-                                />
-                                <text
-                                  textAnchor="middle"
-                                  y={4}
-                                  style={{
-                                    fontFamily: "system-ui",
-                                    fontSize: count > 99 ? "8px" : "10px",
-                                    fontWeight: "bold",
-                                    fill: "hsl(var(--destructive-foreground))",
-                                    pointerEvents: "none",
-                                  }}
-                                  data-testid={`text-alert-count-${abbr}`}
-                                >
-                                  {count > 999 ? "999+" : count}
-                                </text>
-                              </Marker>
                             );
                           })}
                         </>
