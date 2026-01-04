@@ -1222,10 +1222,10 @@ export default function Dashboard() {
                     <div className="flex justify-center pt-2">
                       <Button
                         variant="outline"
-                        onClick={() => setDisplayLimit(0)}
-                        data-testid="button-show-all"
+                        onClick={() => setDisplayLimit((prev) => Math.min(prev + 5, filteredItems.length))}
+                        data-testid="button-show-more"
                       >
-                        Show all {filteredItems.length} items
+                        Show more ({Math.min(5, filteredItems.length - displayLimit)} more)
                       </Button>
                     </div>
                   )}
