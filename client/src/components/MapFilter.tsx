@@ -155,8 +155,16 @@ function MapFilterComponent({
     const file = new File([blob], `us-alerts-map-${selectedRegion || "all"}.png`, {
       type: "image/png",
     });
-    if (navigator.share && navigator.canShare({ files: [file] })) {
-      try {
+    
+    if (typeof navigator === "undefined" || !("share" in navigator)) {
+      toast({ title: "Sharing not supported on this device", variant: "destructive" });
+      return;
+    }
+    
+    const canShareFiles = typeof navigator.canShare === "function" && navigator.canShare({ files: [file] });
+    
+    try {
+      if (canShareFiles) {
         await navigator.share({
           title: "US Alerts Map",
           text: selectedRegion
@@ -164,13 +172,20 @@ function MapFilterComponent({
             : "Check out the US Alerts Map",
           files: [file],
         });
-      } catch (error) {
-        if ((error as Error).name !== "AbortError") {
-          toast({ title: "Failed to share", variant: "destructive" });
-        }
+      } else {
+        await navigator.share({
+          title: "US Alerts Map",
+          text: selectedRegion
+            ? `Check out alerts for ${selectedRegionData?.name || selectedRegion}`
+            : "Check out the US Alerts Map",
+          url: window.location.href,
+        });
+        toast({ title: "Link shared (image sharing not supported)" });
       }
-    } else {
-      toast({ title: "Sharing not supported on this device", variant: "destructive" });
+    } catch (error) {
+      if ((error as Error).name !== "AbortError") {
+        toast({ title: "Failed to share", variant: "destructive" });
+      }
     }
   };
 
@@ -279,7 +294,7 @@ function MapFilterComponent({
                       <Download className="w-4 h-4 mr-2" />
                       Download image
                     </DropdownMenuItem>
-                    {typeof navigator !== "undefined" && navigator.share && (
+                    {typeof navigator !== "undefined" && "share" in navigator && (
                       <DropdownMenuItem 
                         onClick={handleNativeShare}
                         data-testid="menu-item-share-map"
