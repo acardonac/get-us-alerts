@@ -118,7 +118,7 @@ export function AIChatDrawer({ filters }: AIChatDrawerProps) {
         data-testid="button-open-chat"
         style={{
           position: "fixed",
-          bottom: "1.5rem",
+          bottom: 0,
           right: "1.5rem",
           zIndex: 100,
         }}
