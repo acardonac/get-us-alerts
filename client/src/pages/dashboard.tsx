@@ -922,7 +922,7 @@ export default function Dashboard() {
                 <img 
                   src={logoImage} 
                   alt="Get US Alerts" 
-                  className="h-14 w-auto" 
+                  className="h-16 w-auto" 
                   data-testid="img-logo"
                 />
               </Link>
