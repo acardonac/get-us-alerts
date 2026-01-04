@@ -6,6 +6,7 @@ import type { Source, SourceStatus, NormalizedItem, Cache, CachedSourceData } fr
 import { refreshRequestSchema, itemsQuerySchema } from "@shared/schema";
 import { loadCache, saveCache, getSourceCacheData, isDue } from "./cache";
 import { fetchSource, type FetchedItem } from "./fetchers";
+import { registerAIChatRoutes } from "./aiChat";
 import { getRegionById } from "@shared/regions";
 
 let sources: Source[] = [];
@@ -190,6 +191,8 @@ export async function registerRoutes(
     const items = getAllItems(sourceId, q, region);
     res.json(items);
   });
+
+  registerAIChatRoutes(app);
   
   return httpServer;
 }

@@ -31,6 +31,7 @@ import {
   Share2,
   Copy,
   Check,
+  HelpCircle,
 } from "lucide-react";
 import {
   DropdownMenu,
@@ -68,6 +69,8 @@ import {
 } from "react-icons/wi";
 import logoImage from "@assets/getusalerts-logo_1767495575571.png";
 import heroBackground from "@assets/stock_images/american_flag_patrio_298c3d09.jpg";
+import { AIChatDrawer } from "@/components/AIChatDrawer";
+import { useChatContext } from "@/contexts/ChatContext";
 
 const alertCategories = [
   {
@@ -368,6 +371,7 @@ function SourceCard({
 
 function ItemCard({ item }: { item: NormalizedItem }) {
   const [copied, setCopied] = useState(false);
+  const { explainAlert } = useChatContext();
   
   const formatDate = (dateStr: string | null) => {
     if (!dateStr) return null;
@@ -458,6 +462,10 @@ function ItemCard({ item }: { item: NormalizedItem }) {
                 <DropdownMenuItem onClick={() => handleShare("copy")} data-testid="share-copy">
                   {copied ? <Check className="w-4 h-4 mr-2" /> : <Copy className="w-4 h-4 mr-2" />}
                   {copied ? "Copied!" : "Copy Link"}
+                </DropdownMenuItem>
+                <DropdownMenuItem onClick={() => explainAlert(item)} data-testid={`explain-alert-${item.id}`}>
+                  <HelpCircle className="w-4 h-4 mr-2" />
+                  Explain this alert
                 </DropdownMenuItem>
               </DropdownMenuContent>
             </DropdownMenu>
@@ -1234,6 +1242,8 @@ export default function Dashboard() {
           </p>
         </div>
       </footer>
+
+      <AIChatDrawer filters={appliedFilters} />
     </div>
   );
 }
