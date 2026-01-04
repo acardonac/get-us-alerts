@@ -121,6 +121,8 @@ export function AIChatDrawer({ filters }: AIChatDrawerProps) {
           bottom: 0,
           right: "1.5rem",
           zIndex: 100,
+          borderBottomLeftRadius: 0,
+          borderBottomRightRadius: 0,
         }}
       >
         <HelpCircle className="w-5 h-5 mr-2" />
