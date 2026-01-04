@@ -7,14 +7,14 @@
     "items": []
   },
   "nws-alerts-pr": {
-    "lastFetchedAt": "2026-01-04T06:31:12.864Z",
+    "lastFetchedAt": "2026-01-04T06:36:15.379Z",
     "ok": true,
     "error": null,
     "changeCount": 0,
     "items": []
   },
   "nws-alerts-vi": {
-    "lastFetchedAt": "2026-01-04T06:31:13.310Z",
+    "lastFetchedAt": "2026-01-04T06:36:15.835Z",
     "ok": true,
     "error": null,
     "changeCount": 0,
@@ -3028,7 +3028,7 @@
     ]
   },
   "nws-alerts-us": {
-    "lastFetchedAt": "2026-01-04T06:31:12.418Z",
+    "lastFetchedAt": "2026-01-04T06:36:14.919Z",
     "ok": true,
     "error": null,
     "changeCount": 1,
@@ -3498,22 +3498,6 @@
         "rawHash": "08b6f4324760381f"
       },
       {
-        "id": "a066dadec913efb6",
-        "title": "Flood Advisory issued January 3 at 6:03PM PST until January 4 at 6:00AM PST by NWS Sacramento CA",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T18:03:00-08:00",
-        "summary": "* WHAT...Flooding caused by excessive rainfall is expected. * WHERE...A portion of northern California, including the following county, Shasta. * WHEN...Until 600 AM PST Sunday. * IMPACTS...Minor flooding in low-lying and poor drainage areas. Water over roadways. Ponding of water in urban or other areas is occurring or is imminent. Risk of mud and rock slides over higher terrain. * ADDITIONAL DETAILS... - At 600 PM PST, Local law enforcement reported roadway flooding due to heavy rain. Minor ...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Flood Advisory"
-        ],
-        "rawHash": "3363b7cf17e27a71"
-      },
-      {
         "id": "6d83d14c529a8877",
         "title": "Coastal Flood Advisory issued January 3 at 5:57PM PST until January 4 at 2:00PM PST by NWS Eureka CA",
         "link": "http://www.weather.gov",
@@ -3626,6 +3610,22 @@
         "rawHash": "60cce37edab51711"
       },
       {
+        "id": "9772549b67283efd",
+        "title": "Heavy Freezing Spray Warning issued January 3 at 3:49PM AKST until January 4 at 5:00PM AKST by NWS Fairbanks AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T15:49:00-09:00",
+        "summary": "Northwestern Alaska Coastal Waters out 100 NM Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height. .TONIGHT...E winds 35 kt. Seas 12 ft. Heavy freezing spray. .SUN...E winds 45 kt. Seas 17 ft. Blowing snow. Vsby 1 NM or less. Heavy freezing spray. .SUN NIGHT...NE winds 50 kt. Seas 20 ft. Blowing snow. Vsby 1 NM or less. Heavy freezing spray. .MON...NE winds 45 kt. Seas 19 ...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Heavy Freezing Spray Warning"
+        ],
+        "rawHash": "b7d3eacc0369a732"
+      },
+      {
         "id": "112e4849eb432f34",
         "title": "Gale Warning issued January 3 at 3:49PM AKST until January 4 at 5:00PM AKST by NWS Fairbanks AK",
         "link": "http://www.weather.gov",
@@ -3672,22 +3672,6 @@
           "Heavy Freezing Spray Warning"
         ],
         "rawHash": "04f8ab4ec690076d"
-      },
-      {
-        "id": "9772549b67283efd",
-        "title": "Heavy Freezing Spray Warning issued January 3 at 3:49PM AKST until January 4 at 5:00PM AKST by NWS Fairbanks AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T15:49:00-09:00",
-        "summary": "Northwestern Alaska Coastal Waters out 100 NM Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height. .TONIGHT...E winds 35 kt. Seas 12 ft. Heavy freezing spray. .SUN...E winds 45 kt. Seas 17 ft. Blowing snow. Vsby 1 NM or less. Heavy freezing spray. .SUN NIGHT...NE winds 50 kt. Seas 20 ft. Blowing snow. Vsby 1 NM or less. Heavy freezing spray. .MON...NE winds 45 kt. Seas 19 ...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Heavy Freezing Spray Warning"
-        ],
-        "rawHash": "b7d3eacc0369a732"
       },
       {
         "id": "0d6cda1a5cdb7889",
@@ -3898,22 +3882,6 @@
         "rawHash": "a1fb76a9726e0269"
       },
       {
-        "id": "092ca50e6a410086",
-        "title": "Brisk Wind Advisory issued January 3 at 3:48PM AKST until January 4 at 5:00PM AKST by NWS Fairbanks AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T15:48:00-09:00",
-        "summary": "Arctic Alaska Coastal Waters out 100 NM Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height. .TONIGHT...NE winds 25 kt. .SUN...NE winds 25 kt. .SUN NIGHT...NE winds 30 kt. .MON...NE winds 30 kt. .MON NIGHT...N winds 30 kt. .TUE...N winds 30 kt. .TUE NIGHT...N winds 25 kt. .WED...NW winds 15 kt. .THU...NW winds 10 kt. Seas 2 ft.",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Brisk Wind Advisory"
-        ],
-        "rawHash": "9d9f4ed417e8bf06"
-      },
-      {
         "id": "9440a0db0e7106e1",
         "title": "Brisk Wind Advisory issued January 3 at 3:48PM AKST until January 4 at 5:00PM AKST by NWS Fairbanks AK",
         "link": "http://www.weather.gov",
@@ -3928,6 +3896,22 @@
           "Brisk Wind Advisory"
         ],
         "rawHash": "0a803ce73d8bf482"
+      },
+      {
+        "id": "092ca50e6a410086",
+        "title": "Brisk Wind Advisory issued January 3 at 3:48PM AKST until January 4 at 5:00PM AKST by NWS Fairbanks AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T15:48:00-09:00",
+        "summary": "Arctic Alaska Coastal Waters out 100 NM Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height. .TONIGHT...NE winds 25 kt. .SUN...NE winds 25 kt. .SUN NIGHT...NE winds 30 kt. .MON...NE winds 30 kt. .MON NIGHT...N winds 30 kt. .TUE...N winds 30 kt. .TUE NIGHT...N winds 25 kt. .WED...NW winds 15 kt. .THU...NW winds 10 kt. Seas 2 ft.",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Brisk Wind Advisory"
+        ],
+        "rawHash": "9d9f4ed417e8bf06"
       },
       {
         "id": "2bf7f062ae448539",
@@ -3978,6 +3962,22 @@
         "rawHash": "e4137bfbab5a3289"
       },
       {
+        "id": "c1a6c419aae68bff",
+        "title": "Heavy Freezing Spray Warning issued January 3 at 3:23PM AKST until January 4 at 5:00PM AKST by NWS Juneau AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T15:23:00-09:00",
+        "summary": "Southeast Alaska Inside Waters from Dixon Entrance to Skagway Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one-third of the combined windwave and swell height. .TONIGHT...N wind 30 kt. Gusts to 45 kt. Seas 10 ft. Freezing spray. .SUN...N wind 35 kt. Seas 10 ft. Heavy freezing spray. .SUN NIGHT...N wind 25 kt. Seas 9 ft subsiding to 4 ft late. Freezing spray. .MON...N wind 30 kt. Gusts to 45 kt. Seas 6 ft. Light freezin...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Heavy Freezing Spray Warning"
+        ],
+        "rawHash": "05b536c259f98b1f"
+      },
+      {
         "id": "1d13ebf795fd7ed8",
         "title": "Small Craft Advisory issued January 3 at 3:23PM AKST until January 4 at 5:00AM AKST by NWS Juneau AK",
         "link": "http://www.weather.gov",
@@ -4010,22 +4010,6 @@
         "rawHash": "c195172e77cec125"
       },
       {
-        "id": "cb59be14ce026495",
-        "title": "Gale Warning issued January 3 at 3:23PM AKST until January 4 at 5:00PM AKST by NWS Juneau AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T15:23:00-09:00",
-        "summary": "Southeast Alaska Inside Waters from Dixon Entrance to Skagway Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one-third of the combined windwave and swell height. .TONIGHT...N wind 30 kt. Gusts to 45 kt. Seas 10 ft. Freezing spray. .SUN...N wind 35 kt. Seas 10 ft. Heavy freezing spray. .SUN NIGHT...N wind 25 kt. Seas 9 ft subsiding to 4 ft late. Freezing spray. .MON...N wind 30 kt. Gusts to 45 kt. Seas 6 ft. Light freezin...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Gale Warning"
-        ],
-        "rawHash": "0ff0d59d18bcc2c3"
-      },
-      {
         "id": "640ba078fa28aa95",
         "title": "Heavy Freezing Spray Warning issued January 3 at 3:23PM AKST until January 4 at 5:00PM AKST by NWS Juneau AK",
         "link": "http://www.weather.gov",
@@ -4042,11 +4026,11 @@
         "rawHash": "d91ba95287e4048f"
       },
       {
-        "id": "8f311709779678bc",
+        "id": "224ff5af9cf4b076",
         "title": "Small Craft Advisory issued January 3 at 3:23PM AKST until January 4 at 5:00PM AKST by NWS Juneau AK",
         "link": "http://www.weather.gov",
         "publishedAt": "2026-01-03T15:23:00-09:00",
-        "summary": "Southeast Alaska Inside Waters from Dixon Entrance to Skagway Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one-third of the combined windwave and swell height. .TONIGHT...NE wind 20 kt. Gusts to 35 kt late. Seas 9 ft. Light freezing spray. .SUN...E wind 20 kt. Gusts to 35 kt in the morning. Seas 8 ft. Light freezing spray. .SUN NIGHT...E wind 15 kt increasing to 25 kt late. Gusts to 40 kt late. Seas 6 ft. Light freezin...",
+        "summary": "Southeast Alaska Inside Waters from Dixon Entrance to Skagway Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one-third of the combined windwave and swell height. .TONIGHT...E wind 25 kt. Near Point Couverden N wind 35 kt. Gusts to 50 kt. Seas 9 ft. Light freezing spray. .SUN...E wind 25 kt. Seas 7 ft. Light freezing spray. .SUN NIGHT...E wind 25 kt. Seas 6 ft. Light freezing spray. .MON...SE wind 30 kt. Seas 6 ft. Light ...",
         "tags": [
           "weather",
           "alerts",
@@ -4055,7 +4039,23 @@
           "national",
           "Small Craft Advisory"
         ],
-        "rawHash": "ed092b40c8bdd628"
+        "rawHash": "3318ccfb03501aea"
+      },
+      {
+        "id": "8e501005cfc84d25",
+        "title": "Small Craft Advisory issued January 3 at 3:23PM AKST until January 4 at 5:00PM AKST by NWS Juneau AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T15:23:00-09:00",
+        "summary": "Southeast Alaska Inside Waters from Dixon Entrance to Skagway Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one-third of the combined windwave and swell height. .TONIGHT...NE wind 25 kt. Seas 5 ft. Light freezing spray. .SUN...E wind 25 kt. Seas 5 ft. Light freezing spray. .SUN NIGHT...NE wind 15 kt. Seas 5 ft. Light freezing spray. .MON...E wind 20 kt. Seas 10 ft. Snow. .MON NIGHT...SW wind 25 kt. Seas 15 ft. Rain and ...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Small Craft Advisory"
+        ],
+        "rawHash": "3a48f2809f533a43"
       },
       {
         "id": "dbaf74534fdffe0f",
@@ -4074,8 +4074,8 @@
         "rawHash": "c905811c465fd683"
       },
       {
-        "id": "c1a6c419aae68bff",
-        "title": "Heavy Freezing Spray Warning issued January 3 at 3:23PM AKST until January 4 at 5:00PM AKST by NWS Juneau AK",
+        "id": "cb59be14ce026495",
+        "title": "Gale Warning issued January 3 at 3:23PM AKST until January 4 at 5:00PM AKST by NWS Juneau AK",
         "link": "http://www.weather.gov",
         "publishedAt": "2026-01-03T15:23:00-09:00",
         "summary": "Southeast Alaska Inside Waters from Dixon Entrance to Skagway Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one-third of the combined windwave and swell height. .TONIGHT...N wind 30 kt. Gusts to 45 kt. Seas 10 ft. Freezing spray. .SUN...N wind 35 kt. Seas 10 ft. Heavy freezing spray. .SUN NIGHT...N wind 25 kt. Seas 9 ft subsiding to 4 ft late. Freezing spray. .MON...N wind 30 kt. Gusts to 45 kt. Seas 6 ft. Light freezin...",
@@ -4085,9 +4085,9 @@
           "USA",
           "NWS",
           "national",
-          "Heavy Freezing Spray Warning"
+          "Gale Warning"
         ],
-        "rawHash": "05b536c259f98b1f"
+        "rawHash": "0ff0d59d18bcc2c3"
       },
       {
         "id": "9b3fa2920ff0bd93",
@@ -4122,11 +4122,11 @@
         "rawHash": "5d3bc1006f3a2a63"
       },
       {
-        "id": "8e501005cfc84d25",
+        "id": "8f311709779678bc",
         "title": "Small Craft Advisory issued January 3 at 3:23PM AKST until January 4 at 5:00PM AKST by NWS Juneau AK",
         "link": "http://www.weather.gov",
         "publishedAt": "2026-01-03T15:23:00-09:00",
-        "summary": "Southeast Alaska Inside Waters from Dixon Entrance to Skagway Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one-third of the combined windwave and swell height. .TONIGHT...NE wind 25 kt. Seas 5 ft. Light freezing spray. .SUN...E wind 25 kt. Seas 5 ft. Light freezing spray. .SUN NIGHT...NE wind 15 kt. Seas 5 ft. Light freezing spray. .MON...E wind 20 kt. Seas 10 ft. Snow. .MON NIGHT...SW wind 25 kt. Seas 15 ft. Rain and ...",
+        "summary": "Southeast Alaska Inside Waters from Dixon Entrance to Skagway Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one-third of the combined windwave and swell height. .TONIGHT...NE wind 20 kt. Gusts to 35 kt late. Seas 9 ft. Light freezing spray. .SUN...E wind 20 kt. Gusts to 35 kt in the morning. Seas 8 ft. Light freezing spray. .SUN NIGHT...E wind 15 kt increasing to 25 kt late. Gusts to 40 kt late. Seas 6 ft. Light freezin...",
         "tags": [
           "weather",
           "alerts",
@@ -4135,39 +4135,7 @@
           "national",
           "Small Craft Advisory"
         ],
-        "rawHash": "3a48f2809f533a43"
-      },
-      {
-        "id": "224ff5af9cf4b076",
-        "title": "Small Craft Advisory issued January 3 at 3:23PM AKST until January 4 at 5:00PM AKST by NWS Juneau AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T15:23:00-09:00",
-        "summary": "Southeast Alaska Inside Waters from Dixon Entrance to Skagway Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one-third of the combined windwave and swell height. .TONIGHT...E wind 25 kt. Near Point Couverden N wind 35 kt. Gusts to 50 kt. Seas 9 ft. Light freezing spray. .SUN...E wind 25 kt. Seas 7 ft. Light freezing spray. .SUN NIGHT...E wind 25 kt. Seas 6 ft. Light freezing spray. .MON...SE wind 30 kt. Seas 6 ft. Light ...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Small Craft Advisory"
-        ],
-        "rawHash": "3318ccfb03501aea"
-      },
-      {
-        "id": "158726b0a31b5aea",
-        "title": "Small Craft Advisory issued January 3 at 3:21PM AKST until January 4 at 5:00PM AKST by NWS Juneau AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T15:21:00-09:00",
-        "summary": "Southeast Alaska Coastal Waters from Dixon Entrance to Cape Suckling out 100 NM Wind forecasts reflect the predominant speed and direction expected. Seas forecasts represent the average of the highest one-third of the combined windwave and swell height. .TONIGHT...N wind 15 kt. Seas 6 ft. .SUN...NW wind 15 kt. Seas 8 ft. .SUN NIGHT...W wind 10 kt becoming SW 25 kt late. Seas 8 ft. .MON...S gale to 40 kt. Seas 17 ft. Rain. .MON NIGHT...W wind 30 kt. Seas 19 ft. Rain. .TUE...W wind 30 kt. Seas ...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Small Craft Advisory"
-        ],
-        "rawHash": "32fd5703307cbe3f"
+        "rawHash": "ed092b40c8bdd628"
       },
       {
         "id": "2bfa3610e427d9a8",
@@ -4184,6 +4152,22 @@
           "Small Craft Advisory"
         ],
         "rawHash": "0caf310a9dab4c76"
+      },
+      {
+        "id": "158726b0a31b5aea",
+        "title": "Small Craft Advisory issued January 3 at 3:21PM AKST until January 4 at 5:00PM AKST by NWS Juneau AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T15:21:00-09:00",
+        "summary": "Southeast Alaska Coastal Waters from Dixon Entrance to Cape Suckling out 100 NM Wind forecasts reflect the predominant speed and direction expected. Seas forecasts represent the average of the highest one-third of the combined windwave and swell height. .TONIGHT...N wind 15 kt. Seas 6 ft. .SUN...NW wind 15 kt. Seas 8 ft. .SUN NIGHT...W wind 10 kt becoming SW 25 kt late. Seas 8 ft. .MON...S gale to 40 kt. Seas 17 ft. Rain. .MON NIGHT...W wind 30 kt. Seas 19 ft. Rain. .TUE...W wind 30 kt. Seas ...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Small Craft Advisory"
+        ],
+        "rawHash": "32fd5703307cbe3f"
       },
       {
         "id": "0e27063a21d80fa6",
