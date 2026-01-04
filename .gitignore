@@ -1,9 +1,15 @@
 node_modules
 dist
+.env
+.env.*
 .DS_Store
+
+# Build and config artifacts
 server/public
 vite.config.ts.*
 *.tar.gz
 
 # Cache files with live fetched data
+cache.json
 data/cache.json
+data/*.json
