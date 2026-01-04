@@ -1,4 +1,4 @@
-import { useState, useMemo } from "react";
+import { useState, useMemo, useEffect } from "react";
 import { Link } from "wouter";
 import { useQuery, useMutation } from "@tanstack/react-query";
 import { queryClient, apiRequest } from "@/lib/queryClient";
@@ -15,6 +15,7 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import { Skeleton } from "@/components/ui/skeleton";
+import { Checkbox } from "@/components/ui/checkbox";
 import {
   RefreshCw,
   CheckCircle,
@@ -590,20 +591,109 @@ const DATE_RANGES = [
   { value: "90d", label: "Last 90 days" },
 ] as const;
 
+const FILTERS_STORAGE_KEY = "us-alerts-saved-filters";
+const REMEMBER_FILTERS_KEY = "us-alerts-remember-filters";
+
+interface SavedFilters {
+  sourceId: string;
+  q: string;
+  region: string | null;
+  category: string;
+  dateRange: string;
+  displayLimit: number;
+}
+
+function loadSavedFilters(): SavedFilters | null {
+  try {
+    const rememberEnabled = localStorage.getItem(REMEMBER_FILTERS_KEY);
+    if (rememberEnabled !== "true") return null;
+    const saved = localStorage.getItem(FILTERS_STORAGE_KEY);
+    if (!saved) return null;
+    return JSON.parse(saved);
+  } catch {
+    return null;
+  }
+}
+
+function saveFiltersToStorage(filters: SavedFilters): void {
+  try {
+    localStorage.setItem(FILTERS_STORAGE_KEY, JSON.stringify(filters));
+  } catch {
+    // localStorage not available
+  }
+}
+
 export default function Dashboard() {
-  const [selectedSource, setSelectedSource] = useState<string>("all");
-  const [searchQuery, setSearchQuery] = useState<string>("");
-  const [selectedRegion, setSelectedRegion] = useState<string | null>(null);
-  const [selectedCategory, setSelectedCategory] = useState<string>("all");
-  const [selectedDateRange, setSelectedDateRange] = useState<string>("all");
-  const [displayLimit, setDisplayLimit] = useState<number>(5);
+  const initialFilters = useMemo(() => loadSavedFilters(), []);
+  
+  const [selectedSource, setSelectedSource] = useState<string>(initialFilters?.sourceId || "all");
+  const [searchQuery, setSearchQuery] = useState<string>(initialFilters?.q || "");
+  const [selectedRegion, setSelectedRegion] = useState<string | null>(initialFilters?.region || null);
+  const [selectedCategory, setSelectedCategory] = useState<string>(initialFilters?.category || "all");
+  const [selectedDateRange, setSelectedDateRange] = useState<string>(initialFilters?.dateRange || "all");
+  const [displayLimit, setDisplayLimit] = useState<number>(initialFilters?.displayLimit || 5);
+  const [rememberFilters, setRememberFilters] = useState<boolean>(() => {
+    try {
+      return localStorage.getItem(REMEMBER_FILTERS_KEY) === "true";
+    } catch {
+      return false;
+    }
+  });
   const [appliedFilters, setAppliedFilters] = useState<{
     sourceId: string;
     q: string;
     region: string | null;
     category: string;
     dateRange: string;
-  }>({ sourceId: "all", q: "", region: null, category: "all", dateRange: "all" });
+  }>({ 
+    sourceId: initialFilters?.sourceId || "all", 
+    q: initialFilters?.q || "", 
+    region: initialFilters?.region || null, 
+    category: initialFilters?.category || "all", 
+    dateRange: initialFilters?.dateRange || "all" 
+  });
+
+  useEffect(() => {
+    if (rememberFilters) {
+      saveFiltersToStorage({
+        sourceId: appliedFilters.sourceId,
+        q: appliedFilters.q,
+        region: appliedFilters.region,
+        category: appliedFilters.category,
+        dateRange: appliedFilters.dateRange,
+        displayLimit,
+      });
+    }
+  }, [appliedFilters, displayLimit, rememberFilters]);
+
+  const handleToggleRememberFilters = (enabled: boolean) => {
+    setRememberFilters(enabled);
+    try {
+      if (enabled) {
+        localStorage.setItem(REMEMBER_FILTERS_KEY, "true");
+        saveFiltersToStorage({
+          sourceId: appliedFilters.sourceId,
+          q: appliedFilters.q,
+          region: appliedFilters.region,
+          category: appliedFilters.category,
+          dateRange: appliedFilters.dateRange,
+          displayLimit,
+        });
+      } else {
+        localStorage.removeItem(REMEMBER_FILTERS_KEY);
+        localStorage.removeItem(FILTERS_STORAGE_KEY);
+        setSelectedSource("all");
+        setSearchQuery("");
+        setSelectedRegion(null);
+        setSelectedCategory("all");
+        setSelectedDateRange("all");
+        setDisplayLimit(5);
+        setAppliedFilters({ sourceId: "all", q: "", region: null, category: "all", dateRange: "all" });
+      }
+    } catch {
+      // localStorage not available
+    }
+  };
 
   const hasActiveFilters = appliedFilters.sourceId !== "all" || 
     appliedFilters.q !== "" || 
@@ -1113,21 +1203,37 @@ export default function Dashboard() {
                 </div>
               </div>
               <div className="flex items-center justify-between mt-4 gap-4 flex-wrap">
-                <div className="flex items-center gap-2">
-                  <Button
-                    variant="default"
-                    onClick={handleApplyFilters}
-                    data-testid="button-apply-filters"
-                  >
-                    Apply Filters
-                  </Button>
-                  <Button
-                    variant="outline"
-                    onClick={handleClearAllFilters}
-                    data-testid="button-clear-filters"
-                  >
-                    Clear Filters
-                  </Button>
+                <div className="flex items-center gap-4">
+                  <div className="flex items-center gap-2">
+                    <Button
+                      variant="default"
+                      onClick={handleApplyFilters}
+                      data-testid="button-apply-filters"
+                    >
+                      Apply Filters
+                    </Button>
+                    <Button
+                      variant="outline"
+                      onClick={handleClearAllFilters}
+                      data-testid="button-clear-filters"
+                    >
+                      Clear Filters
+                    </Button>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <Checkbox
+                      id="remember-filters"
+                      checked={rememberFilters}
+                      onCheckedChange={(checked) => handleToggleRememberFilters(checked === true)}
+                      data-testid="checkbox-remember-filters"
+                    />
+                    <label
+                      htmlFor="remember-filters"
+                      className="text-sm text-muted-foreground cursor-pointer select-none"
+                    >
+                      Remember my filters
+                    </label>
+                  </div>
                 </div>
                 {hasActiveFilters && (
                   <div className="flex items-center gap-2 flex-wrap">

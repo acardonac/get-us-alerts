@@ -1,618 +1,44 @@
 {
   "faa-tfr": {
-    "lastFetchedAt": "2026-01-04T06:25:52.339Z",
+    "lastFetchedAt": "2026-01-04T06:29:55.706Z",
     "ok": false,
     "error": "Unexpected token '<', \"<!doctype \"... is not valid JSON",
     "changeCount": 0,
     "items": []
   },
   "nws-alerts-pr": {
-    "lastFetchedAt": "2026-01-04T06:25:53.796Z",
+    "lastFetchedAt": "2026-01-04T06:29:56.625Z",
     "ok": true,
     "error": null,
     "changeCount": 0,
     "items": []
   },
   "nws-alerts-vi": {
-    "lastFetchedAt": "2026-01-04T06:25:54.251Z",
+    "lastFetchedAt": "2026-01-04T06:29:57.065Z",
     "ok": true,
     "error": null,
     "changeCount": 0,
     "items": []
   },
   "state-dept-travel": {
-    "lastFetchedAt": "2026-01-04T06:25:54.668Z",
+    "lastFetchedAt": "2026-01-04T06:29:57.465Z",
     "ok": true,
     "error": null,
-    "changeCount": 90,
+    "changeCount": 0,
     "items": [
       {
-        "id": "ff5d4773b852b088",
-        "title": "Iran - Level 4: Do Not Travel",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/iran-travel-advisory.html",
-        "publishedAt": "2026-01-04T00:00:00.000Z",
-        "summary": "",
+        "id": "bcf706f64915ccfc",
+        "title": "Turks and Caicos Islands - Level 2: Exercise Increased Caution",
+        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/turks-and-caicos-travel-advisory.html",
+        "publishedAt": "Sat, 04 Mar 20002000",
+        "summary": "Updated to reflect information on traveling with firearms and ammunition. Exercise increased caution in the Turks and Caicos Islands due to crime. Country Summary: Most crime occurs in Providenciales. Police may have limited investigatory resources. U.S. Embassy Nassau, located in The Bahamas, provides consular services (including assistance to victims of crime) for U.S. citizens in the Turks and Caicos Islands. Firearms and ammunition, including single bullets brought by mistake in carry-on ...",
         "tags": [
           "travel",
           "warnings",
           "State Department",
           "USA"
         ],
-        "rawHash": "89b36a698ebb7f16"
-      },
-      {
-        "id": "94a7b03ee971f95e",
-        "title": "Mauritania - Level 3: Reconsider Travel",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/mauritania-travel-advisory.html",
-        "publishedAt": "2026-01-04T00:00:00.000Z",
-        "summary": "",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "8fefdb335f052aac"
-      },
-      {
-        "id": "2ec68d225e818d9d",
-        "title": "Guinea - Level 2: Exercise Increased Caution",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/guinea-travel-advisory.html",
-        "publishedAt": "2026-01-04T00:00:00.000Z",
-        "summary": "",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "6bc296958f794364"
-      },
-      {
-        "id": "8f4a3f13d0ed5faa",
-        "title": "Guyana - Level 3: Reconsider Travel",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/guyana-travel-advisory.html",
-        "publishedAt": "2026-01-04T00:00:00.000Z",
-        "summary": "",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "63bcfd012cff0d05"
-      },
-      {
-        "id": "9d9d98840c0c6b53",
-        "title": "Niger - Level 4: Do Not Travel",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/niger-travel-advisory.html",
-        "publishedAt": "2026-01-04T00:00:00.000Z",
-        "summary": "",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "66e22f227b3f15fc"
-      },
-      {
-        "id": "98ad34c703c1cc57",
-        "title": "Republic of the Congo - Level 2: Exercise Increased Caution",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/republic-of-the-congo-travel-advisory.html",
-        "publishedAt": "2026-01-04T00:00:00.000Z",
-        "summary": "",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "70350b40143d3c72"
-      },
-      {
-        "id": "cc39d8cb068e49be",
-        "title": "Botswana - Level 2: Exercise Increased Caution",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/botswana-travel-advisory.html",
-        "publishedAt": "2026-01-04T00:00:00.000Z",
-        "summary": "",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "b643edbc83df97c0"
-      },
-      {
-        "id": "69e2dc385de90fd4",
-        "title": "Samoa - Level 1: Exercise Normal Precautions",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/samoa-travel-advisory.html",
-        "publishedAt": "2026-01-04T00:00:00.000Z",
-        "summary": "",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "1152186722393af1"
-      },
-      {
-        "id": "3f0b4bd265958165",
-        "title": "Bahrain - Level 2: Exercise Increased Caution",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/bahrain-travel-advisory.html",
-        "publishedAt": "2026-01-04T00:00:00.000Z",
-        "summary": "",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "bfc53895313f704d"
-      },
-      {
-        "id": "cbc14a07e2f958ea",
-        "title": "Kosovo - Level 2: Exercise Increased Caution",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/kosovo-travel-advisory.html",
-        "publishedAt": "2026-01-04T00:00:00.000Z",
-        "summary": "",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "65516e13ea9eb993"
-      },
-      {
-        "id": "b45089b12a58b67d",
-        "title": "Cayman Islands - Level 1: Exercise Normal Precautions",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/cayman-islands-travel-advisory.html",
-        "publishedAt": "2026-01-04T00:00:00.000Z",
-        "summary": "",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "913c4bc334d578e4"
-      },
-      {
-        "id": "71263cc8f15d35fb",
-        "title": "Malawi - Level 2: Exercise Increased Caution",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/malawi-travel-advisory.html",
-        "publishedAt": "2026-01-04T00:00:00.000Z",
-        "summary": "",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "350a8b398caeb39c"
-      },
-      {
-        "id": "e7d379c275eafb8b",
-        "title": "Kyrgyzstan - Level 1: Exercise Normal Precautions",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/the-kyrgyz-republic-travel-advisory.html",
-        "publishedAt": "2026-01-04T00:00:00.000Z",
-        "summary": "",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "9ffd268734348f05"
-      },
-      {
-        "id": "e066b21893196009",
-        "title": "Bulgaria - Level 1: Exercise Normal Precautions",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/bulgaria-travel-advisory.html",
-        "publishedAt": "2026-01-04T00:00:00.000Z",
-        "summary": "",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "ca0fcdb1c05a7cd5"
-      },
-      {
-        "id": "3be4a1c81a645165",
-        "title": "Eswatini - Level 2: Exercise Increased Caution",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/eswatini-travel-advisory.html",
-        "publishedAt": "2026-01-04T00:00:00.000Z",
-        "summary": "",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "a4968031ab10a2db"
-      },
-      {
-        "id": "2ecb6294a5c0a2e0",
-        "title": "Turkmenistan - Level 1: Exercise Normal Precautions",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/turkmenistan-travel-advisory.html",
-        "publishedAt": "2026-01-04T00:00:00.000Z",
-        "summary": "",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "e79e14256c5f777b"
-      },
-      {
-        "id": "3a89d6007eda3788",
-        "title": "Australia - Level 1: Exercise Normal Precautions",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/australia-travel-advisory.html",
-        "publishedAt": "2026-01-04T00:00:00.000Z",
-        "summary": "",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "1a5f7ca7549c7d5f"
-      },
-      {
-        "id": "9f95cdd02a61a1e1",
-        "title": "Bermuda - Level 1: Exercise Normal Precautions",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/bermuda-travel-advisory.html",
-        "publishedAt": "2026-01-04T00:00:00.000Z",
-        "summary": "",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "560c682d373c4c4d"
-      },
-      {
-        "id": "e4a225c9ac5520ae",
-        "title": "France - Level 2: Exercise Increased Caution",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/france-travel-advisory.html",
-        "publishedAt": "2026-01-04T00:00:00.000Z",
-        "summary": "",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "162a7f8603941278"
-      },
-      {
-        "id": "9753e00f1ebb1a34",
-        "title": "Sint Maarten - Level 1: Exercise Normal Precautions",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/sint-maarten-travel-advisory.html",
-        "publishedAt": "2026-01-04T00:00:00.000Z",
-        "summary": "",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "8a29b92cc6c310fb"
-      },
-      {
-        "id": "0dbfb6683749d618",
-        "title": "Kuwait - Level 1: Exercise Normal Precautions",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/kuwait-travel-advisory.html",
-        "publishedAt": "2026-01-04T00:00:00.000Z",
-        "summary": "",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "348d88b3e8e841ee"
-      },
-      {
-        "id": "640d5eab1fba59f9",
-        "title": "Libya - Level 4: Do Not Travel",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/libya-travel-advisory.html",
-        "publishedAt": "2026-01-04T00:00:00.000Z",
-        "summary": "",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "9eabab35b0749eb5"
-      },
-      {
-        "id": "189962873d84fb7e",
-        "title": "New Zealand - Level 1: Exercise Normal Precautions",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/new-zealand-travel-advisory.html",
-        "publishedAt": "2026-01-04T00:00:00.000Z",
-        "summary": "",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "e489128934582b41"
-      },
-      {
-        "id": "2b2eb83c0381f8fa",
-        "title": "Ethiopia - Level 3: Reconsider Travel",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/ethiopia-travel-advisory.html",
-        "publishedAt": "2026-01-04T00:00:00.000Z",
-        "summary": "",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "2c34ac1f3af46770"
-      },
-      {
-        "id": "629cf9dbe9badd2c",
-        "title": "South Africa - Level 2: Exercise Increased Caution",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/south-africa-travel-advisory.html",
-        "publishedAt": "2026-01-04T00:00:00.000Z",
-        "summary": "",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "f587eba9f2a1a369"
-      },
-      {
-        "id": "2d25965999cc63f0",
-        "title": "Panama - Level 2: Exercise Increased Caution",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/panama-travel-advisory.html",
-        "publishedAt": "2026-01-04T00:00:00.000Z",
-        "summary": "",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "6fe96cb5df8d359c"
-      },
-      {
-        "id": "8ee2fcc164866617",
-        "title": "Romania - Level 1: Exercise Normal Precautions",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/romania-travel-advisory.html",
-        "publishedAt": "2026-01-04T00:00:00.000Z",
-        "summary": "",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "d324c95d69770f07"
-      },
-      {
-        "id": "4d2eb782604a587d",
-        "title": "Italy - Level 2: Exercise Increased Caution",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/italy-travel-advisory.html",
-        "publishedAt": "2026-01-04T00:00:00.000Z",
-        "summary": "",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "00c5dabe4c75a521"
-      },
-      {
-        "id": "f91969a3f672fe3c",
-        "title": "Cote d Ivoire - Level 2: Exercise Increased Caution",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/cote-d-ivoire-travel-advisory.html",
-        "publishedAt": "2026-01-04T00:00:00.000Z",
-        "summary": "",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "23a2f1188433c9ff"
-      },
-      {
-        "id": "45bd473437a972cd",
-        "title": "Montserrat - Level 1: Exercise Normal Precautions",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/montserrat-travel-advisory.html",
-        "publishedAt": "2026-01-04T00:00:00.000Z",
-        "summary": "",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "52459189aa45ddc9"
-      },
-      {
-        "id": "b87a5f594c2f0b3a",
-        "title": "Lebanon - Level 4: Do Not Travel",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/lebanon-travel-advisory.html",
-        "publishedAt": "2026-01-04T00:00:00.000Z",
-        "summary": "",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "e05056b205bc2860"
-      },
-      {
-        "id": "b2a1ea84e806573f",
-        "title": "Sint Eustatius - Level 1: Exercise Normal Precautions",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/sint-eustatius-travel-advisory.html",
-        "publishedAt": "2026-01-04T00:00:00.000Z",
-        "summary": "",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "9ddf93a6a372f00b"
-      },
-      {
-        "id": "876b0dcae9a3c4c8",
-        "title": "Bonaire - Level 1: Exercise Normal Precautions",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/bonaire-travel-advisory.html",
-        "publishedAt": "2026-01-04T00:00:00.000Z",
-        "summary": "",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "8c59c913f20760f0"
-      },
-      {
-        "id": "fbe4cd834b25e667",
-        "title": "Saba - Level 1: Exercise Normal Precautions",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/saba-travel-advisory.html",
-        "publishedAt": "2026-01-04T00:00:00.000Z",
-        "summary": "",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "a3ede6eb77350931"
-      },
-      {
-        "id": "e58c77c96bbdde41",
-        "title": "Mexico Travel Advisory - Level 2: Exercise Increased Caution",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/mexico-travel-advisory.html",
-        "publishedAt": "2026-01-04T00:00:00.000Z",
-        "summary": "",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "4d784acac4ecd6a5"
-      },
-      {
-        "id": "6d2cacccf36859dc",
-        "title": "India - Level 2: Exercise Increased Caution",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/india-travel-advisory.html",
-        "publishedAt": "2026-01-04T00:00:00.000Z",
-        "summary": "",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "43659fca59a3e331"
-      },
-      {
-        "id": "a31df82074244509",
-        "title": "Vanuatu - Level 1: Exercise Normal Precautions",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/vanuatu-travel-advisory.html",
-        "publishedAt": "2026-01-04T00:00:00.000Z",
-        "summary": "",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "af0dc72dc84e6fe6"
-      },
-      {
-        "id": "42da3c99806a9832",
-        "title": "Hong Kong - Level 2: Exercise Increased Caution",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/hong-kong-travel-advisory.html",
-        "publishedAt": "2026-01-04T00:00:00.000Z",
-        "summary": "",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "7190aaeda1207529"
-      },
-      {
-        "id": "ca47bd1da64b8717",
-        "title": "Macau - Level 3: Reconsider Travel",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/macau-travel-advisory.html",
-        "publishedAt": "2026-01-04T00:00:00.000Z",
-        "summary": "",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "89192ffbdeb55d05"
-      },
-      {
-        "id": "4b15d7b442689c63",
-        "title": "Greenland - Level 2: Exercise Increased Caution",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/greenland-travel-advisory.html",
-        "publishedAt": "2026-01-04T00:00:00.000Z",
-        "summary": "",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "1f7d30e25a30810d"
-      },
-      {
-        "id": "2db25525be80c20b",
-        "title": "Federated States of Micronesia - Level 1: Exercise Normal Precautions",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/federated-states-of-micronesia-travel-advisory.html",
-        "publishedAt": "2026-01-04T00:00:00.000Z",
-        "summary": "",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "3585270cdf5ec009"
-      },
-      {
-        "id": "41d8b92ded091a35",
-        "title": "Czechia - Level 1: Exercise Normal Precautions",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/czechia-travel-advisory.html",
-        "publishedAt": "2026-01-04T00:00:00.000Z",
-        "summary": "",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "68169a8a0e62f893"
+        "rawHash": "fbad7205fb8d4005"
       },
       {
         "id": "79ea6ae39a22408f",
@@ -627,6 +53,20 @@
           "USA"
         ],
         "rawHash": "5e248251b8124352"
+      },
+      {
+        "id": "343939a5426bb176",
+        "title": "Portugal - Level 1: Exercise Normal Precautions",
+        "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.prt.html",
+        "publishedAt": "2025-12-23T00:00:00.000Z",
+        "summary": "Exercise normal precaution in Portugal. Portugal is generally a safe destination for travelers. Travelers should remain vigilant against petty theft, particularly in crowded tourist areas and on public transportation. Review our travel guidance for Portugal to learn how to prepare for a safe trip.",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "552a12eff6f8aac2"
       },
       {
         "id": "9d038cf9921fdece",
@@ -685,32 +125,32 @@
         "rawHash": "7f4361bd67d8ead4"
       },
       {
-        "id": "8af669c70636621e",
+        "id": "644eaa1aa728c381",
         "title": "Syria - Level 4: Do Not Travel",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/syria-travel-advisory.html",
+        "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.syr.html",
         "publishedAt": "2025-12-11T00:00:00.000Z",
-        "summary": "There were no changes to the advisory level or risk indicators. Advisory summary was updated. Do not travel to Syria for any reason due to the risk of terrorism, civil unrest, kidnapping, hostage taking, crime, and armed conflict. Advisory Summary Do not travel to Syria for any reason. The U.S. government suspended U.S. Embassy operations in 2012. The Czech Republic is the protecting power for the United States in Syria. The U.S. government cannot offer emergency or routine consular services ...",
+        "summary": "Do not travel to Syria for any reason due to the risk of terrorism, unrest, kidnapping, hostage taking, crime, and armed conflict. Do not travel to Syria for any reason. The U.S. government suspended U.S. Embassy operations in 2012. The Czech Republic is the protecting power for the United States in Syria. The U.S. government cannot offer emergency or routine consular services to U.S. citizens in Syria due to the safety risks. Armed conflict Syria has experienced active armed conflict since 2...",
         "tags": [
           "travel",
           "warnings",
           "State Department",
           "USA"
         ],
-        "rawHash": "58145b26d7ca4bd8"
+        "rawHash": "33c90146bff36881"
       },
       {
-        "id": "feda18e89dafe785",
+        "id": "44d05db60318d3e6",
         "title": "Guinea-Bissau - Level 3: Reconsider Travel",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/guinea-bissau-travel-advisory.html",
+        "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.gnb.html",
         "publishedAt": "2025-12-11T00:00:00.000Z",
-        "summary": "There were no changes to the advisory level. The “Crime” indicator was removed. The “Other” indicator was added. The advisory summary was updated. Reconsider travel to Guinea-Bissau due to unrest, inadequate health infrastructure, and landmines. Advisory Summary There is no U.S. embassy or consulate in Guinea-Bissau. The U.S. government has limited ability to provide emergency services to U.S. citizens. Consular services are provided by the U.S. embassy in Dakar, Senegal. Unrest Guinea-Bissau...",
+        "summary": "Reconsider travel to Guinea-Bissau due to unrest, inadequate health infrastructure, and landmines. There is no U.S. embassy or consulate in Guinea-Bissau. The U.S. government has limited ability to provide emergency services to U.S. citizens. Consular services are provided by the U.S. embassy in Dakar, Senegal. Unrest Guinea-Bissau has had periods of political instability for decades, including political unrest in November 2025. Large-scale demonstrations related to the local political situat...",
         "tags": [
           "travel",
           "warnings",
           "State Department",
           "USA"
         ],
-        "rawHash": "c8183b17094fd107"
+        "rawHash": "810c0ce54b9b66df"
       },
       {
         "id": "79f231c49aaf9fb7",
@@ -727,18 +167,18 @@
         "rawHash": "3b397f9318652fad"
       },
       {
-        "id": "410298ad1b5d3d4c",
+        "id": "4b0e6ab5f66a604b",
         "title": "Seychelles - Level 1: Exercise Normal Precautions",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/seychelles-travel-advisory.html",
+        "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.syc.html",
         "publishedAt": "2025-12-09T00:00:00.000Z",
-        "summary": "There was no change to the advisory level. An area of increased risk was added. Advisory summary was updated. Exercise Normal Precautions in Seychelles. Some areas have increased risk. Read the entire Travel Advisory. Advisory summary Seychelles is generally a safe destination for travelers. Read our travel guidance for Seychelles to learn how to prepare for a safe trip. The United States does not maintain a consular presence in Seychelles. Contact the U.S. embassy in Port Louis, Mauritius, i...",
+        "summary": "Exercise normal precaution in Seychelles. Some areas have increased risk. Seychelles is generally a safe destination for travelers.",
         "tags": [
           "travel",
           "warnings",
           "State Department",
           "USA"
         ],
-        "rawHash": "b060a1c6e1611d8f"
+        "rawHash": "5dca827635fbda97"
       },
       {
         "id": "509344a1e38cf823",
@@ -769,18 +209,32 @@
         "rawHash": "af0f0dc664b96597"
       },
       {
-        "id": "01fe436ac73ffb3d",
-        "title": "Madagascar - Level 2: Exercise Increased Caution",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/madagascar-travel-advisory.html",
-        "publishedAt": "2025-12-04T00:00:00.000Z",
-        "summary": "The advisory level was decreased from 3 to 2. The “health” risk indicator was added. Advisory summary was updated. Exercise increased caution when traveling to Madagascar due to crime, unrest, and health. Some areas have increased risk. Read the entire Travel Advisory. Reconsider travel to the following areas due to crime: The area in and around the city of Tsaratanana in the Betsiboka Region. The area along the unnamed road connecting the city of Tsiroanomandidy in the Bongolava Region with ...",
+        "id": "403ac0a31a71fd38",
+        "title": "Iran - Level 4: Do Not Travel",
+        "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.irn.html",
+        "publishedAt": "2025-12-05T00:00:00.000Z",
+        "summary": "Do not travel to Iran due to the risk of terrorism, unrest, kidnapping, arbitrary arrest of U.S. citizens, and wrongful detention. Do not travel to Iran for any reason. U.S. citizens in Iran should leave immediately. There is no U.S. Embassy in Iran. Review our information on Travel to High-Risk Areas. U.S. citizens in Iran face serious dangers including terrorism, unrest, kidnapping, arbitrary arrest, and wrongful detention. Some U.S. nationals have been held for years on false charges, subj...",
         "tags": [
           "travel",
           "warnings",
           "State Department",
           "USA"
         ],
-        "rawHash": "a5a71e91a4bf0abe"
+        "rawHash": "8a8bfd1acd73bba7"
+      },
+      {
+        "id": "653ff737c72627a2",
+        "title": "Madagascar - Level 2: Exercise Increased Caution",
+        "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.mdg.html",
+        "publishedAt": "2025-12-05T00:00:00.000Z",
+        "summary": "Exercise increased caution to Madagascar due to crime, unrest, and health. Some areas have increased risk. Crime Violent crime, such as armed robbery and assault, occurs throughout Madagascar, particularly after dark, in remote areas, and along major national roads in the south and western areas of the country. Petty crime is common, especially in tourist locations. Stay aware of your surroundings. Unrest Strikes and other protest activity related to political and economic conditions occur re...",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "172431d871c8c31c"
       },
       {
         "id": "6d95520cf21f5380",
@@ -797,18 +251,18 @@
         "rawHash": "8a42b849baede1f7"
       },
       {
-        "id": "a60a6b64445741dc",
+        "id": "a28ae2fe88a67d5e",
         "title": "Senegal - Level 1: Exercise Normal Precautions",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/senegal-travel-advisory.html",
+        "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.sen.html",
         "publishedAt": "2025-12-01T00:00:00.000Z",
-        "summary": "There were no changes to the advisory level or risk indicators. Advisory summary was updated. Exercise normal precautions in Senegal. Exercise increased caution in the Casamance region due to crime and landmines. Some areas have increased risk. Read the entire Travel Advisory. Advisory Summary Senegal is generally a safe destination for travelers. Read our travel guidance for Senegal to learn how to prepare for a safe trip. Level 2 – Exercise Increased Caution Casamance region in the Casamanc...",
+        "summary": "Exercise normal precaution in Senegal. Senegal is generally a safe destination for travelers.",
         "tags": [
           "travel",
           "warnings",
           "State Department",
           "USA"
         ],
-        "rawHash": "d39312c6cc58e92d"
+        "rawHash": "53295aaf640e54ed"
       },
       {
         "id": "14944328582cc39c",
@@ -937,18 +391,46 @@
         "rawHash": "7cb4e68c20beb499"
       },
       {
-        "id": "913b5724068e92c0",
+        "id": "054f42600b7d2d99",
         "title": "Sudan - Level 4: Do Not Travel",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/sudan-travel-advisory.html",
+        "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.sdn.html",
         "publishedAt": "2025-10-15T00:00:00.000Z",
-        "summary": "There was no change to the advisory level. The “health” risk indicator was added. Advisory summary was updated. Advisory summary The U.S. Embassy in Khartoum suspended its operations in April 2023 due to the outbreak of armed conflict in Sudan. The U.S. government cannot provide routine or emergency consular services to U.S. citizens in Sudan due to the current security situation. To report an emergency regarding a U.S. citizen in Sudan, contact U.S. Embassy Cairo at +20-2-2797-3300. Or conta...",
+        "summary": "Do not travel to Sudan due to risk of unrest, crime, kidnapping, terrorism, landmines, and health threats. The U.S. Embassy in Khartoum suspended its operations in April 2023 due to the outbreak of armed conflict in Sudan. The U.S. government cannot provide routine or emergency consular services to U.S. citizens in Sudan due to the current security situation. To report an emergency regarding a U.S. citizen in Sudan, contact U.S. Embassy Cairo at +20-2-2797-3300. Or contact the Department of S...",
         "tags": [
           "travel",
           "warnings",
           "State Department",
           "USA"
         ],
-        "rawHash": "745734c79999f8dc"
+        "rawHash": "2d450f9422dca9ba"
+      },
+      {
+        "id": "e1ed0fabc424d296",
+        "title": "Romania - Level 1: Exercise Normal Precautions",
+        "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.rou.html",
+        "publishedAt": "2025-10-14T00:00:00.000Z",
+        "summary": "Exercise normal precaution in Romania. Exercise normal precautions in Romania. Romania has moderate seismic activity and a history of strong earthquakes. Bucharest faces the highest risk.",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "4be882a6377891f9"
+      },
+      {
+        "id": "ce8db0b1d8491128",
+        "title": "Sri Lanka - Level 2: Exercise Increased Caution",
+        "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.lka.html",
+        "publishedAt": "2025-10-14T00:00:00.000Z",
+        "summary": "Exercise increased caution in Sri Lanka due to civil unrest, terrorism, and landmines. Read the entire Travel Advisory. Demonstrations Protests over the economic and political situation in Sri Lanka can happen at any time. Police have used water cannons and tear gas to disperse protesters. Avoid all gatherings, even peaceful ones. Protests could turn violent with little or no warning. Terrorism There is risk of terrorist violence, including terrorist attacks and other activity in Sri Lanka. V...",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "3d208567caf76add"
       },
       {
         "id": "9684b0731c240900",
@@ -993,60 +475,46 @@
         "rawHash": "3612ef39861c148a"
       },
       {
-        "id": "f8a01c287b5a1d87",
-        "title": "Sri Lanka - Level 2: Exercise Increased Caution",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/sri-lanka-travel-advisory.html",
-        "publishedAt": "2025-10-09T00:00:00.000Z",
-        "summary": "There were no changes to the advisory level. The Other risk indicator was added. Advisory summary was updated Exercise increased caution in Sri Lanka due to unrest, terrorism, and landmines. Read the entire Travel Advisory. Advisory Summary: Demonstrations Protests over the economic and political situation in Sri Lanka can happen at any time. Police have used water cannons and tear gas to disperse protesters. Avoid all gatherings, even peaceful ones. Protests could turn violent with little or...",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "623dea161c1eb6ff"
-      },
-      {
-        "id": "0a77bd5aeadf4569",
-        "title": "Sao Tome and Principe - Level 2: Exercise Increased Caution",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/sao-tome-and-principe-travel-advisory.html",
+        "id": "e02b02646cbfe6c4",
+        "title": "São Tomé and Príncipe - Level 2: Exercise Increased Caution",
+        "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.stp.html",
         "publishedAt": "2025-10-08T00:00:00.000Z",
-        "summary": "Exercise Increased Caution in São Tomé and Príncipe due to health risks. Medical services in São Tomé and Príncipe are limited. There are no adequate trauma or ambulance services. Even minor health issues may require medical evacuation at the traveler’s expense. Review our information on Travel Insurance. If you decide to travel to São Tomé and Príncipe: Medical services for routine and emergency procedures are limited. Read the Health section of the Travel Guidance on this page for more info...",
+        "summary": "Exercise increased caution in São Tomé and Príncipe due to health risks. Medical services in São Tomé and Príncipe are limited. There are no adequate trauma or ambulance services. Even minor health issues may require medical evacuation at the traveler’s expense. Review our information on Travel Insurance.",
         "tags": [
           "travel",
           "warnings",
           "State Department",
           "USA"
         ],
-        "rawHash": "c0033f92b5f98527"
+        "rawHash": "3cd719361a07f6ae"
       },
       {
-        "id": "aaf16644ff3af390",
-        "title": "Maldives - Level 2: Exercise Increased Caution",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/maldives-travel-advisory.html",
-        "publishedAt": "2025-10-07T00:00:00.000Z",
-        "summary": "Reissued Language: There were no changes to the advisory level or risk indicators. Advisory summary was updated. Exercise increased caution in Maldives due to terrorism. Advisory summary Terrorist groups may attack with little or no warning. They may target: Tourist locations Transportation hubs Markets and shopping malls Local government facilities Attacks may occur on remote islands. This can lengthen the response time of authorities. If you decide to travel to Maldives: There is risk of te...",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "21660d3130f6f2f4"
-      },
-      {
-        "id": "0cc16832993ba996",
+        "id": "34eef1ee1247ae1b",
         "title": "Equatorial Guinea - Level 2: Exercise Increased Caution",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/equatorial-guinea-travel-advisory.html",
+        "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.gnq.html",
         "publishedAt": "2025-10-07T00:00:00.000Z",
-        "summary": "There was no change to the advisory level. The \"Other” risk indicator was added. Advisory summary was updated. Exercise Increased Caution in Equatorial Guinea due to risk of crime, health, and arbitrary enforcement of laws. Review our information on Travel to High-Risk Areas. Advisory summary: Crime Petty crime is common throughout the country. Local police may lack the resources to respond effectively to reports of crime, even serious crime. Health Medical services in Equatorial Guinea are l...",
+        "summary": "Exercise increased caution in Equatorial Guinea due to risk of crime, health, and arbitrary enforcement of laws. Crime Petty crime is common throughout the country. Local police may lack the resources to respond effectively to reports of crime, even serious crime. Health Medical services in Equatorial Guinea are limited. There are no adequate trauma or ambulance services. Even minor health issues may require medical evacuation at the traveler’s expense. Be sure to bring enough prescription me...",
         "tags": [
           "travel",
           "warnings",
           "State Department",
           "USA"
         ],
-        "rawHash": "e1f683f8f24863a0"
+        "rawHash": "bb7d9a2fe59e74c2"
+      },
+      {
+        "id": "70f21bb430d8e825",
+        "title": "Maldives - Level 2: Exercise Increased Caution",
+        "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.mdv.html",
+        "publishedAt": "2025-10-07T00:00:00.000Z",
+        "summary": "Exercise increased caution in Maldives due to terrorism. Terrorist groups may attack with little or no warning. They may target: There is risk of terrorist violence, including terrorist attacks and other activity in the Maldives. Visit the U.S. Department of State's country reports on terrorism to learn more. Tourist locations Transportation hubs Markets and shopping malls Local government facilities Attacks may occur on remote islands. This can lengthen the response time of authorities.",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "ce8ccb320bafbeb0"
       },
       {
         "id": "46dac79ef8b03e4b",
@@ -1063,18 +531,18 @@
         "rawHash": "743778fdded35c1a"
       },
       {
-        "id": "ef0f886a4c5ac3bf",
+        "id": "e2ddcbd23754f390",
         "title": "Sierra Leone - Level 2: Exercise Increased Caution",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/sierra-leone-travel-advisory.html",
+        "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.sle.html",
         "publishedAt": "2025-09-15T00:00:00.000Z",
-        "summary": "Exercise increased caution in Sierra Leone due to crime, civil unrest, and inadequate health infrastructure. Advisory Summary: Crime Violent crimes, such as robbery and assault, occur frequently in Sierra Leone, especially in Freetown. Police struggle to respond to serious crime in most places due to limited resources. Do not travel outside the Freetown peninsula after nightfall. There are increased safety hazards and security concerns at night. U.S. government employees in Sierra Leone are p...",
+        "summary": "Exercise increased caution in Sierra Leone due to crime, unrest, and inadequate health infrastructure. Crime Violent crimes, such as robbery and assault, occur frequently in Sierra Leone, especially in Freetown. Police struggle to respond to serious crime in most places due to limited resources. Do not travel outside the Freetown peninsula after nightfall. There are increased safety hazards and security concerns at night. U.S. government employees in Sierra Leone are prohibited from travel ou...",
         "tags": [
           "travel",
           "warnings",
           "State Department",
           "USA"
         ],
-        "rawHash": "8c7635a0e30d2b4d"
+        "rawHash": "49441abbc2aba330"
       },
       {
         "id": "8de888a8a949cf20",
@@ -1103,6 +571,20 @@
           "USA"
         ],
         "rawHash": "2d93d7bb4dcd5a6f"
+      },
+      {
+        "id": "982db16772fb5cda",
+        "title": "Mexico Travel Advisory - Level 2: Exercise Increased Caution",
+        "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.mex.html",
+        "publishedAt": "2025-08-12T00:00:00.000Z",
+        "summary": "Exercise increased caution in Mexico due to terrorism, crime, and kidnapping. Many violent crimes take place in Mexico. They include homicide, kidnapping, carjacking, and robbery. There is a risk of terrorist violence, including terrorist attacks and other activity in Mexico. Visit the U.S. Department of State’s country reports on terrorism to learn more. The U.S. government has limited ability to help in many parts of Mexico. U.S. government employees are not allowed to travel to certain hig...",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "db0480cb598f231f"
       },
       {
         "id": "b269a85d5a83348e",
@@ -1189,6 +671,34 @@
         "rawHash": "bdea9d530686fbf8"
       },
       {
+        "id": "640d5eab1fba59f9",
+        "title": "Libya - Level 4: Do Not Travel",
+        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/libya-travel-advisory.html",
+        "publishedAt": "2025-07-16T00:00:00.000Z",
+        "summary": "Reissued after periodic review with minor edits. Do not travel to Libya for any reason due to crime, terrorism, unexploded landmines, civil unrest, kidnapping, and armed conflict. Read entire Travel Advisory. Country Summary: Terrorism: There is risk of terrorist violence, including terrorist attacks and other activity in Libya. Visit the U.S. Department of State's country reports on terrorism to learn more. Terrorist attacks could occur with little or no warning, targeting public spaces like...",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "af43ef52c4469500"
+      },
+      {
+        "id": "f06997637af17b9e",
+        "title": "Egypt - Level 2: Exercise Increased Caution",
+        "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.egy.html",
+        "publishedAt": "2025-07-15T00:00:00.000Z",
+        "summary": "Exercise increased caution in Egypt due to terrorism, crime, and health. Some areas have increased risk. The U.S. Embassy has limited ability to help dual national U.S.-Egyptian citizens who are arrested or detained. Egyptian law considers dual citizens to be solely Egyptian citizens. Terrorism There is risk of terrorist violence, including terrorist attacks and other activity in Northern and Middle Sinai Peninsula. Visit the U.S. Department of State's country reports on terrorism to learn mo...",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "23f248f87e507516"
+      },
+      {
         "id": "ef093bfed7369cc4",
         "title": "Nigeria - Level 3: Reconsider Travel",
         "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/nigeria-travel-advisory.html",
@@ -1203,20 +713,6 @@
         "rawHash": "6a2c4cf8c4256389"
       },
       {
-        "id": "75c5a77778d7a6fd",
-        "title": "Egypt - Level 2: Exercise Increased Caution",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/egypt-travel-advisory.html",
-        "publishedAt": "2025-07-15T00:00:00.000Z",
-        "summary": "Updated to reflect a change in Travel Advisory level. Exercise increased caution in Egypt due to terrorism, crime, and health. Some areas have increased risk. Read the entire Travel Advisory. Do not travel to: The Northern and Middle Sinai Peninsula due to terrorism. The Western Desert due to risk to safety and security unless traveling with a professionally licensed tour company. Egyptian border areas due to military zones. Country Summary: The U.S. Embassy has limited ability to help dual n...",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "2767e73e26d4c787"
-      },
-      {
         "id": "d3046a2d5141ad79",
         "title": "Haiti - Level 4: Do Not Travel",
         "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/haiti-travel-advisory.html",
@@ -1229,6 +725,48 @@
           "USA"
         ],
         "rawHash": "23a5edc00c79c626"
+      },
+      {
+        "id": "94a7b03ee971f95e",
+        "title": "Mauritania - Level 3: Reconsider Travel",
+        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/mauritania-travel-advisory.html",
+        "publishedAt": "2025-07-15T00:00:00.000Z",
+        "summary": "Reissued after periodic review with minor edits. Reconsider travel to Mauritania due to terrorism and crime. Some areas have increased risk. Read the entire Travel Advisory. Do Not Travel To: Areas marked off-limits by the Mauritanian military. These areas are unsafe due to security risks and terrorist activities. All areas north of the Tropic of Cancer All areas within 100 KM of the Mali and Algeria Border Country Summary: Violent crimes occur frequently outside the Tevragh Zeina neighborhoo...",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "6013c80cd9b7ca3b"
+      },
+      {
+        "id": "b87a5f594c2f0b3a",
+        "title": "Lebanon - Level 4: Do Not Travel",
+        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/lebanon-travel-advisory.html",
+        "publishedAt": "2025-07-03T00:00:00.000Z",
+        "summary": "Updated to reflect the lifting of ordered departure of family members and non-emergency U.S. government personnel. Do Not Travel to Lebanon due to crime, terrorism, civil unrest, kidnapping, unexploded landmines, and the risk of armed conflict. Some areas, especially near the borders, have increased risk. Read the entire Travel Advisory. U.S. Embassy Beirut personnel are restricted from personal travel without advance permission. Additional travel restrictions may be imposed on U.S. personnel...",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "db59ff40d03c030f"
+      },
+      {
+        "id": "bd9d8b8ab4405622",
+        "title": "India - Level 2: Exercise Increased Caution",
+        "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.ind.html",
+        "publishedAt": "2025-06-16T00:00:00.000Z",
+        "summary": "Exercise increased caution in India due to crime and terrorism. Some areas have increased risk. Violent crime and terrorism occur in India. Rape is one of the fastest growing crimes in India. Violent crimes, including sexual assault, happen at tourist sites and other locations. Terrorists may attack with little or no warning. They target: Tourist locations Transportation hubs Markets and shopping malls Government facilities The U.S. government has limited ability to provide emergency services...",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "08aa976e81bb10b6"
       },
       {
         "id": "a853174dad638fd4",
@@ -1259,18 +797,18 @@
         "rawHash": "a5caa9f9a28b3e2e"
       },
       {
-        "id": "5886ccfea6b69410",
+        "id": "a45a978a5cd34c2b",
         "title": "Dominican Republic - Level 2: Exercise Increased Caution",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/dominican-republic-travel-advisory.html",
+        "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.dom.html",
         "publishedAt": "2025-06-12T00:00:00.000Z",
-        "summary": "Updated after periodic review with minor edits. Last updated June 18, 2024. Exercise increased caution in the Dominican Republic due to crime. Advisory Summary: Violent crime is a concern in the Dominican Republic despite more police presence in areas often visited by tourists. Do not display wealth and be wary of meeting individuals from online in secluded locations. If you decide to travel to the Dominican Republic, note that violent crime is a concern throughout the country affecting all r...",
+        "summary": "Exercise increased caution in Dominican Republic due to crime. Violent crime is a concern in the Dominican Republic despite more police presence in areas often visited by tourists. Do not display wealth and be wary of meeting individuals from online in secluded locations.",
         "tags": [
           "travel",
           "warnings",
           "State Department",
           "USA"
         ],
-        "rawHash": "24283da89917da56"
+        "rawHash": "55372d2c4a084f15"
       },
       {
         "id": "e1f8233ddeb4ad39",
@@ -1315,6 +853,34 @@
         "rawHash": "203f4303c57f9778"
       },
       {
+        "id": "470643df02394fe1",
+        "title": "Kenya  - Level 2: Exercise Increased Caution",
+        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/kenya-travel-advisory.html",
+        "publishedAt": "2025-05-30T00:00:00.000Z",
+        "summary": "Updated to include a risk indicator for health and to reflect additional safety and security information. Do Not Travel to: Kenya-Somalia border counties (Garissa, Wajir, Mandera), Tana River County, and coastal areas north of Malindi due to terrorism and kidnapping; West Pokot and western Turkana County due to banditry; Parts of Marsabit and Turkana Counties within 30 miles (50 kilometers) of the Ethiopian border due to cross-border incursions. Reconsider Travel to: The Nairobi neighborhoods...",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "3ceca0590db79528"
+      },
+      {
+        "id": "3a89d6007eda3788",
+        "title": "Australia - Level 1: Exercise Normal Precautions",
+        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/australia-travel-advisory.html",
+        "publishedAt": "2025-05-30T00:00:00.000Z",
+        "summary": "Reissued after periodic review with minor edits. Exercise normal precautions in Australia. Read the country information page for additional information on travel to Australia. If you decide to travel to Australia: Enroll in the Smart Traveler Enrollment Program (STEP) to receive alerts and make it easier to locate you in an emergency. Review the Country Security Report for Australia. Prepare a plan for emergency situations. Review the Traveler’s Checklist. Visit the CDC page for the latest Tr...",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "2a89be39a18d4b9f"
+      },
+      {
         "id": "cfb96558d1a66ab0",
         "title": "Brazil - Level 2: Exercise Increased Caution",
         "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/brazil-travel-advisory.html",
@@ -1327,6 +893,34 @@
           "USA"
         ],
         "rawHash": "c6b1c78a606933b9"
+      },
+      {
+        "id": "c0784707f79efacb",
+        "title": "France - Level 2: Exercise Increased Caution",
+        "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.fra.html",
+        "publishedAt": "2025-05-28T00:00:00.000Z",
+        "summary": "Exercise increased caution in France due to terrorism and unrest. Pickpocketing and phone thefts are common, especially in crowded places. Terrorist groups continue to plan possible attacks in France and may attack with little to no warning. There are also regular, peaceful protests and strikes in Paris and other cities throughout France. Pickpocketing and phone thefts are frequent crimes. They can occur in crowded areas such as: Airports Subways and train cars Tourist attractions Train stati...",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "8e00f57210aa0d10"
+      },
+      {
+        "id": "97b1f180a92f780a",
+        "title": "South Korea - Level 1: Exercise Normal Precautions",
+        "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.kor.html",
+        "publishedAt": "2025-05-28T00:00:00.000Z",
+        "summary": "Exercise normal precaution in the Republic of Korea (ROK or South Korea). Large-scale demonstrations may occur with little notice, potentially disrupting transportation and other essential services. Tensions on the Korean Peninsula remain high. North Korea continues to conduct missile launches and other military activities that may increase tensions. Travelers should monitor local developments and remain vigilant. The South Korean government conducts civil emergency drills throughout the year...",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "4b3aef3f7f372e3b"
       },
       {
         "id": "4812815d1fe5ccb9",
@@ -1343,18 +937,32 @@
         "rawHash": "85dc7383ef5d0c63"
       },
       {
-        "id": "0829e302a331b6af",
-        "title": "South Korea - Level 1: Exercise Normal Precautions",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/south-korea-travel-advisory.html",
-        "publishedAt": "2025-05-28T00:00:00.000Z",
-        "summary": "Updated to reflect information on demonstrations and ongoing physician shortage. Exercise normal precautions when traveling to the Republic of Korea (ROK or South Korea). Advisory summary: Large-scale demonstrations related to the domestic political situation may occur with little notice, potentially disrupting transportation and other essential services. Tensions on the Korean Peninsula remain high. North Korea continues to conduct missile launches and other military activities that may incr...",
+        "id": "477a107812cce516",
+        "title": "South Africa - Level 2: Exercise Increased Caution",
+        "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.zaf.html",
+        "publishedAt": "2025-05-27T00:00:00.000Z",
+        "summary": "Exercise increased caution in South Africa due to crime, terrorism, unrest, and kidnapping. Violent crime is common and includes robbery, rape, carjacking and mugging. There are also \"smash-and-grab\" attacks on vehicles. Violent crime is more common in the downtown areas of big cities, especially after dark. Kidnapping is a threat in South Africa. Kidnappers target U.S. citizens and other foreign travelers to steal money. Captors often force victims to withdraw cash or give online account pas...",
         "tags": [
           "travel",
           "warnings",
           "State Department",
           "USA"
         ],
-        "rawHash": "1d803bd984cb35d9"
+        "rawHash": "f185d9faba8004d9"
+      },
+      {
+        "id": "f119920b9c1b0e4d",
+        "title": "Italy - Level 2: Exercise Increased Caution",
+        "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.ita.html",
+        "publishedAt": "2025-05-23T00:00:00.000Z",
+        "summary": "Exercise increased caution in Italy due to terrorism. There is risk of terrorist violence, including terrorist attacks and other activity in Italy. Visit the U.S. Department of State's country reports on terrorism to learn more. Terrorists may attack with little or no warning. Common targets include: Tourist spots Transportation centers Shopping malls and markets Local government buildings Hotels, clubs and restaurants Religious sites Parks Sporting and cultural events Schools Airports Public...",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "fd3a8d56af7cd33d"
       },
       {
         "id": "5cca607356050f51",
@@ -1383,6 +991,20 @@
           "USA"
         ],
         "rawHash": "d3a961695bcbd65b"
+      },
+      {
+        "id": "a31df82074244509",
+        "title": "Vanuatu - Level 1: Exercise Normal Precautions",
+        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/vanuatu-travel-advisory.html",
+        "publishedAt": "2025-05-22T00:00:00.000Z",
+        "summary": "Updated to reflect lowering the Travel Advisory Level from Level 3 to Level 1 due to ongoing recovery efforts and removal of the Natural Disaster (N) indicator. Exercise normal precautions in Vanuatu. Country Summary: Infrastructure and roads in Port Vila and the surrounding area were damaged during the December 2024 earthquake, with repairs in progress. Read the country information page for additional information on travel to Vanuatu. If you decide to travel to Vanuatu: Monitor local reports...",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "0e918b4b30d91a68"
       },
       {
         "id": "30d3ac96b93fd00f",
@@ -1441,18 +1063,18 @@
         "rawHash": "860912e5c883f2a0"
       },
       {
-        "id": "502d3702f718c70d",
+        "id": "391c1aa8ae85f28c",
         "title": "Japan - Level 1: Exercise Normal Precautions",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/japan-travel-advisory.html",
+        "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.jpn.html",
         "publishedAt": "2025-05-15T00:00:00.000Z",
-        "summary": "Reissued after periodic review without changes. Exercise normal precautions in Japan. Read the country information page for additional information on travel to Japan. If you decide to travel to Japan, U.S. citizens should always exercise caution when traveling abroad. Use these general tips to stay safe: Enroll in the Smart Traveler Enrollment Program (STEP) to receive messages and Alerts from the U.S. Embassy and make it easier to locate you in an emergency. Review the Country Security Repor...",
+        "summary": "Exercise normal precaution in Japan. U.S. citizens should always exercise caution when traveling abroad. Use these general tips to stay safe.",
         "tags": [
           "travel",
           "warnings",
           "State Department",
           "USA"
         ],
-        "rawHash": "c36b99abe600dc3b"
+        "rawHash": "8e17f0211ecf7065"
       },
       {
         "id": "ef29e891f6c578bc",
@@ -1469,18 +1091,32 @@
         "rawHash": "75ad9318603f6d04"
       },
       {
-        "id": "7d934832a1c23524",
+        "id": "dfc89a9def010615",
         "title": "Germany - Level 2: Exercise Increased Caution",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/germany-travel-advisory.html",
+        "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.deu.html",
         "publishedAt": "2025-05-13T00:00:00.000Z",
-        "summary": "Reissued after periodic review with updates to Advisory Summary. Exercise increased caution in Germany due to terrorism. Advisory Summary: Terrorist groups and lone actors remain a constant threat in Germany and Europe, attacking people in public locations with knives, small arms, rudimentary explosive devices, and vehicles. Such attacks may occur with little or no warning and target: Tourist locations Transportation centers (airports, train, or bus stations) Markets and shopping malls Local ...",
+        "summary": "Exercise increased caution in Germany due to terrorism. Terrorist groups and lone actors remain a constant threat in Germany and Europe, attacking people in public locations with knives, small arms, rudimentary explosive devices, and vehicles. Such attacks may occur with little or no warning and target: Tourist locations Transportation centers (airports, train, or bus stations) Markets and shopping malls Local government facilities Hotels, clubs, and restaurants Places of worship and educatio...",
         "tags": [
           "travel",
           "warnings",
           "State Department",
           "USA"
         ],
-        "rawHash": "4ac67d4c8a9c64ac"
+        "rawHash": "98e142482f15b397"
+      },
+      {
+        "id": "b96d2d6233a8a9e3",
+        "title": "Spain - Level 2: Exercise Increased Caution",
+        "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.esp.html",
+        "publishedAt": "2025-05-12T00:00:00.000Z",
+        "summary": "Exercise increased caution in Spain due to terrorism and unrest. Terrorist groups continue plotting possible attacks in Spain. Terrorists may attack with little or no warning and target: Tourist locations Transportation centers like airports and train stations Markets and shopping malls Local government facilities Hotels, clubs, and restaurants Places of worship and educational institutions Parks Major sporting and cultural events Demonstrations are common. They may take place in response to ...",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "f27299d785a1a8bc"
       },
       {
         "id": "462531762d5343f7",
@@ -1497,18 +1133,32 @@
         "rawHash": "b3166d09f2f15291"
       },
       {
-        "id": "a8d09cdf0974b12d",
-        "title": "Spain - Level 2: Exercise Increased Caution",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/spain-travel-advisory.html",
+        "id": "8f4a3f13d0ed5faa",
+        "title": "Guyana - Level 3: Reconsider Travel",
+        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/guyana-travel-advisory.html",
         "publishedAt": "2025-05-12T00:00:00.000Z",
-        "summary": "Reissued after periodic review with minor edits. Exercise increased caution in Spain due to terrorism and civil unrest. Country Summary: Terrorist groups continue plotting possible attacks in Spain. Terrorists may attack with little or no warning and target: Tourist locations Transportation centers (airports/train stations) Markets and shopping malls Local government facilities Hotels, clubs, and restaurants Places of worship and educational institutions Parks Major sporting and cultural even...",
+        "summary": "Reissued after periodic review with minor changes. Reconsider travel to Guyana due to crime. Country Summary: Violent crime, including murder and armed robbery, is common, especially at night. Local police often lack the resources to respond effectively to serious criminal incidents. Read the country information page for additional information on travel to Guyana. If you decide to travel to Guyana: Be extra vigilant when visiting banks or ATMs. Be aware of your surroundings. Avoid walking or ...",
         "tags": [
           "travel",
           "warnings",
           "State Department",
           "USA"
         ],
-        "rawHash": "0fd750d38e98acc5"
+        "rawHash": "83db28edae6c4462"
+      },
+      {
+        "id": "2a27f70dc4589656",
+        "title": "United Kingdom - Level 2: Exercise Increased Caution",
+        "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.gbr.html",
+        "publishedAt": "2025-05-08T00:00:00.000Z",
+        "summary": "Exercise increased caution in the United Kingdom due to terrorism. There is risk of terrorist violence, including terrorist attacks and other activity in the United Kingdom. Visit the U.S. Department of State's country reports on terrorism to learn more. Terrorist groups continue plotting possible attacks in the United Kingdom. Terrorists may attack with little or no warning and target: Tourist locations Transportation hubs (airports) Markets and shopping malls Local government facilities Hot...",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "45cee398df012ee5"
       },
       {
         "id": "a4234cb4cef32cfe",
@@ -1523,20 +1173,6 @@
           "USA"
         ],
         "rawHash": "d53fe649c195c0b5"
-      },
-      {
-        "id": "444b4d30d4c121cf",
-        "title": "United Kingdom - Level 2: Exercise Increased Caution",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/united-kingdom-travel-advisory.html",
-        "publishedAt": "2025-05-08T00:00:00.000Z",
-        "summary": "Reissued after periodic review with minor edits. Exercise increased caution in the United Kingdom due to terrorism. Country Summary: There is risk of terrorist violence, including terrorist attacks and other activity in the United Kingdom. Visit the U.S. Department of State's country reports on terrorism to learn more. Terrorist groups continue plotting possible attacks in the United Kingdom. Terrorists may attack with little or no warning, targeting tourist locations, transportation hubs, ma...",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "727ccf34dce4fba0"
       },
       {
         "id": "92f35475a1a5a1ed",
@@ -1609,18 +1245,18 @@
         "rawHash": "16e613055ced752e"
       },
       {
-        "id": "dba95fdeed0103a1",
+        "id": "b31fbeaec072a717",
         "title": "North Korea - Level 4: Do Not Travel",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/north-korea-travel-advisory.html",
+        "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.prk.html",
         "publishedAt": "2025-04-29T00:00:00.000Z",
-        "summary": "Reissued after periodic review with minor edits. Do not travel to North Korea due to the continuing serious risk of arrest, long-term detention, and the threat of wrongful detention of U.S. nationals. Do not travel to the Democratic People’s Republic of Korea for any reason. U.S. passports cannot be used to travel to, in, or through the Democratic People's Republic of Korea (DPRK or North Korea) unless they are specially validated for such travel by the Secretary of State. Special validations...",
+        "summary": "Do not travel to North Korea due to wrongful detention and other risks. Do not travel to North Korea due to the continuing serious risk of arrest, long-term detention, and the threat of wrongful detention of U.S. citizens. Do not travel to the Democratic People’s Republic of Korea for any reason. U.S. passports cannot be used to travel to, in, or through the Democratic People's Republic of Korea (DPRK or North Korea) unless they are specially validated for such travel by the Secretary of Stat...",
         "tags": [
           "travel",
           "warnings",
           "State Department",
           "USA"
         ],
-        "rawHash": "f47825cff6bac390"
+        "rawHash": "7100dc9cf50f5aad"
       },
       {
         "id": "9d8d5da6e95dd9a8",
@@ -1665,6 +1301,20 @@
         "rawHash": "1d7c6baaedcd3602"
       },
       {
+        "id": "ca958e10a234ad1b",
+        "title": "Czechia - Level 1: Exercise Normal Precautions",
+        "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.cze.html",
+        "publishedAt": "2025-04-28T00:00:00.000Z",
+        "summary": "Exercise normal precaution in Czechia. Czechia is generally a safe destination for travelers.",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "5409bebcba64c505"
+      },
+      {
         "id": "c167e4350924713e",
         "title": "Morocco - Level 2: Exercise Increased Caution",
         "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/morocco-travel-advisory.html",
@@ -1677,6 +1327,20 @@
           "USA"
         ],
         "rawHash": "b679261da5011c7d"
+      },
+      {
+        "id": "e7d379c275eafb8b",
+        "title": "Kyrgyzstan - Level 1: Exercise Normal Precautions",
+        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/the-kyrgyz-republic-travel-advisory.html",
+        "publishedAt": "2025-04-21T00:00:00.000Z",
+        "summary": "Reissued after periodic review with edits to the area of higher risk in the border region with Tajikistan. Exercise normal precautions in the Kyrgyz Republic. Some areas have increased risk. Read the entire Travel Advisory. Exercise increased caution in: The border region with Tajikistan. Read the country information page for additional information on travel to the Kyrgyz Republic. If you decide to travel to the Kyrgyz Republic: Monitor local media for breaking events and be prepared to adjus...",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "6edeb41bf35ca096"
       },
       {
         "id": "fd74f6d5e048b3ec",
@@ -1763,6 +1427,20 @@
         "rawHash": "f983f258b6f568dc"
       },
       {
+        "id": "0dbfb6683749d618",
+        "title": "Kuwait - Level 1: Exercise Normal Precautions",
+        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/kuwait-travel-advisory.html",
+        "publishedAt": "2025-04-08T00:00:00.000Z",
+        "summary": "Reissued after periodic review with minor edits. Exercise normal precautions in Kuwait. Some areas have higher risks. Read this whole Travel Advisory. Exercise increased caution in the Jleeb Al-Shuyoukh area in Kuwait City because of crime. Do not travel to the desert area near the border with Iraq because of bombs, shells, and landmines left over from the 1990 Gulf War. The Federal Aviation Administration (FAA) has issued a Notice to Airmen (NOTAM) or a Special Federal Aviation Regulation (S...",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "ee1e304aea5f8207"
+      },
+      {
         "id": "f4dacc707640c0d7",
         "title": "The Bahamas - Level 2: Exercise Increased Caution",
         "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/the-bahamas-travel-advisory.html",
@@ -1833,20 +1511,6 @@
         "rawHash": "2583a3dec3e610ea"
       },
       {
-        "id": "470643df02394fe1",
-        "title": "Kenya  - Level 2: Exercise Increased Caution",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/kenya-travel-advisory.html",
-        "publishedAt": "2025-03-17T00:00:00.000Z",
-        "summary": "Updated to include a risk indicator for health and to reflect additional safety and security information. Do Not Travel to: Kenya-Somalia border counties (Garissa, Wajir, Mandera), Tana River County, and coastal areas north of Malindi due to terrorism and kidnapping; West Pokot and western Turkana County due to banditry; Parts of Marsabit and Turkana Counties within 30 miles (50 kilometers) of the Ethiopian border due to cross-border incursions. Reconsider Travel to: The Nairobi neighborhoods...",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "25f387d178dce8f8"
-      },
-      {
         "id": "5906eb05f8905117",
         "title": "Georgia - Level 1: Exercise Normal Precautions",
         "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/georgia-travel-advisory.html",
@@ -1859,6 +1523,20 @@
           "USA"
         ],
         "rawHash": "3cdb730cdce2d3e9"
+      },
+      {
+        "id": "69e2dc385de90fd4",
+        "title": "Samoa - Level 1: Exercise Normal Precautions",
+        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/samoa-travel-advisory.html",
+        "publishedAt": "2025-03-10T00:00:00.000Z",
+        "summary": "Reissued after periodic review with minor edits. Exercise normal precautions in Samoa. Read the country information page for additional information on travel to Samoa. If you decide to travel to Samoa: Enroll in the Smart Traveler Enrollment Program (STEP) to receive Alerts from the U.S. Embassy. It makes it easier to locate you in an emergency. Review the Country Security Report for Samoa. Visit the CDC page for the latest Travel Health Information related to your travel and return to the Un...",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "a4d47af9b38988c2"
       },
       {
         "id": "af28009fdaaabdc1",
@@ -1903,32 +1581,18 @@
         "rawHash": "cf3f54e4880af568"
       },
       {
-        "id": "bcf706f64915ccfc",
-        "title": "Turks and Caicos Islands - Level 2: Exercise Increased Caution",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/turks-and-caicos-travel-advisory.html",
-        "publishedAt": "2025-03-04T00:00:00.000Z",
-        "summary": "Updated to reflect information on traveling with firearms and ammunition. Exercise increased caution in the Turks and Caicos Islands due to crime. Country Summary: Most crime occurs in Providenciales. Police may have limited investigatory resources. U.S. Embassy Nassau, located in The Bahamas, provides consular services (including assistance to victims of crime) for U.S. citizens in the Turks and Caicos Islands. Firearms and ammunition, including single bullets brought by mistake in carry-on ...",
+        "id": "2ecb6294a5c0a2e0",
+        "title": "Turkmenistan - Level 1: Exercise Normal Precautions",
+        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/turkmenistan-travel-advisory.html",
+        "publishedAt": "2025-02-28T00:00:00.000Z",
+        "summary": "Reissued after periodic review with no changes. Exercise normal precautions in Turkmenistan. Please read the country information page for additional information on travel to Turkmenistan. If you decide to travel to Turkmenistan: Enroll in the Smart Traveler Enrollment Program (STEP) to receive security messages and make it easier to locate you in an emergency. Review the Country Security Report for Turkmenistan. Prepare a backup plan for emergency situations. Review the Traveler’s Checklist. ...",
         "tags": [
           "travel",
           "warnings",
           "State Department",
           "USA"
         ],
-        "rawHash": "b4986b1c87927d54"
-      },
-      {
-        "id": "cacf17d634bfa9be",
-        "title": "Portugal - Level 1: Exercise Normal Precautions",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/portugal-travel-advisory.html",
-        "publishedAt": "2025-03-03T00:00:00.000Z",
-        "summary": "Reissued after periodic review with minor edits. Exercise normal precautions in Portugal. Read the country information page for additional information on travel to Portugal. If you decide to travel to Portugal: Enroll in the Smart Traveler Enrollment Program (STEP) to receive travel alerts and make it easier to locate you in an emergency. Prepare a backup plan for emergency situations. Review the Traveler’s Checklist. Visit the CDC page for the latest Travel Health Information related to your...",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "cf5559bfd3c8eb35"
+        "rawHash": "8dc575d2537575f1"
       },
       {
         "id": "c11b79bef84ee837",
@@ -1957,6 +1621,20 @@
           "USA"
         ],
         "rawHash": "5e3b8b186adb8812"
+      },
+      {
+        "id": "2db25525be80c20b",
+        "title": "Federated States of Micronesia - Level 1: Exercise Normal Precautions",
+        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/federated-states-of-micronesia-travel-advisory.html",
+        "publishedAt": "2025-01-22T00:00:00.000Z",
+        "summary": "Reissued after periodic review without changes. Exercise normal precautions in the Federated States of Micronesia (FSM). Read the country information page for additional information on travel to the FSM. If you decide to travel to the FSM: Monitor available local news reports and be prepared to adjust your plans. The FSM has a limited media environment, so breaking news may only be available via social media or word of mouth. Visit the FSM government website if appropriate for non-health cond...",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "f9c051637694121a"
       },
       {
         "id": "276573af563bd3b7",
@@ -2027,6 +1705,20 @@
           "USA"
         ],
         "rawHash": "ef9787f7cfad6464"
+      },
+      {
+        "id": "189962873d84fb7e",
+        "title": "New Zealand - Level 1: Exercise Normal Precautions",
+        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/new-zealand-travel-advisory.html",
+        "publishedAt": "2025-01-03T00:00:00.000Z",
+        "summary": "Reissued after periodic review with minor edits. Exercise normal precautions in New Zealand. Read the country information page for additional information on travel to New Zealand. If you decide to travel to New Zealand: Enroll in the Smart Traveler Enrollment Program (STEP) to receive Alerts and make it easier to locate you in an emergency. Follow the Department of State on Facebook and X/Twitter. Review the Country Security Report for New Zealand. Visit the CDC page for the latest Travel Hea...",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "95869cb0e112e9b0"
       },
       {
         "id": "2cf51a98792ea3ee",
@@ -2169,6 +1861,20 @@
         "rawHash": "aa36e3418b4a04cd"
       },
       {
+        "id": "2ec68d225e818d9d",
+        "title": "Guinea - Level 2: Exercise Increased Caution",
+        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/guinea-travel-advisory.html",
+        "publishedAt": "2024-12-12T00:00:00.000Z",
+        "summary": "Updated to reflect change in Travel Advisory from a Level 3 to a Level 2 and removing the “E” (time-limited event) indicator related to the catastrophic 2023 fuel depot explosion and its after-effects. Exercise increased caution in Guinea due to crime, civil unrest, and inadequate health infrastructure. Country Summary: There is considerable risk of crimes of opportunity in Guinea, especially in Conakry, such as pickpocketing, purse snatching, theft of valuables from vehicles, assaults, and r...",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "0d508c1546c55ab0"
+      },
+      {
         "id": "33110a19fc2f8eaa",
         "title": "Costa Rica - Level 2: Exercise Increased Caution",
         "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.cri.html",
@@ -2209,6 +1915,20 @@
           "USA"
         ],
         "rawHash": "c2d4fa2070ba21fb"
+      },
+      {
+        "id": "71263cc8f15d35fb",
+        "title": "Malawi - Level 2: Exercise Increased Caution",
+        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/malawi-travel-advisory.html",
+        "publishedAt": "2024-12-06T00:00:00.000Z",
+        "summary": "Reissued after periodic review without changes. Exercise increased caution in Malawi due to crime and civil unrest. Country Summary: Violent crime such as theft, burglary, armed robbery, and assault is common. The capabilities of the Malawi Police Service are growing but its resources and abilities to deter and investigate crimes, assist victims, and apprehend criminals are limited. Demonstrations may occur and increase in frequency due to political issues and events such as elections. Tear g...",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "5c782b7e54773073"
       },
       {
         "id": "923b12013ae71a00",
@@ -2295,6 +2015,20 @@
         "rawHash": "0653f022a25470c7"
       },
       {
+        "id": "cbc14a07e2f958ea",
+        "title": "Kosovo - Level 2: Exercise Increased Caution",
+        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/kosovo-travel-advisory.html",
+        "publishedAt": "2024-12-02T00:00:00.000Z",
+        "summary": "Last Update: Reissued after periodic review with minor edits Exercise increased caution due to terrorism. Some areas have increased risk. Read the entire Travel Advisory. Reconsider Travel To: Country Summary: Terrorist groups continue plotting attacks in the Balkans region, including Kosovo. Terrorists may attack with little or no warning. They may target: High-profile public events (sporting contests, political rallies, demonstrations, holiday events, celebratory gatherings, etc.) Hotels, c...",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "ec2948d50ac04f4d"
+      },
+      {
         "id": "df2248e2ab6f0a9a",
         "title": "Moldova - Level 2: Exercise Increased Caution",
         "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/moldova-travel-advisory.html",
@@ -2321,6 +2055,34 @@
           "USA"
         ],
         "rawHash": "727431bd68d8b156"
+      },
+      {
+        "id": "42da3c99806a9832",
+        "title": "Hong Kong - Level 2: Exercise Increased Caution",
+        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/hong-kong-travel-advisory.html",
+        "publishedAt": "2024-11-27T00:00:00.000Z",
+        "summary": "Exercise increased caution due to the arbitrary enforcement of local laws. Summary: Hong Kong SAR authorities have dramatically restricted civil liberties since the Government of the People’s Republic of China (PRC) imposed the Law of the PRC on Safeguarding National Security in the Hong Kong SAR on June 30, 2020. Following the Hong Kong SAR government’s enactment of its own Safeguarding National Security Ordinance on March 23, 2024, Hong Kong SAR authorities are expected to take additional a...",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "51d72bfebba13713"
+      },
+      {
+        "id": "ca47bd1da64b8717",
+        "title": "Macau - Level 3: Reconsider Travel",
+        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/macau-travel-advisory.html",
+        "publishedAt": "2024-11-27T00:00:00.000Z",
+        "summary": "Reconsider travel due to a limited ability to provide emergency consular services. Exercise increased caution due to the arbitrary enforcement of local laws. Summary: The U.S. government has a limited ability to provide emergency services to U.S. citizens in the Macau SAR due to People’s Republic of China (PRC) Ministry of Foreign Affairs travel restrictions on U.S. diplomatic personnel. Even in an emergency, the PRC Ministry of Foreign Affairs requires all U.S. diplomatic personnel, includin...",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "0bf54ab5cc5f0857"
       },
       {
         "id": "e4a1ea321e6ad6ea",
@@ -2393,6 +2155,20 @@
         "rawHash": "e38acf31aaa18da7"
       },
       {
+        "id": "9f95cdd02a61a1e1",
+        "title": "Bermuda - Level 1: Exercise Normal Precautions",
+        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/bermuda-travel-advisory.html",
+        "publishedAt": "2024-11-12T00:00:00.000Z",
+        "summary": "Reissued after periodic review with minor edits. Exercise normal precautions in Bermuda. Read the country information page for additional information on travel to Bermuda. If you decide to travel to Bermuda: Enroll in the Smart Traveler Enrollment Program (STEP) to receive Alerts and make it easier to locate you in an emergency. Follow the Department of State on Facebook and X/Twitter. Review the Country Security Report for Bermuda. Prepare a contingency plan for emergency situations. Review ...",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "6f4aa48961b79606"
+      },
+      {
         "id": "5f948eebc1853230",
         "title": "Togo - Level 2: Exercise Increased Caution",
         "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/togo-travel-advisory.html",
@@ -2419,6 +2195,20 @@
           "USA"
         ],
         "rawHash": "41e2683a11f43647"
+      },
+      {
+        "id": "4b15d7b442689c63",
+        "title": "Greenland - Level 2: Exercise Increased Caution",
+        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/greenland-travel-advisory.html",
+        "publishedAt": "2024-10-29T00:00:00.000Z",
+        "summary": "Updated to reflect a new separate travel advisory from the Kingdom of Denmark. Exercise increased caution in Greenland due to environmental hazards posed by extreme weather conditions and limited emergency services. Country Summary: The U.S. government’s ability to provide consular services to U.S. citizens in Greenland is extremely limited. Greenland’s landscape includes vast stretches of territory remote from cities and settlements. The weather can be harsh, and resources to provide emergen...",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "8b5204b108870a91"
       },
       {
         "id": "9a03cc5b95d90b25",
@@ -2463,6 +2253,20 @@
         "rawHash": "18e062140937ce1c"
       },
       {
+        "id": "98ad34c703c1cc57",
+        "title": "Republic of the Congo - Level 2: Exercise Increased Caution",
+        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/republic-of-the-congo-travel-advisory.html",
+        "publishedAt": "2024-10-02T00:00:00.000Z",
+        "summary": "Reissued after periodic review with minor updates. Exercise increased caution in the Republic of the Congo due to crime. Country Summary: While not common, violent crime, such as armed robbery and assault, remains a concern throughout the Republic of the Congo. The U.S. government has limited ability to provide emergency services to U.S. citizens outside Brazzaville. U.S. government employees must use two vehicles for all overland travel outside Brazzaville. In Pointe-Noire, they are restrict...",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "290678f65e8a8e4b"
+      },
+      {
         "id": "df077679d83be777",
         "title": "Uzbekistan - Level 1: Exercise Normal Precautions",
         "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/uzbekistan-travel-advisory.html",
@@ -2503,6 +2307,20 @@
           "USA"
         ],
         "rawHash": "824708500fbc6721"
+      },
+      {
+        "id": "2d25965999cc63f0",
+        "title": "Panama - Level 2: Exercise Increased Caution",
+        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/panama-travel-advisory.html",
+        "publishedAt": "2024-09-23T00:00:00.000Z",
+        "summary": "Updated to reflect information on areas of civil unrest. Exercise increased caution in Panama due to crime and potential for civil unrest. Some areas have increased risk. Read the entire travel advisory. Do not travel to: Parts of the Mosquito Gulf due to crime. Parts of the Darién Region due to crime. Read the country information page for additional information on travel to Panama. Country Summary: Crime occurs in Panama, including theft and residential break-ins. Crimes of opportunity such ...",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "a5580548c258bd40"
       },
       {
         "id": "615c5370f755c1a5",
@@ -2559,6 +2377,34 @@
           "USA"
         ],
         "rawHash": "555cb347135c1369"
+      },
+      {
+        "id": "3f0b4bd265958165",
+        "title": "Bahrain - Level 2: Exercise Increased Caution",
+        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/bahrain-travel-advisory.html",
+        "publishedAt": "2024-09-09T00:00:00.000Z",
+        "summary": "Reissued after periodic review without changes. Exercise increased caution in Bahrain due to terrorism. Country Summary: Terrorist groups continue plotting possible attacks in Bahrain. Terrorists may attack with little or no warning. Targets may include tourist sites, transportation hubs, markets, shopping malls, and government facilities. Read the country information page for additional information on travel to Bahrain. If you decide to travel to Bahrain: Enroll in the Smart Traveler Enrollm...",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "1727c8de7e8feecc"
+      },
+      {
+        "id": "b45089b12a58b67d",
+        "title": "Cayman Islands - Level 1: Exercise Normal Precautions",
+        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/cayman-islands-travel-advisory.html",
+        "publishedAt": "2024-09-04T00:00:00.000Z",
+        "summary": "Reissued after periodic review with minor edits. Exercise normal precautions in the Cayman Islands. Read the country information page for additional information on travel to the Cayman If you decide to travel to the Cayman Islands: Enroll in the Smart Traveler Enrollment Program (STEP) to receive Alerts and make it easier to locate you in an emergency. Follow the Department of State on Facebook and X/Twitter. Review the Country Security Report for the Cayman Islands Prepare a contingency plan...",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "560d3633ec3c8cb3"
       },
       {
         "id": "0ad8e38216428d0d",
@@ -2729,6 +2575,20 @@
         "rawHash": "fce032930ce77c3b"
       },
       {
+        "id": "45bd473437a972cd",
+        "title": "Montserrat - Level 1: Exercise Normal Precautions",
+        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/montserrat-travel-advisory.html",
+        "publishedAt": "2024-08-22T00:00:00.000Z",
+        "summary": "Reissued after periodic review with minor edits. Exercise normal precautions in Montserrat. Read the country information page for additional information on travel to Montserrat. If you decide to travel to Montserrat: Enroll in the Smart Traveler Enrollment Program (STEP) to receive Alerts and make it easier to locate you in an emergency. Follow the Department of State on Facebook and X/Twitter. Review the Country Security Report for the Eastern Caribbean, which includes Montserrat. Prepare a ...",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "03ad720b6cda2564"
+      },
+      {
         "id": "29c8f5dd35340ecf",
         "title": "Hungary - Level 1: Exercise Normal Precautions",
         "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/hungary-travel-advisory.html",
@@ -2769,6 +2629,76 @@
           "USA"
         ],
         "rawHash": "fe327c1c3ffae087"
+      },
+      {
+        "id": "ff8cf093f904d279",
+        "title": "Comoros - Level 2: Exercise Increased Caution",
+        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/comoros-travel-advisory.html",
+        "publishedAt": "2024-08-19T00:00:00.000Z",
+        "summary": "Updated to reflect information on election-related civil unrest. Exercise increase caution in Comoros due to crime and civil unrest. Protests occur spontaneously in Comoros and are typically motivated by political factors. Most protests occur in Moroni, and some have turned violent. Protesters have also engaged in the destruction of property. The U.S. Government requires its personnel to obtain prior approval for travel to Comoros, and special permission is also required for U.S. officials to...",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "3ee064f47c59e111"
+      },
+      {
+        "id": "9753e00f1ebb1a34",
+        "title": "Sint Maarten - Level 1: Exercise Normal Precautions",
+        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/sint-maarten-travel-advisory.html",
+        "publishedAt": "2024-08-19T00:00:00.000Z",
+        "summary": "Reissued after periodic review without changes. Exercise normal precautions in Sint Maarten. Read the country information page for additional information on travel to Sint Maarten. If you decide to travel to Sint Maarten: Enroll in the Smart Traveler Enrollment Program (STEP) to receive Alerts and make it easier to locate you in an emergency. Follow the Department of State on Facebook and X/Twitter. Review the Country Security Report for the Dutch Caribbean. Prepare a contingency plan for eme...",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "721a681390a307e0"
+      },
+      {
+        "id": "b2a1ea84e806573f",
+        "title": "Sint Eustatius - Level 1: Exercise Normal Precautions",
+        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/sint-eustatius-travel-advisory.html",
+        "publishedAt": "2024-08-19T00:00:00.000Z",
+        "summary": "Reissued after periodic review without changes. Exercise normal precautions in Sint Eustatius. Read the country information page for additional information on travel to Sint Eustatius. If you decide to travel to Sint Eustatius: Read the Department of State’s COVID-19 page before planning any international travel, and read the Consulate's COVID-19 page for country-specific information on COVID-19 information. Enroll in the Smart Traveler Enrollment Program (STEP) to receive Alerts and make it ...",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "6ab1a047f730a2a1"
+      },
+      {
+        "id": "876b0dcae9a3c4c8",
+        "title": "Bonaire - Level 1: Exercise Normal Precautions",
+        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/bonaire-travel-advisory.html",
+        "publishedAt": "2024-08-19T00:00:00.000Z",
+        "summary": "Reissued after periodic review without changes. Exercise normal precautions in Bonaire. Read the country information page for additional information on travel to Bonaire. If you decide to travel to Bonaire: Enroll in the Smart Traveler Enrollment Program (STEP) to receive Alerts and make it easier to locate you in an emergency. Follow the Department of State on Facebook and X/Twitter. Review the Country Security Report for the Dutch Caribbean. Prepare a contingency plan for emergency situatio...",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "ce015b96cf9f985a"
+      },
+      {
+        "id": "fbe4cd834b25e667",
+        "title": "Saba - Level 1: Exercise Normal Precautions",
+        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/saba-travel-advisory.html",
+        "publishedAt": "2024-08-19T00:00:00.000Z",
+        "summary": "Reissued after periodic review without changes. Exercise normal precautions in Saba. Read the country information page for additional information on travel to Saba. If you decide to travel to Saba: Read the Department of State’s COVID-19 page before planning any international travel, and read the Consulate's COVID-19 page for country-specific COVID-19 information. Enroll in the Smart Traveler Enrollment Program (STEP) to receive Alerts and make it easier to locate you in an emergency. Follow ...",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "fa71777c0ac26890"
       },
       {
         "id": "2048417e0b595c9c",
@@ -2911,6 +2841,20 @@
         "rawHash": "fbdf461fc831e96d"
       },
       {
+        "id": "3be4a1c81a645165",
+        "title": "Eswatini - Level 2: Exercise Increased Caution",
+        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/eswatini-travel-advisory.html",
+        "publishedAt": "2024-07-01T00:00:00.000Z",
+        "summary": "Reissued after periodic review without changes. Exercise increased caution in Eswatini due to crime and civil unrest. Country Summary: Crime is common in Eswatini and sporadic armed robberies and carjackings do occur. Local police may lack the resources to deal effectively with criminal incidents. Demonstrations and protests occur sporadically in Eswatini. U.S. citizens are reminded to avoid all gatherings, even peaceful ones, as they could turn violent with little or no warning. Read the cou...",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "935ffaaef060c6a8"
+      },
+      {
         "id": "07c82fb2bebbb582",
         "title": "Bolivia - Level 2: Exercise Increased Caution",
         "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/bolivia-travel-advisory.html",
@@ -2939,20 +2883,6 @@
         "rawHash": "e16e76b1419bce4d"
       },
       {
-        "id": "ff8cf093f904d279",
-        "title": "Comoros - Level 2: Exercise Increased Caution",
-        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/comoros-travel-advisory.html",
-        "publishedAt": "2024-05-28T00:00:00.000Z",
-        "summary": "Updated to reflect information on election-related civil unrest. Exercise increase caution in Comoros due to crime and civil unrest. Protests occur spontaneously in Comoros and are typically motivated by political factors. Most protests occur in Moroni, and some have turned violent. Protesters have also engaged in the destruction of property. The U.S. Government requires its personnel to obtain prior approval for travel to Comoros, and special permission is also required for U.S. officials to...",
-        "tags": [
-          "travel",
-          "warnings",
-          "State Department",
-          "USA"
-        ],
-        "rawHash": "7ed17951519598ae"
-      },
-      {
         "id": "bc3dd66a0522795b",
         "title": "Benin - Level 2: Exercise Increased Caution",
         "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/benin-travel-advisory.html",
@@ -2965,6 +2895,34 @@
           "USA"
         ],
         "rawHash": "1ae849c56d97cbba"
+      },
+      {
+        "id": "f91969a3f672fe3c",
+        "title": "Cote d Ivoire - Level 2: Exercise Increased Caution",
+        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/cote-d-ivoire-travel-advisory.html",
+        "publishedAt": "2024-04-08T00:00:00.000Z",
+        "summary": "Updated to reflect safety and security information on the Northern Border Region, and additional points for mariners who decide to travel to Côte d’Ivoire. Exercise increased caution due to crime, terrorism, civil unrest, health, and piracy. Some areas have increased risk. Read the entire Travel Advisory. Do Not Travel To: Northern border region due to terrorism. Country Summary: Crime continues to be a major public security concern in Côte d’Ivoire. Violent crime, such as carjacking, robbery...",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "53ec1a1f5612eb3a"
+      },
+      {
+        "id": "cc39d8cb068e49be",
+        "title": "Botswana - Level 2: Exercise Increased Caution",
+        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/botswana-travel-advisory.html",
+        "publishedAt": "2024-02-26T00:00:00.000Z",
+        "summary": "Updated to include information on crime. Exercise increased caution in Botswana due to crime. Country Summary: Crimes of opportunity, primarily the theft of money and personal property, are common in Botswana. Potentially violent crimes, such as home invasions, break-ins, “smash and grabs” from vehicles stopped at intersections and from locked cars in shopping mall parking lots, cell phone thefts, and muggings are routinely reported to police. Read the country information page for additional ...",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "003b6e9111bb5410"
       },
       {
         "id": "c3b2981a45a5a88b",
@@ -2995,6 +2953,20 @@
         "rawHash": "89788780c0c4ba16"
       },
       {
+        "id": "2b2eb83c0381f8fa",
+        "title": "Ethiopia - Level 3: Reconsider Travel",
+        "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/ethiopia-travel-advisory.html",
+        "publishedAt": "2023-07-31T00:00:00.000Z",
+        "summary": "Reissued with obsolete COVID-19 page links removed. Reconsider travel to Ethiopia due to sporadic violent conflict, civil unrest, crime, communications disruptions, terrorism and kidnapping in border areas. Do Not Travel To: Tigray Region and border with Eritrea due to sporadic violent conflict, civil unrest, and crime. Afar-Tigray border areas due to sporadic violent conflict, civil unrest, and crime. Amhara Region due to sporadic violent conflict and civil unrest. Gambella and Benishangul G...",
+        "tags": [
+          "travel",
+          "warnings",
+          "State Department",
+          "USA"
+        ],
+        "rawHash": "853b3d1d0219ce5b"
+      },
+      {
         "id": "c949034c8b5d2996",
         "title": "Zimbabwe - Level 2: Exercise Increased Caution",
         "link": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/zimbabwe-travel-advisory.html",
@@ -3011,7 +2983,7 @@
     ]
   },
   "uk-fcdo-usa": {
-    "lastFetchedAt": "2026-01-04T06:25:55.083Z",
+    "lastFetchedAt": "2026-01-04T06:29:57.792Z",
     "ok": true,
     "error": null,
     "changeCount": 1,
@@ -3020,7 +2992,7 @@
         "id": "75e22ce1863546ec",
         "title": "UK FCDO - USA Travel Advice:   USA travel advice - GOV.UK\n",
         "link": "https://www.gov.uk/foreign-travel-advice/usa",
-        "publishedAt": "2026-01-04T06:25:55.083Z",
+        "publishedAt": "2026-01-04T06:29:57.792Z",
         "summary": "FCDO travel advice for USA. Includes safety and security, insurance, entry requirements and legal differences.",
         "tags": [
           "travel",
@@ -3029,12 +3001,12 @@
           "foreign advisory",
           "USA"
         ],
-        "rawHash": "fc865bcaa9adc6f8"
+        "rawHash": "9bdd6cde5665b79f"
       }
     ]
   },
   "canada-pr": {
-    "lastFetchedAt": "2026-01-04T06:25:55.553Z",
+    "lastFetchedAt": "2026-01-04T06:29:58.339Z",
     "ok": true,
     "error": null,
     "changeCount": 0,
@@ -3043,7 +3015,7 @@
         "id": "c69aca117f376a77",
         "title": "Canada - Puerto Rico Travel Advice: Travel advice and advisories for Puerto Rico",
         "link": "https://travel.gc.ca/destinations/puerto-rico",
-        "publishedAt": "2026-01-04T06:25:55.553Z",
+        "publishedAt": "2026-01-04T06:29:58.339Z",
         "summary": "Travel Advice and Advisories from the Government of Canada for Puerto Rico",
         "tags": [
           "travel",
@@ -3056,10 +3028,10 @@
     ]
   },
   "nws-alerts-us": {
-    "lastFetchedAt": "2026-01-04T06:25:53.344Z",
+    "lastFetchedAt": "2026-01-04T06:29:56.239Z",
     "ok": true,
     "error": null,
-    "changeCount": 1,
+    "changeCount": 0,
     "items": [
       {
         "id": "652116f1da1612df",
@@ -4326,6 +4298,22 @@
         "rawHash": "3499504284911636"
       },
       {
+        "id": "a0015f913d7c4d81",
+        "title": "Storm Warning issued January 3 at 2:57PM AKST until January 5 at 5:00AM AKST by NWS Anchorage AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T14:57:00-09:00",
+        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TONIGHT...SW wind 20 kt. Seas 6 ft. .SUN...SE wind 30 kt. Seas 8 ft. Rain. .SUN NIGHT...SW wind 40 kt increasing to 50 kt after midnight. Seas 15 ft building to 24 ft after midnight. Widespread r...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Storm Warning"
+        ],
+        "rawHash": "fd0e5e72bc24e8dc"
+      },
+      {
         "id": "632e50f5b9f669aa",
         "title": "Gale Warning issued January 3 at 2:57PM AKST until January 5 at 5:00AM AKST by NWS Anchorage AK",
         "link": "http://www.weather.gov",
@@ -4356,22 +4344,6 @@
           "Gale Warning"
         ],
         "rawHash": "b690ce3f8de1f669"
-      },
-      {
-        "id": "a0015f913d7c4d81",
-        "title": "Storm Warning issued January 3 at 2:57PM AKST until January 5 at 5:00AM AKST by NWS Anchorage AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T14:57:00-09:00",
-        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TONIGHT...SW wind 20 kt. Seas 6 ft. .SUN...SE wind 30 kt. Seas 8 ft. Rain. .SUN NIGHT...SW wind 40 kt increasing to 50 kt after midnight. Seas 15 ft building to 24 ft after midnight. Widespread r...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Storm Warning"
-        ],
-        "rawHash": "fd0e5e72bc24e8dc"
       },
       {
         "id": "ee59d1194892f102",
@@ -5366,22 +5338,6 @@
         "rawHash": "609a6db005b2a919"
       },
       {
-        "id": "b9a21e2d83c2e93d",
-        "title": "Winter Storm Watch issued January 3 at 12:36PM AKST until January 6 at 3:00AM AKST by NWS Fairbanks AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T12:36:00-09:00",
-        "summary": "* WHAT...Heavy snow possible. Total snow accumulations of 5 to 10 inches possible. Winds could gust as high as 35 mph. * WHERE...Lower Yukon and Innoko Valleys, North Slopes of the Western Alaska Range, and Upper Kuskokwim Valley. * WHEN...From Sunday evening through late Monday night. * IMPACTS...Travel could be very difficult. Areas of blowing snow could significantly reduce visibility.",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Winter Storm Watch"
-        ],
-        "rawHash": "c4fee236a139b675"
-      },
-      {
         "id": "2659ec9f1690ebad",
         "title": "Winter Storm Watch issued January 3 at 12:36PM AKST until January 6 at 3:00AM AKST by NWS Fairbanks AK",
         "link": "http://www.weather.gov",
@@ -5396,6 +5352,22 @@
           "Winter Storm Watch"
         ],
         "rawHash": "067406cdbc045ce4"
+      },
+      {
+        "id": "b9a21e2d83c2e93d",
+        "title": "Winter Storm Watch issued January 3 at 12:36PM AKST until January 6 at 3:00AM AKST by NWS Fairbanks AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T12:36:00-09:00",
+        "summary": "* WHAT...Heavy snow possible. Total snow accumulations of 5 to 10 inches possible. Winds could gust as high as 35 mph. * WHERE...Lower Yukon and Innoko Valleys, North Slopes of the Western Alaska Range, and Upper Kuskokwim Valley. * WHEN...From Sunday evening through late Monday night. * IMPACTS...Travel could be very difficult. Areas of blowing snow could significantly reduce visibility.",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Winter Storm Watch"
+        ],
+        "rawHash": "c4fee236a139b675"
       },
       {
         "id": "97dac4731cfb8c1c",
@@ -6038,22 +6010,6 @@
         "rawHash": "2b2301d11a6c659c"
       },
       {
-        "id": "12aa262b9cf3d9eb",
-        "title": "Storm Warning issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T03:56:00-09:00",
-        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...W wind 15 kt. Seas 8 ft. .TONIGHT...S wind 30 kt. Seas 7 ft building to 11 ft after midnight. Rain. .SUN...SW wind 35 kt increasing to 50 kt in the afternoon. Seas 15 ft building to 22 ft...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Storm Warning"
-        ],
-        "rawHash": "2508145113a2585e"
-      },
-      {
         "id": "7640a6d649dedeb5",
         "title": "Gale Warning issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
         "link": "http://www.weather.gov",
@@ -6068,6 +6024,22 @@
           "Gale Warning"
         ],
         "rawHash": "d3400bfeb030c3e9"
+      },
+      {
+        "id": "12aa262b9cf3d9eb",
+        "title": "Storm Warning issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T03:56:00-09:00",
+        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...W wind 15 kt. Seas 8 ft. .TONIGHT...S wind 30 kt. Seas 7 ft building to 11 ft after midnight. Rain. .SUN...SW wind 35 kt increasing to 50 kt in the afternoon. Seas 15 ft building to 22 ft...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Storm Warning"
+        ],
+        "rawHash": "2508145113a2585e"
       },
       {
         "id": "72f027d36fdf1781",
@@ -6102,22 +6074,6 @@
         "rawHash": "de025aee6551d280"
       },
       {
-        "id": "0ef9c01c78903827",
-        "title": "Storm Warning issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
-        "link": "http://www.weather.gov",
-        "publishedAt": "2026-01-03T03:56:00-09:00",
-        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...Variable wind 10 kt becoming SE 20 kt in the afternoon. Seas 8 ft. Rain. .TONIGHT...SE wind 30 kt becoming S 40 kt after midnight. Seas 13 ft. Rain. .SUN...S wind 45 kt becoming SW 60 kt ...",
-        "tags": [
-          "weather",
-          "alerts",
-          "USA",
-          "NWS",
-          "national",
-          "Storm Warning"
-        ],
-        "rawHash": "2696493b8e0b5325"
-      },
-      {
         "id": "0beb80bb31eac98a",
         "title": "Gale Warning issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
         "link": "http://www.weather.gov",
@@ -6134,11 +6090,11 @@
         "rawHash": "7195008e53692cf7"
       },
       {
-        "id": "71b3e6cd54acb3fb",
+        "id": "0ef9c01c78903827",
         "title": "Storm Warning issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
         "link": "http://www.weather.gov",
         "publishedAt": "2026-01-03T03:56:00-09:00",
-        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...SE wind 20 kt. Seas 11 ft. Rain. .TONIGHT...S wind 35 kt increasing to 45 kt after midnight. Seas 15 ft building to 23 ft after midnight. Rain. .SUN...S wind 50 kt becoming SW 60 kt in th...",
+        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...Variable wind 10 kt becoming SE 20 kt in the afternoon. Seas 8 ft. Rain. .TONIGHT...SE wind 30 kt becoming S 40 kt after midnight. Seas 13 ft. Rain. .SUN...S wind 45 kt becoming SW 60 kt ...",
         "tags": [
           "weather",
           "alerts",
@@ -6147,7 +6103,7 @@
           "national",
           "Storm Warning"
         ],
-        "rawHash": "c73161638dc48755"
+        "rawHash": "2696493b8e0b5325"
       },
       {
         "id": "3db47f055e01ca54",
@@ -6164,6 +6120,22 @@
           "Storm Warning"
         ],
         "rawHash": "d31287facb10471e"
+      },
+      {
+        "id": "71b3e6cd54acb3fb",
+        "title": "Storm Warning issued January 3 at 3:56AM AKST until January 4 at 5:00PM AKST by NWS Anchorage AK",
+        "link": "http://www.weather.gov",
+        "publishedAt": "2026-01-03T03:56:00-09:00",
+        "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out. Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TODAY...SE wind 20 kt. Seas 11 ft. Rain. .TONIGHT...S wind 35 kt increasing to 45 kt after midnight. Seas 15 ft building to 23 ft after midnight. Rain. .SUN...S wind 50 kt becoming SW 60 kt in th...",
+        "tags": [
+          "weather",
+          "alerts",
+          "USA",
+          "NWS",
+          "national",
+          "Storm Warning"
+        ],
+        "rawHash": "c73161638dc48755"
       },
       {
         "id": "9cfe095c58247d47",
@@ -7174,20 +7146,20 @@
         "rawHash": "3c3401e121ac8a4b"
       },
       {
-        "id": "db90201298b093e7",
-        "title": "Gale Warning issued January 2 at 3:48PM AKST until January 4 at 5:00AM AKST by NWS Anchorage AK",
+        "id": "063a2de200087263",
+        "title": "Storm Warning issued January 2 at 3:48PM AKST until January 4 at 5:00AM AKST by NWS Anchorage AK",
         "link": "http://www.weather.gov",
         "publishedAt": "2026-01-02T15:48:00-09:00",
-        "summary": "Offshore Waters Forecast for the Bering Sea Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TONIGHT...SW wind 20 kt becoming 15 to 30 kt after midnight. Seas 7 to 11 ft. .SAT...W wind 15 to 25 kt becoming SW up to 20 kt in the afternoon. Seas 8 to 13 ft. .SAT NIGHT...SE wind 30 to 45 kt. Seas 9 to 14 ft. Rain and snow. .SUN...S wind 40 to 55 kt. Seas 14 to 27 ft. .SUN ...",
+        "summary": "Offshore Waters Forecast for the Bering Sea Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TONIGHT...SW wind 25 to 40 kt. Seas 11 to 19 ft. .SAT...SW wind 20 to 30 kt becoming S 10 to 25 kt in the afternoon. Seas 11 to 18 ft. .SAT NIGHT...E wind 35 to 50 kt. Seas 11 to 19 ft. Snow and rain. .SUN...E wind 35 to 50 kt. Seas 14 to 22 ft. .SUN NIGHT...NW wind 40 to 55 kt....",
         "tags": [
           "weather",
           "alerts",
           "USA",
           "NWS",
           "national",
-          "Gale Warning"
+          "Storm Warning"
         ],
-        "rawHash": "d4080851ad7254ac"
+        "rawHash": "e42904db6577fc41"
       },
       {
         "id": "0995e915578a2ad3",
@@ -7206,20 +7178,20 @@
         "rawHash": "9705f5406c5614f1"
       },
       {
-        "id": "063a2de200087263",
-        "title": "Storm Warning issued January 2 at 3:48PM AKST until January 4 at 5:00AM AKST by NWS Anchorage AK",
+        "id": "db90201298b093e7",
+        "title": "Gale Warning issued January 2 at 3:48PM AKST until January 4 at 5:00AM AKST by NWS Anchorage AK",
         "link": "http://www.weather.gov",
         "publishedAt": "2026-01-02T15:48:00-09:00",
-        "summary": "Offshore Waters Forecast for the Bering Sea Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TONIGHT...SW wind 25 to 40 kt. Seas 11 to 19 ft. .SAT...SW wind 20 to 30 kt becoming S 10 to 25 kt in the afternoon. Seas 11 to 18 ft. .SAT NIGHT...E wind 35 to 50 kt. Seas 11 to 19 ft. Snow and rain. .SUN...E wind 35 to 50 kt. Seas 14 to 22 ft. .SUN NIGHT...NW wind 40 to 55 kt....",
+        "summary": "Offshore Waters Forecast for the Bering Sea Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height. .TONIGHT...SW wind 20 kt becoming 15 to 30 kt after midnight. Seas 7 to 11 ft. .SAT...W wind 15 to 25 kt becoming SW up to 20 kt in the afternoon. Seas 8 to 13 ft. .SAT NIGHT...SE wind 30 to 45 kt. Seas 9 to 14 ft. Rain and snow. .SUN...S wind 40 to 55 kt. Seas 14 to 27 ft. .SUN ...",
         "tags": [
           "weather",
           "alerts",
           "USA",
           "NWS",
           "national",
-          "Storm Warning"
+          "Gale Warning"
         ],
-        "rawHash": "e42904db6577fc41"
+        "rawHash": "d4080851ad7254ac"
       },
       {
         "id": "ffdd070ef5c84faa",
@@ -7384,7 +7356,7 @@
     ]
   },
   "canada-usa": {
-    "lastFetchedAt": "2026-01-04T06:25:55.366Z",
+    "lastFetchedAt": "2026-01-04T06:29:58.168Z",
     "ok": true,
     "error": null,
     "changeCount": 0,
@@ -7393,7 +7365,7 @@
         "id": "e1ef21b111fbb961",
         "title": "Canada - USA Travel Advice: Travel advice and advisories for United States (USA)",
         "link": "https://travel.gc.ca/destinations/united-states",
-        "publishedAt": "2026-01-04T06:25:55.366Z",
+        "publishedAt": "2026-01-04T06:29:58.168Z",
         "summary": "Travel Advice and Advisories from the Government of Canada for United States (USA)",
         "tags": [
           "travel",
