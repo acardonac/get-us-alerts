@@ -1100,13 +1100,7 @@ export default function Dashboard() {
                   </Button>
                   <Button
                     variant="outline"
-                    onClick={() => {
-                      setSelectedCategory("all");
-                      setSelectedRegion(null);
-                      setSelectedSource("all");
-                      setSearchQuery("");
-                      setAppliedFilters({ category: "all", region: null, sourceId: "all", q: "" });
-                    }}
+                    onClick={handleClearAllFilters}
                     data-testid="button-clear-filters"
                   >
                     Clear Filters
@@ -1169,6 +1163,20 @@ export default function Dashboard() {
                         data-testid="chip-filter-search"
                       >
                         Search: "{appliedFilters.q}"
+                        <span className="ml-1">&times;</span>
+                      </Badge>
+                    )}
+                    {appliedFilters.dateRange !== "all" && (
+                      <Badge
+                        variant="secondary"
+                        className="text-xs cursor-pointer"
+                        onClick={() => {
+                          setSelectedDateRange("all");
+                          setAppliedFilters((prev) => ({ ...prev, dateRange: "all" }));
+                        }}
+                        data-testid="chip-filter-date"
+                      >
+                        {DATE_RANGES.find(r => r.value === appliedFilters.dateRange)?.label || appliedFilters.dateRange}
                         <span className="ml-1">&times;</span>
                       </Badge>
                     )}
