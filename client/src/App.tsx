@@ -11,6 +11,7 @@ import Privacy from "@/pages/privacy";
 import Disclaimer from "@/pages/disclaimer";
 import FAQs from "@/pages/faqs";
 import PreparednessTools from "@/pages/preparedness-tools";
+import SMSAlerts from "@/pages/sms-alerts";
 
 function Router() {
   return (
@@ -22,6 +23,7 @@ function Router() {
       <Route path="/disclaimer" component={Disclaimer} />
       <Route path="/faqs" component={FAQs} />
       <Route path="/preparedness-tools" component={PreparednessTools} />
+      <Route path="/sms-alerts" component={SMSAlerts} />
       <Route component={NotFound} />
     </Switch>
   );

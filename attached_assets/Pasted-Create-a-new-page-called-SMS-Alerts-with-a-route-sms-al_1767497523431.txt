@@ -1,0 +1,71 @@
+Create a new page called SMS Alerts with a route /sms-alerts and add it to the top-level navigation (or in the footer if nav is crowded). The page should match the existing Get US Alerts design and tone: calm, informational, and transparency-focused.
+
+Purpose
+This page explains how visitors can enroll in official government-run mobile/SMS alert services. Make it very clear Get US Alerts does not send SMS alerts.
+
+Page structure
+Use a simple layout with a hero heading, short intro paragraph, and 3–4 sections with link cards.
+
+Sections:
+
+Ready.gov Text Alerts (National)
+
+Include a short description and the link to Ready.gov alerts page.
+
+Display the opt-in instruction as plain text (not as a promise or command):
+“Text READY to 43362 (4FEMA). Standard message rates may apply.”
+
+National Weather Service (NWS) Alerts
+
+Link to the NWS subscribe page and briefly explain it offers region-specific subscriptions and official channels.
+
+State & Local Emergency Alert Systems
+
+Explain that most actionable public safety alerts are local.
+
+Provide guidance on how to find official local signup pages (e.g., visit your state/county emergency management site and look for “Emergency Alerts”).
+
+Do NOT list random third-party sites. Keep it official and general.
+
+Travel Notifications (Optional)
+
+Link to STEP and mention it provides official updates for travelers.
+
+Required links
+
+Ready.gov alerts: https://www.ready.gov/alerts
+
+NWS subscribe: https://www.weather.gov/subscribe
+
+STEP: https://step.state.gov/
+
+Required disclaimer callout
+Add a prominent callout box near the top:
+
+“Get US Alerts is an independent informational site and does not send SMS alerts.”
+
+“SMS/email alerts are managed by official agencies and may vary by region.”
+
+UX details
+
+Use link cards with “Open official page” buttons.
+
+External links open in a new tab with rel="noopener noreferrer".
+
+Add a small FAQ-style subsection at bottom:
+
+“Why should I sign up for local alerts?”
+
+“Will Get US Alerts text me?” (Answer: no)
+
+“Are these services free?” (Answer: typically free but messaging rates may apply)
+
+Engineering requirements
+
+No backend changes required.
+
+Add page metadata title “SMS Alerts | Get US Alerts”.
+
+Keep styling consistent with existing pages/components.
+
+Implement routing + nav/links + page components and show the updated files.

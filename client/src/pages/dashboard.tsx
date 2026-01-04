@@ -746,6 +746,9 @@ export default function Dashboard() {
                     <Link href="/preparedness-tools" className="flex items-center gap-2 px-3 py-2 text-sm rounded-md hover-elevate" data-testid="nav-link-preparedness">
                       Preparedness Tools
                     </Link>
+                    <Link href="/sms-alerts" className="flex items-center gap-2 px-3 py-2 text-sm rounded-md hover-elevate" data-testid="nav-link-sms">
+                      SMS Alerts
+                    </Link>
                     <Link href="/about" className="flex items-center gap-2 px-3 py-2 text-sm rounded-md hover-elevate" data-testid="nav-link-about">
                       About
                     </Link>
