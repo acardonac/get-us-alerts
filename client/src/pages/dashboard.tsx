@@ -27,6 +27,7 @@ import {
   Radio,
   ArrowDown,
   Menu,
+  ClipboardList,
 } from "lucide-react";
 import {
   Sheet,
@@ -162,7 +163,7 @@ function HeroSection() {
               View Regional Alerts
             </Button>
             <Button variant="outline" className="bg-white/10 border-white/30 text-white" data-testid="button-hero-preparedness">
-              <Filter className="w-4 h-4 mr-2" />
+              <ClipboardList className="w-4 h-4 mr-2" />
               Preparedness Tools
             </Button>
           </div>
