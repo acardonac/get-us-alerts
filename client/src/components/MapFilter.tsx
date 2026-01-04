@@ -379,14 +379,6 @@ function MapFilterComponent({
                                   ));
                                 })()}
                               </svg>
-                              {alertCounts[territory.id] > 0 && (
-                                <span 
-                                  className="absolute -top-1 -right-1 bg-destructive text-destructive-foreground text-xs font-bold rounded-full min-w-[16px] h-4 flex items-center justify-center px-1"
-                                  data-testid={`badge-alert-count-${territory.id}`}
-                                >
-                                  {alertCounts[territory.id] > 99 ? "99+" : alertCounts[territory.id]}
-                                </span>
-                              )}
                             </div>
                             <span 
                               className="text-xs font-medium mt-0.5"
