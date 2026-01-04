@@ -51,6 +51,14 @@ const getHoverColor = (abbr: string): string => {
   return hoverColors[Math.abs(hash) % hoverColors.length];
 };
 
+const territoryMarkers = [
+  { id: "PR", name: "Puerto Rico", coordinates: [-66.5, 18.2] as [number, number] },
+  { id: "VI", name: "U.S. Virgin Islands", coordinates: [-64.8, 18.3] as [number, number] },
+  { id: "GU", name: "Guam", coordinates: [144.8, 13.4] as [number, number] },
+  { id: "AS", name: "American Samoa", coordinates: [-170.7, -14.3] as [number, number] },
+  { id: "MP", name: "Northern Mariana Islands", coordinates: [145.7, 15.2] as [number, number] },
+];
+
 interface MapFilterProps {
   selectedRegion: string | null;
   onRegionClick: (regionId: string) => void;
@@ -164,7 +172,7 @@ function MapFilterComponent({
                 </Button>
               </div>
               <div
-                className="w-full aspect-[2/1] rounded-md overflow-hidden bg-background border"
+                className="w-full aspect-[2/1] rounded-md overflow-hidden bg-background border relative"
                 data-testid="map-container"
               >
                 <ComposableMap
@@ -211,13 +219,68 @@ function MapFilterComponent({
                     </Geographies>
                   </ZoomableGroup>
                 </ComposableMap>
+                
+                <div className="absolute bottom-2 right-2 flex gap-1">
+                  {territoryMarkers.filter(t => t.id === "PR" || t.id === "VI").map((territory) => {
+                    const isSelected = selectedRegion === territory.id;
+                    const hoverColor = getHoverColor(territory.id);
+                    return (
+                      <Tooltip key={territory.id}>
+                        <TooltipTrigger asChild>
+                          <button
+                            onClick={() => onRegionClick(territory.id)}
+                            className="group flex flex-col items-center p-1 rounded transition-colors"
+                            style={{
+                              backgroundColor: isSelected ? "hsl(var(--primary))" : "hsl(var(--muted))",
+                            }}
+                            onMouseEnter={(e) => {
+                              if (!isSelected) {
+                                e.currentTarget.style.backgroundColor = hoverColor;
+                              }
+                            }}
+                            onMouseLeave={(e) => {
+                              if (!isSelected) {
+                                e.currentTarget.style.backgroundColor = "hsl(var(--muted))";
+                              }
+                            }}
+                            data-testid={`map-territory-${territory.id}`}
+                          >
+                            <svg width="32" height="24" viewBox="0 0 32 24">
+                              <rect
+                                x="2"
+                                y="2"
+                                width="28"
+                                height="20"
+                                rx="2"
+                                fill="transparent"
+                                stroke="hsl(var(--foreground) / 0.3)"
+                                strokeWidth="1"
+                              />
+                            </svg>
+                            <span 
+                              className="text-xs font-medium mt-0.5"
+                              style={{
+                                color: isSelected ? "hsl(var(--primary-foreground))" : "hsl(var(--foreground))",
+                              }}
+                            >
+                              {territory.id}
+                            </span>
+                          </button>
+                        </TooltipTrigger>
+                        <TooltipContent>
+                          <p>{territory.name}</p>
+                        </TooltipContent>
+                      </Tooltip>
+                    );
+                  })}
+                </div>
               </div>
             </div>
 
             <div className="mt-4">
-              <p className="text-sm font-medium mb-2">Territories</p>
+              <p className="text-sm font-medium mb-2">Other Territories</p>
               <div className="flex gap-2 flex-wrap">
-                {territories.map((territory) => (
+                {territories.filter(t => t.id !== "PR" && t.id !== "VI").map((territory) => (
                   <Button
                     key={territory.id}
                     variant={selectedRegion === territory.id ? "default" : "outline"}
