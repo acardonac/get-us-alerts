@@ -829,7 +829,6 @@ export default function Dashboard() {
       setSelectedRegion(regionId);
       setAppliedFilters((prev) => ({ ...prev, region: regionId }));
     }
-    document.getElementById("sources-section")?.scrollIntoView({ behavior: "smooth" });
   };
 
   const handleClearRegion = () => {
