@@ -824,11 +824,20 @@ export default function Dashboard() {
     return null;
   };
 
+  const matchesRegionToken = (searchText: string, token: string): boolean => {
+    const lowerToken = token.toLowerCase();
+    if (lowerToken.length <= 2) {
+      const wordBoundaryRegex = new RegExp(`\\b${lowerToken}\\b`, 'i');
+      return wordBoundaryRegex.test(searchText);
+    }
+    return searchText.includes(lowerToken);
+  };
+
   const alertCounts = allItemsQuery.data
     ? regions.reduce((acc, region) => {
         const count = allItemsQuery.data!.filter((item) => {
           const searchText = `${item.title} ${item.summary || ""} ${(item.tags || []).join(" ")}`.toLowerCase();
-          return region.filterTokens.some((token) => searchText.includes(token.toLowerCase()));
+          return region.filterTokens.some((token) => matchesRegionToken(searchText, token));
         }).length;
         if (count > 0) {
           acc[region.id] = count;
@@ -841,7 +850,7 @@ export default function Dashboard() {
     ? regions.reduce((acc, region) => {
         const regionItems = allItemsQuery.data!.filter((item) => {
           const searchText = `${item.title} ${item.summary || ""} ${(item.tags || []).join(" ")}`.toLowerCase();
-          return region.filterTokens.some((token) => searchText.includes(token.toLowerCase()));
+          return region.filterTokens.some((token) => matchesRegionToken(searchText, token));
         });
         
         if (regionItems.length > 0) {

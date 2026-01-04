@@ -63,7 +63,14 @@ function getAllItems(sourceId?: string, query?: string, regionId?: string): Norm
     if (region) {
       items = items.filter((item) => {
         const searchText = `${item.title} ${item.summary} ${item.tags.join(" ")}`.toLowerCase();
-        return region.filterTokens.some((token) => searchText.includes(token.toLowerCase()));
+        return region.filterTokens.some((token) => {
+          const lowerToken = token.toLowerCase();
+          if (lowerToken.length <= 2) {
+            const wordBoundaryRegex = new RegExp(`\\b${lowerToken}\\b`, 'i');
+            return wordBoundaryRegex.test(searchText);
+          }
+          return searchText.includes(lowerToken);
+        });
       });
     }
   }
