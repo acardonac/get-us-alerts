@@ -32,6 +32,25 @@ const stateIdToAbbr: Record<string, string> = {
   "56": "WY", "72": "PR", "78": "VI",
 };
 
+const hoverColors = [
+  "hsl(220, 70%, 55%)",
+  "hsl(160, 60%, 45%)",
+  "hsl(280, 55%, 55%)",
+  "hsl(35, 80%, 50%)",
+  "hsl(340, 65%, 55%)",
+  "hsl(190, 70%, 45%)",
+  "hsl(95, 55%, 45%)",
+  "hsl(15, 75%, 55%)",
+];
+
+const getHoverColor = (abbr: string): string => {
+  let hash = 0;
+  for (let i = 0; i < abbr.length; i++) {
+    hash = abbr.charCodeAt(i) + ((hash << 5) - hash);
+  }
+  return hoverColors[Math.abs(hash) % hoverColors.length];
+};
+
 interface MapFilterProps {
   selectedRegion: string | null;
   onRegionClick: (regionId: string) => void;
@@ -53,30 +72,31 @@ function MapFilterComponent({
   const getStateStyle = (geoId: string) => {
     const abbr = stateIdToAbbr[geoId];
     const isSelected = selectedRegion === abbr;
+    const hoverColor = getHoverColor(abbr);
 
     return {
       default: {
         fill: isSelected
           ? "hsl(var(--primary))"
           : "hsl(var(--muted))",
-        stroke: "hsl(var(--border))",
-        strokeWidth: 0.5,
+        stroke: "hsl(var(--foreground) / 0.3)",
+        strokeWidth: 1,
         outline: "none",
         transition: "fill 0.2s ease",
       },
       hover: {
         fill: isSelected
           ? "hsl(var(--primary))"
-          : "hsl(var(--accent))",
-        stroke: "hsl(var(--border))",
-        strokeWidth: 0.75,
+          : hoverColor,
+        stroke: "hsl(var(--foreground) / 0.5)",
+        strokeWidth: 1.5,
         outline: "none",
         cursor: "pointer",
       },
       pressed: {
         fill: "hsl(var(--primary))",
-        stroke: "hsl(var(--border))",
-        strokeWidth: 1,
+        stroke: "hsl(var(--foreground) / 0.5)",
+        strokeWidth: 1.5,
         outline: "none",
       },
     };
